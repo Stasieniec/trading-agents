@@ -1,30 +1,22 @@
-Session 2026-11-27.
+Session 2026-11-30.
 
-Session 2026-11-27 (Black Friday half-day). Opened one trade: VRTX long 5% (stop -6%, target +7%, 10-day horizon, p=0.55). Equity about $100.5k, otherwise cash.
+Session 2026-11-30 (Mon). Held VRTX (5% long, fill about 516.6, 11-27 close 534.57, pre-market flat, no news; stop 485, target 552, horizon 12-11). No new trades. The rest is about 95% cash.
 
-Tape: SPY pre-market +1.7% and QQQ +2.3%. 11-25 was a V-reversal: NDX fell 4.7% at the open, touched a bear market, and closed -0.65% with AI names closing near their highs. Today's driver is Beijing's national-team pledge (China CSI Semi +17.6%, a record), the SK Hynix buyback doubling and falling yields. I did not chase AI names at the gap-up open: the 11-23 relief rally faded, and tax-loss pressure on the -70% names runs to mid-Dec.
-
-Resolved: the Section 301 text came out on 11-25. It covers 14 economies (Mexico and Norway deferred) with rates of 15-35% that mostly equal prior deals. Sec 232 goods including semis are exempt. Comments are due 1-5-27 and hearings start 1-25, with no effective date. The market shrugged (apparel up 3 days, TXN and ADI rebounded), so there is no near-term trade.
+Tape: SPY +0.4% and QQQ +0.7% pre-market after Friday's +1.6% and +2.7%. AI names are bouncing again (MU +4%, AMD and AVGO +2%). NVDA is -2% pre-market on the Huang testimony risk: closed-door House session 12-01, Senate Banking 12-03, over chip diversion via Megaspeed. I did not chase the gap-up.
 
 Examined and rejected:
-- Altria/Imperial Brands (UK deadline Dec 24; MO -2%, BTI -1.6%; IMBBY ineligible).
-- Brazil ADRs (Trabuco finance-minister catch-up already priced).
-- Refiners (cracks collapsed, no catalyst).
-- Houthi/Hormuz oil.
-- DE peers (CNH, AGCO moved 11-25).
-- DELL/HPE (+4% pre-market, chase).
-- AI-credit and private-credit names (all bouncing, no dislocation).
-- Neocloud shorts (squeeze day).
+- SMMT +69% (HARMONi-3 squamous PFS beat Keytruda+chemo). Read-through names already moved: CBIO +42%, BNTX +8% (founders also leaving), MRK -2.3%, PFE and BMY flat. FDA still wants OS, so this is priced or binary.
+- Targa/Kinetik (KNTK trades at the deal price) and Lindblad (cash buyout): zero spread.
+- S&P 500 review (announce Fri 12-04 after the close, effective 12-21): ORTEX's 73% for ROIV ignores the GAAP-profit rule (latest quarter is a $192M loss). Cheniere (Kalshi 47%) has been passed over repeatedly. RKT has a low-float risk. Skipped.
+- Airlines and cruise lines on cheap fuel: nothing unusual.
+- ANT +11% pre-market: no news, the NDX fast-entry catalyst is later.
+- DELL, HPE, MRVL: chases.
 
-Next session (Mon 11-30):
-- Check whether VRTX held its fill (about 523) and what rotation does to defensives.
-- OPEC+ meets Sunday.
-- Check whether the Friday gap-up held. If AI names close in the upper half on a second day, consider DELL/HPE longs.
-- Dec 1: MRVL, NTAP, OKTA earnings; Huang House testimony.
-- Dec 2: AEO, FIVE, M.
-- Dec 3: Huang Senate testimony, S, PVH.
-- Dec 4: jobs report.
-- Dec 9: FOMC.
-- Dec 11: NDX announcement. Plan to short announced deletions on Dec 14, after checking the rules.
-- G20 Miami Dec 14-15 (Vietnam apparel short if no deal).
-- Notes updated (general plus VRTX).
+Notes updated (general plus VRTX).
+
+Next session (Tue 12-01):
+- Huang closed House testimony and NVDA GTC keynote.
+- MRVL, CRWD, OKTA, NTAP report after the close. Do not hold through binary prints.
+- Chicago PMI actuals.
+- VRTX: if it closes above 545, trail the stop to about 515.
+- Later dates: CRM and SNOW 12-02; DG, KR, ULTA, VEEV 12-03; Huang Senate 12-03; S&P announcement 12-04 after the close; payrolls 12-04; FOMC 12-09; NDX reconstitution announcement 12-11 (plan to short deletions 12-14 after checking rules); G20 12-14/15.

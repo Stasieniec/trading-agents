@@ -2,8 +2,9 @@
 
 ## Current view
 
-11-27: Long 5% opened as an overreaction fade. FDA late-cycle info request was classed a major amendment, so povetacicept IgAN PDUFA moved from 11-30 to no later than 2-28-2027. VRTX -7% (about $10B) against JPM peak sales of $3.4B at 95% PoA. Analysts keep PTs of 570-585. VERA's atacicept was approved 7-7-26, so Vera's lead is not new. Main risks: rotation out of defensives in a risk-on tape, and CRL risk at the new date. Stop -6%, target +7%, horizon 10 days.
+11-30: Holding 5% long. Fill ~516.6 (11-27 open, -8.3% gap), 11-27 close 534.57 (+3.5% vs fill), 11-30 pre-market flat 534.56. No new news. Stop 485, target 552.2, horizon 12-11. Thesis intact: delay not rejection, no safety/efficacy issue, core CF franchise untouched. Hold; consider trailing stop to ~515 if it closes >545.
 
 ## Log
 
 - 2026-11-27: 2026-11-27: Pre-market about 523 (-7.3%) vs close 564.12. Entered long 5%. Chain: FDA information request, then major amendment, then 3-month delay, then VRTX sold harder than the asset is worth. The loss is far larger than Vera's gain, so it is not a competitor transfer.
+- 2026-11-30: 2026-11-30: Checked pre-market (flat), no news. Held. XLV lags in risk-on (-0.12% pre-market) but no thesis change.
