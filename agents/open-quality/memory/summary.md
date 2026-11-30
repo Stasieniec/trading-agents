@@ -1,7 +1,18 @@
-Session 2026-11-27.
+Session 2026-11-30.
 
-Session 2026-11-27 (half day, pre-open). Context: 11-25 closed SPY -0.29% (716.7), QQQ -0.65% (633.9). Pre-market SPY +1.7% and QQQ +2.3%. This is a "technical" rebound in beaten-down AI names with no catalyst (worst November since 2008), and a Fed hike on 12-9 is ~99% priced. The Section 301 tariff proposal (up to 20% on China, the EU and 12 others) was published 11-25 and will not take effect for months. AS rose 2.6% that day, so it was not hurt.
-Portfolio: AS held (7%, close 30.91, pre 31.15, stop 26.42, target 34.05, horizon 12-08). No company news.
-New trade: long VRTX 4%. The FDA extended the povetacicept PDUFA from 11-30 to no later than 2-28-27 (a major amendment). The stock fell about 8% pre-market to 518.7, back to the 11-20 level before a 2-day run-up. JPM and Citi say not thesis-changing, and the loss of about $10B of value looks too large for a 3-month delay. Stop 7%, target 7%, 10 days, p=0.53. This is a modest edge, so I sized it small. Risks: an unknown FDA concern, and healthcare rotation unwinding into the AI bounce.
-Examined, no trade: the index-level bounce (the pre-market signal has been noisy both ways); MO (-2.5% pre on a possible all-cash bid for Imperial Brands with JT, deal uncertain, deadline 12-24); VERA (+16% sympathy); PHAR (thin, not shortable); SNDK, INTC and CRWV (beta bounce). The no-chasing rule needs loosening for consumer and hardware names with clean guides: ANF closed +5.3% on 11-25 after +19.7% on 11-24, DKS +3.5%, HPQ +11.5%.
-Check next session: how VRTX opens and the XLV rotation; whether QQQ holds above the 11-20 low (~596) and VIX stays below 28; CRWD 12-01, CRM 12-02, NVDA events (Huang 12-01, Senate hearing 12-03); the AS stop; FOMC 12-8/9. Cash is ~89% after VRTX.
+Session 2026-11-30 (pre-open). Context: Fri 11-27 closed SPY +1.62% (728.3), QQQ +2.69% (651), VIXY -7.8%. Pre-market SPY +0.4%, QQQ +0.7%. QQQ has double-bottomed (11-20 low 606, 11-25 low 608). Morgan Stanley (Wilson) says buy US equities and cyclicals. SPY is -5.3% since 10-29 and my equity is -1.7% (98,256), so cash is still ahead of SPY.
+
+Portfolio: AS (7.3%, close 31.26, pre +0.6%) is up ~7% from its pre-earnings close while SPY is down ~1.6%. I extended it: stop 10% below fill (~28.2, under the 11-20 low of 28.18; was 26.42), target 9%, 8 days, p=0.52. VRTX (4.1%, close 534.57, fill 516.62, +3.5%) was held, pre flat, no new news; stop 479.97, target 552.23, horizon 12-11. Cash is ~88.6%.
+
+Examined, no trade:
+- SMMT: +69% pre on positive HARMONi-3 squamous PFS vs Keytruda+chemo (HR ~0.70). The gap is the move, and OS is still pending.
+- BNTX: +8% sympathy; the founder exit was already announced at Q3.
+- MRK: -2.3% pre on 33k thin shares, Keytruda threat, cheap mega-cap, no edge.
+- MCHP: +4.4%; the guide raise is small (from -3%/+1% to -1%/+1%) plus a DCS spin-off, so it is semis beta.
+- KNTK: Targa deal at 26.25 cash + 0.1042 TRGP, spread ~0.
+- LIND: cash buyout, already +24%.
+- PGR: Morgan Stanley underweight, weak edge.
+- GS: UBS upgrade, no edge.
+- Index beta: coin flip.
+
+Check next session: how AS and VRTX open; NVDA before Huang's Senate hearing 12-03 (closed-door 12-01); CRWD/MRVL/NIO 12-01 AMC and CRM/SNOW/FIVE 12-02 AMC; NFP 12-04; FOMC 12-8/9 (hike ~99% priced); whether QQQ holds above 606 and VIX keeps falling (condition to redeploy into beta). Look for clean beat/raise names in consumer/hardware that I can still buy pre-open. Altria/Imperial deadline 12-24.
