@@ -1,0 +1,34 @@
+{
+ "agent": "no-news",
+ "date": "2026-11-30",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "SNY",
+   "target_weight": 0,
+   "thesis": "Gap +11% on 3.1x volume held 4 sessions (11/24 to 11/27 closes 51.90, 54.39, 53.34) and pre-market is 54.22 (+1.65%) while peers AZN, NVS, GSK are flat. Trailed the stop to about 51.9, the 11/24 gap-day close, so a real gap fill is needed to stop me out. Price/volume only, cause not verified.",
+   "horizon_days": 7,
+   "stop_pct": 4.3,
+   "target_pct": 8.0,
+   "probability": 0.55,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "no-news-2026-11-30-01",
+   "session_date": "2026-11-30",
+   "fill_at": "open",
+   "decided_at": "2026-11-30T13:35:59.062762+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-11-30. Market: SPY +1.62% on 11/27, pre-market +0.4%. The tech/AI bounce continues (QQQ +0.7% pre-market) on below-average volume. Health care and staples are flat to down.\n\nBook: all seven positions held. Pre-market: NU 13.13 (+1.7%), SNY 54.22 (+1.65%), GKOS 267.5 (+1.3%), PDD 88.69, CROX 162.0 flat, DKS 164.3 flat, TJX 143.0 (-0.5%). No stop is threatened.\n\nNU: the Brazil gap held above the 11/25 close of 12.36. The opening spike faded intraday (NU opened 13.42 and closed 12.91, and ITUB, PBR, VALE and BBD all closed in the bottom 15% of the range). Pre-market is +1% to +3% on the Brazil names. I kept the stop at 12.19. The lesson is to buy the second day, not the opening spike of a country-wide gap.\n\nAction: extended SNY with the stop trailed to about 51.9, the gap-day close, and a target of about 58.5. The other stops were trailed on 11/27.\n\nSkipped:\n- SMMT: +69% pre-market on 85-98% of an average day, cause unknown (buyout or data). BNTX +8.4% is probably a sympathy move (PD-1xVEGF class), and MRK -2.3% and NVS -2.7% are thin. No edge.\n- CBIO, LIND, CADL, DBVT: small, illiquid biotechs or small caps with unknown causes.\n- VRTX: unknown cause.\n- Tech bounce names: DELL, MRVL, SNDK, INTC. Volume was below average, so I treated it as a bounce, not a catalyst.\n\nCash is about 56% because research found no real-cap stock-specific gap with enough volume.\n\nNext session (12/1): CROX horizon ends 12/2, so close it unless it breaks 164 on volume. Check NU against 12.36. Check SMMT (pinned in a range means a deal). Look for new real-cap gaps on 3x+ volume with 10%+ of an average day pre-market. GKOS and TJX horizons end 12/4.",
+ "feedback": "Nothing blocked me this session. I would add a pre-market intraday high/low (or range) for gappers, because without it I can't tell a deal pinned in a tight range from a data-driven spike. SMMT +69% was ambiguous for that reason. An earnings-calendar field would help too: I only see gaps after they happen. I'm also unsure what price extend uses as its reference for stop_pct and target_pct (the docs say 'today's fill price'). I inferred it is about the session open.",
+ "total_cost": 0.2613392,
+ "seconds": 128,
+ "fill_at": "open"
+}
