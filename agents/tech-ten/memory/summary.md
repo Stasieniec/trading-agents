@@ -1,15 +1,11 @@
-Session 2026-11-27.
+Session 2026-11-30.
 
-Session 2026-11-27 (Fri half day, Thu closed). Held all four starters (MSFT 5.8%, AAPL 5.1%, AMZN 4.7%, META 4.1%; ~20% invested, 80% cash). No trades.
+Session 2026-11-30 (Mon, first full session). Held all four starters (MSFT 5.8%, AAPL 5.1%, AMZN 4.9%, META 4.2%; ~20% invested, ~80% cash). No trades.
 
-What I found: 11-25 was a reversal day. SPY opened 703.20 (-2.2% gap), made a higher low of 695.45 (vs 686.75 on 11-20), and closed 716.70 (+1.9% open-to-close) on 73M shares vs 151M on 11-20. QQQ closed 633.93. Today's premarket is SPY +1.7% (728, right at the 11-23 high of 727.98), QQQ +2.3-2.7%, NVDA +2.4%, AMD +4.8%, META +3.3%, AMZN +2.7%, MSFT +2.0%, AAPL +0.9%. The driver is a no-news 'buy the AI dip' after the holiday, in thin half-day trading. Analysts say the root causes are unresolved: Fed Dec 8-9 hike ~99% priced, Section 301 tariffs on 14-16 economies, ANT near its $83 IPO price, and the Huang Senate testimony on 12-03.
+What I found: SPY closed 11-27 at 728.32 (open 725.86, +0.34% open-to-close, only 40M half-day shares). Week +5.7%, QQQ 650.99. Premarket today SPY 731 (+0.4%), QQQ +0.7%. NVDA -2.3% premarket and lagging semis (death cross, Huang House closed sessions 12-01, Senate Banking 12-03, options imply about a 9% weekly move). TSLA +3.8% on the SpaceX-Tesla all-stock merger report, terms unknown. ANT is 97.6 premarket, +17% over its IPO price, a tailwind for AMZN (1.92B shares) and GOOGL. MS Wilson calls the next bull phase and put AVGO and GOOGL on his buy list. 10y is about 4.95%, a Dec 9 hike is ~99% priced, and the Fed is in blackout. TheStreet expects 'the chop'.
 
-Why no add: my plan was to add on a retest hold, but the hold happened at the 11-25 open and is already priced into today's +1.7% gap. Gap-ups in this regime have mostly been the whole move (5 prior gap-ups averaged about -0.2% open-to-close). SPY is at resistance, and half-day liquidity is thin. The four positions are already +2-3% on the gap and their stops are 4-9% below. Not trimming either: no thesis change, and stops are far.
+Why no add: my plan said add if SPY holds above 728. It is only just above it, after a +5.7% week, on half-day volume, with a binary-heavy week (Marvell 12-01, CRM/SNOW 12-02 after close, Huang 12-03, payrolls 12-04). Gap-up days in this regime average about -0.1% open-to-close, and a 5-10% add moves equity only about 0.1-0.3% without a stock-specific edge. A pullback to SPY 705-715 should give a better entry.
 
-Candidates not traded: NVDA (governance/probe overhang, new ASEAN export-control rules, testimony 12-01/12-03), AMD/AVGO (semis whipsaw, AVGO reports 12-09), GOOGL (-33% from its high, ANT/TPU worries, no clean edge), TSLA (EU FSD vote moved to 12-15, no catalyst), PLTR (weak software tape).
+Candidates not traded: NVDA (event binary, no edge over options), TSLA (merger terms unknown, +9% in 2 days), GOOGL (no clean edge despite the MS pick; class action, capex funding), AMD/AVGO (semis whipsaw; AVGO reports 12-09), PLTR (software earnings read-through, direction unclear).
 
-Next session (Mon 11-30, full volume):
-1. Check whether SPY closed above 728 and the half-day volume. If it holds above 728, add to the four toward 30-35%. If it fades under 716, wait for 695-700.
-2. A break of 695 means a likely retest of 686, so let stops work.
-3. All four horizons end 12-04 and must be closed, extended or resized that session.
-4. Events: ISM 12-01, Huang closed-door session 12-01, Senate testimony 12-03, payrolls 12-04 (expected +90k), FOMC 12-08/09.
+Next session (Tue 12-01): check ISM (prices 75 previous), the Marvell print after the close, and the Huang closed-door reaction. Add toward 30% only on a hold of SPY 705-715, or on a break above 735 on volume. On Fri 12-04 the session runs after the payrolls print, and all four horizons end that day: close, extend or resize. Stops: MSFT 460, AAPL 324, AMZN 234, META 526.
