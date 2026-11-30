@@ -16,6 +16,11 @@
      "date": "2026-11-25",
      "thesis": "Gap +11% on 3.1x volume (13.8M shares, close in range 0.97) and pre-market a further +3.3% to 53.60 on 11% of an avg day while AZN is +0.4%. The health sector was up broadly, but the stock-specific part is about +7%. A large-cap pharma re-rating on probable trial or regulatory news tends to drift. Stop moved up to about 50.3, below the 11/24 low of 50.29. Price/volume only, cause not verified.",
      "horizon_end": "2026-12-09"
+    },
+    {
+     "date": "2026-11-30",
+     "thesis": "Gap +11% on 3.1x volume held 4 sessions (11/24 to 11/27 closes 51.90, 54.39, 53.34) and pre-market is 54.22 (+1.65%) while peers AZN, NVS, GSK are flat. Trailed the stop to about 51.9, the 11/24 gap-day close, so a real gap fill is needed to stop me out. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-09"
     }
    ],
    "order_id": "no-news-2026-11-24-04",

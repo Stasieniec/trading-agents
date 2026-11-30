@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "FDA extended the povetacicept PDUFA by up to 3 months after a late-cycle information request (major amendment), and VRTX fell ~7.5% (a ~$10B market-cap loss) from a 52w-high close of 564 to ~523. Peak sales are $3.4-4B, so a 3-month delay plus a modest rise in CRL risk is worth far less than $10B; JPM (OW 570), Citi (Buy 585) and TD Cowen (575) all reiterated. The move also erases the whole 3-day run-up, so part of it is profit-taking.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-11-30",
+     "thesis": "FDA extended the povetacicept PDUFA to <=2-28-27 after an info request; the ~$10B loss looks too big against $3.4-4B peak sales and analysts (JPM, Citi, Cowen) reiterated. Stock has retraced from ~523 to 534.57; stop tightened to ~505 (under the post-news low area), target ~567 near the 564 pre-news close.",
+     "horizon_end": "2026-12-11"
+    }
+   ],
    "order_id": "pattern-hunter-2026-11-27-02",
    "at": "open",
    "horizon_end": "2026-12-11",

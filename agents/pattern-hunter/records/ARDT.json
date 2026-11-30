@@ -16,11 +16,16 @@
      "date": "2026-11-24",
      "thesis": "Supply-driven gap (insiders sold 8M shares at 14.50, 18% below the prior close) has retraced from 14.40 to 15.59 with no company news; the 14.50 offering price, company buyback at that price and greenshoe act as support. Analyst PTs 18-22 intact. Stop moved up under the offering price (14.40) so the loss is bounded at the thesis line; target raised to 17 as the retrace continues.",
      "horizon_end": "2026-12-03"
+    },
+    {
+     "date": "2026-11-30",
+     "thesis": "Offering-supply gap (14.50 sale vs 17.75 close) has retraced ~62% to 16.45 with no company news; overhang cleared, analyst PTs 18-22 intact. Stop raised from 14.42 to ~15.4 to lock most of the gain; target is a full retrace to the 17.75 pre-offering close.",
+     "horizon_end": "2026-12-08"
     }
    ],
    "order_id": "pattern-hunter-2026-11-19-01",
    "at": "open",
-   "horizon_end": "2026-12-03",
+   "horizon_end": "2026-12-08",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [
