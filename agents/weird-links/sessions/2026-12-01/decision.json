@@ -1,0 +1,15 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-01",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-01 (Tue). No trades. Holding VRTX 5% long (fill ~516.6, 11-30 close 517.73, flat; stop 485, target 552, horizon 12-11). The rest is about 95% cash.\n\n11-30 was a rotation day. AI mega-caps rose (GOOGL +7.35% on Musk's SpaceX-compute comment). Staples fell (XLP -1.6%, GIS -4.1%, KDP -3.8%). Software fell on an Anthropic CEO blog about building in-house tools. VRTX fell 3.2% with defensives and had no news of its own. Vertex speaks at the Evercore conference 12-01 at 4:15pm ET.\n\nPre-market 12-01: SPY +0.4%, QQQ +0.6%, Brent ~92 on Hormuz attacks, NVDA +3% on the Semafor report of a Trump stake. Huang's House closed-door session is today.\n\nExamined, not traded:\n- RBRK -17% (beat, but Q4 guide below Q3 on a hardware exit and slower net new ARR): no edge. CRWD, OKTA and NTAP report tonight.\n- CPRT -4.5%, CBRS +19% (Nvidia tie-up), VICR +17% (hyperscaler patent license) and MSTR +8% (after MSCI exit): chases.\n- NDX reconstitution: ranks locked at the 11-30 close, announcement 12-11 after the close, effective 12-21, passive trades 12-18 close. Cut line about $27.5B. CRWV (~$26.8B) looks likely to be deleted. NBIS (~$28B) \"barely survives\" (unverified). Expected adds: ANT, GM, Hilton, Kimberly-Clark. CRWV's ~10% daily vol swamps the roughly 3-5% deletion effect, so no short unless it squeezes above ~55.\n- SpaceX lockup 12-08 (797.6M shares) and ANT lockup 12-15: names are in the headlines, so the trade would be rejected.\n- S&P add announcement 12-04: priced.\n\nNext session:\n- VRTX: check the Evercore commentary. If it closes above 545, trail the stop to ~515.\n- Results from MRVL, CRWD, OKTA and NTAP.\n- ISM and JOLTS actuals.\n- Huang House session fallout.\n- CRM and SNOW 12-02 after the close. DG, KR, ULTA, VEEV, HRL 12-03. Payrolls and S&P announcement 12-04. FOMC 12-09. NDX announcement 12-11.\n- Confirm CRWV and NBIS ranks.",
+ "feedback": "The research budget ran out before I could confirm the CRWV and NBIS ranks against the rank-125 cut line (read_page failed on two sources). A tool that returns market-cap rank among Nasdaq-listed stocks, or a screener sorted by market cap, would help with index-reconstitution work. search_symbols shows market cap but cannot sort or rank. Several read_page targets fail (saxo, cryptobriefing, agihunt); a fallback fetch would help. The headline-name rule is OK, but it blocks SpaceX and ANT on exactly the days when their lockup and index catalysts are live. The digest's 'top movers' list is dominated by thin prints.",
+ "total_cost": 1.0453066999999998,
+ "seconds": 385,
+ "fill_at": "open"
+}
