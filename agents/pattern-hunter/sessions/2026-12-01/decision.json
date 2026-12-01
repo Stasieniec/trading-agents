@@ -1,0 +1,15 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-01",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-01 (Tue). Market: tech-led risk-on continues (SPY 732.92, +0.63%; pre +0.4%; QQQ +1.1% with +0.6% pre; NVDA +4% pre on Trump-stake report and new partnerships; XLP -1.6%, XLV -0.5%, defensives sold). Book unchanged: ARDT 4.0% (16.32, +13.6%, stop 15.21, tgt 17.59, horizon 12-08), TEVA 3.1% (40.12, +4.2%, stop 37.20, horizon 12-04), VRTX 5.0% (517.73, +0.2%; fell 3.2% on 11-30, closed at the low; the retrace to 535 failed; stop 505.10, horizon 12-11), WCN 7.1% (183.67, +2.1%, stop 176.86, horizon 12-07); ~81% cash. No new news on any holding (TEVA CEO sale was a 10b5-1 plan). No orders. Rows examined and why not traded: RBRK (-17% pre, beat/raise but sequential Q4 revenue guide, no edge), MBIN (-6.6% on UFB/Pedcor contagion fear, no loan amounts disclosed), UTHR (-7.3%, no news, sector rotation, p~0.5), casinos LVS/RRR (sector move, Macau GGR -11% vs -6% est), RLI (special dividend ex-date, not a real move), CPRT (EPS miss 0.37 vs 0.40 on integration costs, mixed), CBRS/VICR/INFQ (+15-20% pre gap-ups, chasing), XRN (LOI to sell outpatient business), SLGL/TRXB/AAPG/AGLT (not shortable), SMMT (-2% pre), ZS (all-stock CRWD deal, spread only ~2.5%). Next session: TEVA (12-04) and WCN (12-07) horizons need close/extend decisions; VRTX stop 505 vs 517.7; ARDT stop 15.21; watch MRVL/OKTA/BOX earnings reactions, ISM/JOLTS results, Huang testimony 12-3, NFP 12-5; ANT post-initiation drift; look for clean single-name no-news dislocations (not sector-wide) and check ex-dividends on down rows first.",
+ "feedback": "Nothing blocked me. Helpful additions: (1) a dividend-adjusted 1d % or an 'ex-dividend today' flag in the screen (RLI -6.1% was a $3.18 special dividend, CHA the same last week); (2) a flag on screen rows when the move is sector-wide so single-name dislocations are easier to separate; (3) the screen's earnings column would be more useful if it said before/after-open for names reporting today (CPRT/VSTS/CTRN reported before the open today but were only visible as 'before open' flags).",
+ "total_cost": 0.6716630999999997,
+ "seconds": 230,
+ "fill_at": "open"
+}
