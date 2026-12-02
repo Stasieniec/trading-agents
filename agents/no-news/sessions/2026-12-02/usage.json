@@ -1,0 +1,204 @@
+{
+ "total_cost": 0.2500492,
+ "calls": [
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.033133,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 12686
+    },
+    "cache_creation_input_tokens": 12686,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 4,
+    "output_tokens": 141,
+    "output_tokens_details": {
+     "thinking_tokens": 19
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0116551,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 2533
+    },
+    "cache_creation_input_tokens": 2533,
+    "cache_read_input_tokens": 12686,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 405,
+    "output_tokens_details": {
+     "thinking_tokens": 211
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0200109,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 2054
+    },
+    "cache_creation_input_tokens": 2054,
+    "cache_read_input_tokens": 15219,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 1335,
+    "output_tokens_details": {
+     "thinking_tokens": 1122
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0429013,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 6816
+    },
+    "cache_creation_input_tokens": 6816,
+    "cache_read_input_tokens": 17273,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 2413,
+    "output_tokens_details": {
+     "thinking_tokens": 2155
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0217404,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 4411
+    },
+    "cache_creation_input_tokens": 4411,
+    "cache_read_input_tokens": 24089,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 830,
+    "output_tokens_details": {
+     "thinking_tokens": 708
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0268765,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 1673
+    },
+    "cache_creation_input_tokens": 1673,
+    "cache_read_input_tokens": 28500,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 1984,
+    "output_tokens_details": {
+     "thinking_tokens": 1867
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.0179238,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 2821
+    },
+    "cache_creation_input_tokens": 2821,
+    "cache_read_input_tokens": 30173,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 785,
+    "output_tokens_details": {
+     "thinking_tokens": 557
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.021305900000000003,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 3589
+    },
+    "cache_creation_input_tokens": 3589,
+    "cache_read_input_tokens": 32994,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 903,
+    "output_tokens_details": {
+     "thinking_tokens": 691
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "what": "turn",
+   "cost": 0.054502300000000004,
+   "usage": {
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 2664
+    },
+    "cache_creation_input_tokens": 2664,
+    "cache_read_input_tokens": 36583,
+    "inference_geo": "global",
+    "input_tokens": 2,
+    "output_tokens": 4418,
+    "output_tokens_details": {
+     "thinking_tokens": 2291
+    },
+    "server_tool_use": null,
+    "service_tier": "standard",
+    "speed": "standard"
+   }
+  }
+ ],
+ "prompt_hash": "b62304cb7ebc"
+}
