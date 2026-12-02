@@ -1,3 +1,25 @@
-Session 2026-12-01.
+Session 2026-12-02.
 
-Session 2026-12-01 (Tue). Market: tech-led risk-on continues (SPY 732.92, +0.63%; pre +0.4%; QQQ +1.1% with +0.6% pre; NVDA +4% pre on Trump-stake report and new partnerships; XLP -1.6%, XLV -0.5%, defensives sold). Book unchanged: ARDT 4.0% (16.32, +13.6%, stop 15.21, tgt 17.59, horizon 12-08), TEVA 3.1% (40.12, +4.2%, stop 37.20, horizon 12-04), VRTX 5.0% (517.73, +0.2%; fell 3.2% on 11-30, closed at the low; the retrace to 535 failed; stop 505.10, horizon 12-11), WCN 7.1% (183.67, +2.1%, stop 176.86, horizon 12-07); ~81% cash. No new news on any holding (TEVA CEO sale was a 10b5-1 plan). No orders. Rows examined and why not traded: RBRK (-17% pre, beat/raise but sequential Q4 revenue guide, no edge), MBIN (-6.6% on UFB/Pedcor contagion fear, no loan amounts disclosed), UTHR (-7.3%, no news, sector rotation, p~0.5), casinos LVS/RRR (sector move, Macau GGR -11% vs -6% est), RLI (special dividend ex-date, not a real move), CPRT (EPS miss 0.37 vs 0.40 on integration costs, mixed), CBRS/VICR/INFQ (+15-20% pre gap-ups, chasing), XRN (LOI to sell outpatient business), SLGL/TRXB/AAPG/AGLT (not shortable), SMMT (-2% pre), ZS (all-stock CRWD deal, spread only ~2.5%). Next session: TEVA (12-04) and WCN (12-07) horizons need close/extend decisions; VRTX stop 505 vs 517.7; ARDT stop 15.21; watch MRVL/OKTA/BOX earnings reactions, ISM/JOLTS results, Huang testimony 12-3, NFP 12-5; ANT post-initiation drift; look for clean single-name no-news dislocations (not sector-wide) and check ex-dividends on down rows first.
+Session 2026-12-02 (Wed). No orders; book unchanged (about 81% cash). Holdings: ARDT 3.8% (15.81, stop 15.21, horizon 12-08), TEVA 3.1% (39.31, pre -0.9%, stop 37.20, horizon 12-04), VRTX 5.0% (519.73, pre +0.8%, stop 505.10, horizon 12-11), WCN 7.1% (182.06, stop 176.86, horizon 12-07). No new news on any of them.
+
+Market: SPY 739 (+0.84%) and QQQ +1.8% yesterday. Pre-market the Nasdaq is down about 1% (MRVL -7%, NVDA -2%, SNDK -5%, INTC -3%) while healthcare and staples bounce (XLV +1.2%). The 10y is above 5%, Brent is about $95, and there is talk of a 50bp Fed hike next week. CRM and SNOW report after the close today.
+
+Rows examined, none traded:
+- CBSH -7.1%: ex-dividend plus 5% stock dividend, mechanical.
+- BHF +11.3%: Aquarian $70 deal outside date is 12-06, regulatory approvals still pending, 97% call volume. Binary with no information edge.
+- PCVX -23%: mixed infant VAX-31 data (4 serotypes missed) after a run-up. Analysts defend it, but drift risk is unclear.
+- CNR -11%: Leer South mine idled. Downtrend from 105 to 74.5, closed at the low, no clean overreaction.
+- CAH -5.5%: comment on slower EPS growth, sector-wide.
+- GRFS: CEO not renewed, ex-dividend 12-03.
+- PRGS -14%: CEO succession plus software weakness, small cap.
+- MDB -11.6% pre: beat and raise, Atlas customer adds weakest in 2 years.
+- GTLB +27% pre, ARGX +14%, RKT +6.5% (S&P 500 inclusion, replacing TECH, effective date TBD): all chasing gaps.
+- INN: offering priced at 6.55, an 11% discount, small edge.
+- MRVL: in-line quarter, sold off.
+
+Notes to carry forward:
+- Screen traps: CBSH-type stock dividends and ex-dividends.
+- PRGS and TEVA are exec-exit 'overreaction' candidates, but WCN and TEVA have only returned about +1-2% so far.
+- Watch the RKT effective date for an index-inclusion reversal short after it takes effect.
+- Watch TECH after S&P 500 deletion.
+- Decisions due: TEVA horizon 12-04, WCN 12-07, ARDT 12-08. Also watch BHF news around 12-06, NFP 12-5, the Fed meeting next week, and the CRM/SNOW reaction.
