@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 150.49 close 11-27, premarket 11-30 ~147 (-2.3%, lagging semis +1.5-2.5%). Death cross; GTC DC 11-30; Huang House/China committee closed sessions 12-01, Senate Banking public 12-03; options imply ~9% weekly move ($136-163). No edge over options market: stay out until after testimony (re-evaluate 12-04).
+Not held. 156.67 close 12-01 (+2.7%, gap +2.9%, closed near low 0.25), premarket 12-02 ~154-155 (-1.6%). Lawmakers said Huang showed 'willful blindness' on national security after closed House session; DOJ subpoenaed NVDA officials as WITNESSES in chip-smuggling probes (NVDA not a target); general counsel before Congress 12-02, Huang Senate Banking hearing 12-03; Trump equity-stake talk. Binary headline risk both ways; no edge, do not pre-position.
 
 ## Log
 
@@ -12,3 +12,4 @@ Not held. 150.49 close 11-27, premarket 11-30 ~147 (-2.3%, lagging semis +1.5-2.
 - 2026-11-20: 2026-11-20: Premarket 141 vs stop 143.29. Left the stop to execute (no evidence to widen; binary deadline 11-26 with no edge). If stopped, do not re-buy until deadline outcome and a stable close.
 - 2026-11-24: 2026-11-24: Not traded. Gap +33%, close +31.5%, closed mid-range (0.56); premarket giving back 6%.
 - 2026-11-30: 2026-11-30: Looked, no trade (binary event week, options-implied 9%).
+- 2026-12-02: 2026-12-02: not traded; Nasdaq futures -0.5..-1% on Huang criticism + Marvell sell-the-news (MRVL -6% premarket after record quarter/Lumentum dilution).

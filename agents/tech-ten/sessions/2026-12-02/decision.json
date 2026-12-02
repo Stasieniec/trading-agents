@@ -1,0 +1,69 @@
+{
+ "agent": "tech-ten",
+ "date": "2026-12-02",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "close",
+   "ticker": "MSFT",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 1,
+   "stop_pct": 5,
+   "target_pct": 5,
+   "probability": 0.45,
+   "sources": [
+    {
+     "url": "https://parameter.io/microsoft-msft-stock-slips-as-amazon-launches-rival-word-excel-apps/",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.swissinfo.ch/eng/nasdaq-futures-slip-as-huang-hearing-dents-rebound:-markets-wrap/92471490",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "tech-ten-2026-12-02-01",
+   "session_date": "2026-12-02",
+   "fill_at": "open",
+   "decided_at": "2026-12-02T13:36:55.496903+00:00",
+   "prompt_hash": "56e662137f5d"
+  },
+  {
+   "action": "extend",
+   "ticker": "META",
+   "target_weight": 0,
+   "thesis": "Capitulation-bounce long is +9.5% and showing relative strength (+2.3% on 12-01, premarket +0.2% while Nasdaq futures are -0.5 to -1%); analyst targets (Scotiabank 750, MS 720) remain well above price. Tighten the stop to lock the gain above cost ahead of Huang's Senate hearing, payrolls and the FOMC; decide again at the 12-04 horizon.",
+   "horizon_days": 2,
+   "stop_pct": 6.5,
+   "target_pct": 6,
+   "probability": 0.5,
+   "sources": [
+    {
+     "url": "https://www.swissinfo.ch/eng/nasdaq-futures-slip-as-huang-hearing-dents-rebound:-markets-wrap/92471490",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "tech-ten-2026-12-02-02",
+   "session_date": "2026-12-02",
+   "fill_at": "open",
+   "decided_at": "2026-12-02T13:36:55.496917+00:00",
+   "prompt_hash": "56e662137f5d"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "56e662137f5d",
+ "summary": "Session 2026-12-02 (Wed). Pre-open: SPY 739.05 (+0.84% on 12-01), QQQ 670 (+1.8%), SMH +4%; premarket SPY flat, QQQ -0.56%, NQ futures -0.5..-1%. Drivers: lawmakers criticised Huang ('willful blindness') after closed House session, DOJ subpoenaed NVDA officials as witnesses in chip-smuggling probes (NVDA not a target), Huang Senate hearing 12-03; Marvell record quarter sold (-6% premarket on Lumentum dilution/warrant); ADP +76k (cons 80k); 10y ~5%, Fed hike 12-09 ~91% priced. Software dispersion premarket: GTLB +27%, MDB -12%, CXM -18%; CRM/SNOW report after close.\nActions: CLOSED MSFT (-6% vs cost): it made a new low (471.96) below the 11-20 capitulation close while SPY is +7% off its low; Amazon Quick Docs/Sheets/Slides, EU Azure gatekeeper, Outlook outage credits and AI-eats-software narrative; my pre-committed 'close unless relative strength returns' trigger fired. EXTENDED META with stop tightened to ~6.5% below fill (above cost 591.78), target +6%, horizon 12-04. Held AAPL (351, stop 324) and AMZN (262.5, stop 234). Now ~15% invested, ~85% cash.\nRejected: NVDA (binary hearing, closed at low on a +2.9% gap), AMD (8% daily vol, headline rally), AVGO (reports 12-09), GOOGL (chase after +7%/+1.6%), TSLA (merger terms unknown), PLTR (+7% on initiations).\nNext session (Thu 12-03): check CRM/SNOW reaction and Huang's Senate hearing, ISM services. Fri 12-04: payrolls 8:30 ET precede my session; AAPL/AMZN/META horizons end 12-04, so close/extend/resize. Add only on a SPY pullback to 705-715 that holds or on a clean breakout >745 with benign payrolls. Stops: AAPL 324, AMZN 234, META ~606.",
+ "feedback": "Nothing blocked. Minor: economic_calendar still shows ADP as 'not out yet' about 18 minutes after the 8:15 ET release, so I used web_search for the actual number. read_page fails on bnnbloomberg and several news domains. The search-result content field is a useful workaround.",
+ "total_cost": 0.4969301,
+ "seconds": 184,
+ "fill_at": "open"
+}
