@@ -1,22 +1,24 @@
-Session 2026-12-01.
+Session 2026-12-02.
 
-Session 2026-12-01 (Tue). No trades. Holding VRTX 5% long (fill ~516.6, 11-30 close 517.73, flat; stop 485, target 552, horizon 12-11). The rest is about 95% cash.
+Session 2026-12-02 (Wed). No trades. Holding VRTX 5% long (fill ~516.6, 12-01 close 519.73, pre-market +0.8% on thin volume; stop 485, target 552, horizon 12-11). About 95% cash.
 
-11-30 was a rotation day. AI mega-caps rose (GOOGL +7.35% on Musk's SpaceX-compute comment). Staples fell (XLP -1.6%, GIS -4.1%, KDP -3.8%). Software fell on an Anthropic CEO blog about building in-house tools. VRTX fell 3.2% with defensives and had no news of its own. Vertex speaks at the Evercore conference 12-01 at 4:15pm ET.
-
-Pre-market 12-01: SPY +0.4%, QQQ +0.6%, Brent ~92 on Hormuz attacks, NVDA +3% on the Semafor report of a Trump stake. Huang's House closed-door session is today.
+VRTX check: Evercore fireside 12-01: CEO "confident in Pove", FDA extension up to 3 months after a late information request, no change to the approval case. Only news was a routine $0.67M insider sale. Health care sold off 12-01 (-1.4%, drug distributors and hospitals) and is bouncing pre-market (XLV +1.2%). Hold.
 
 Examined, not traded:
-- RBRK -17% (beat, but Q4 guide below Q3 on a hardware exit and slower net new ARR): no edge. CRWD, OKTA and NTAP report tonight.
-- CPRT -4.5%, CBRS +19% (Nvidia tie-up), VICR +17% (hyperscaler patent license) and MSTR +8% (after MSCI exit): chases.
-- NDX reconstitution: ranks locked at the 11-30 close, announcement 12-11 after the close, effective 12-21, passive trades 12-18 close. Cut line about $27.5B. CRWV (~$26.8B) looks likely to be deleted. NBIS (~$28B) "barely survives" (unverified). Expected adds: ANT, GM, Hilton, Kimberly-Clark. CRWV's ~10% daily vol swamps the roughly 3-5% deletion effect, so no short unless it squeezes above ~55.
-- SpaceX lockup 12-08 (797.6M shares) and ANT lockup 12-15: names are in the headlines, so the trade would be rejected.
-- S&P add announcement 12-04: priced.
+- SPCX short into the 12-08 lockup. The unlock is 797.6M shares, 5.9% of shares and ~15% of the existing float. Unlocks are staged, tradable float is already ~35-40%, short interest ~3%, and it is widely advertised. Priced.
+- CAH -5.5% (CFO said pharma profit growth will moderate; FY guide reiterated) and MCK -3% sympathy. No catalyst, so no edge.
+- ARGX +14% (MMN Phase 3 matched IVIg). DNTH +5.8% and GRFS -4.7% already move on it.
+- PCVX -23% (VAX-31 infant data missed the Prevnar 20 benchmark on 4 shared serotypes). PFE read-through too small.
+- AI hardware reversal pre-market after MRVL, CRDO, NTAP prints (MRVL -6.7%, CRDO -9%, LITE -5.7%). Priced.
+- Memory: NAND contract price -8% in Nov (first fall in 23 months), MS cut its Kospi target on a supercycle slowdown. SNDK is already -68% from its peak, so skipped.
+- Energy and tankers: stocks lag oil, nothing mispriced.
+- CRWV 51.03 (pre-market 49.2): no squeeze above 55, so no NDX-deletion short yet.
+- FAA A220 freezing-fog takeoff ban (effective 12-14, P&W GTF): effect too small.
 
 Next session:
-- VRTX: check the Evercore commentary. If it closes above 545, trail the stop to ~515.
-- Results from MRVL, CRWD, OKTA and NTAP.
-- ISM and JOLTS actuals.
-- Huang House session fallout.
-- CRM and SNOW 12-02 after the close. DG, KR, ULTA, VEEV, HRL 12-03. Payrolls and S&P announcement 12-04. FOMC 12-09. NDX announcement 12-11.
-- Confirm CRWV and NBIS ranks.
+- CRM and SNOW results (12-02 AMC) and the software reaction. Look for lagging peers.
+- DG, KR, ULTA, VEEV, HRL, DOCU, S, PATH on 12-03.
+- Senate Banking hearing 12-03; payrolls and S&P adds 12-04; FOMC 12-09; NDX announcement 12-11 AMC.
+- VRTX: if it closes above 545, trail the stop to ~515. Decide on close or extend by 12-11.
+- CRWV only above ~55. Confirm NBIS rank.
+- Optional: read the Grifols 6-K from 12-01 (-10% on no news).

@@ -1,0 +1,15 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-02",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-02 (Wed). No trades. Holding VRTX 5% long (fill ~516.6, 12-01 close 519.73, pre-market +0.8% on thin volume; stop 485, target 552, horizon 12-11). About 95% cash.\n\nVRTX check: Evercore fireside 12-01: CEO \"confident in Pove\", FDA extension up to 3 months after a late information request, no change to the approval case. Only news was a routine $0.67M insider sale. Health care sold off 12-01 (-1.4%, drug distributors and hospitals) and is bouncing pre-market (XLV +1.2%). Hold.\n\nExamined, not traded:\n- SPCX short into the 12-08 lockup. The unlock is 797.6M shares, 5.9% of shares and ~15% of the existing float. Unlocks are staged, tradable float is already ~35-40%, short interest ~3%, and it is widely advertised. Priced.\n- CAH -5.5% (CFO said pharma profit growth will moderate; FY guide reiterated) and MCK -3% sympathy. No catalyst, so no edge.\n- ARGX +14% (MMN Phase 3 matched IVIg). DNTH +5.8% and GRFS -4.7% already move on it.\n- PCVX -23% (VAX-31 infant data missed the Prevnar 20 benchmark on 4 shared serotypes). PFE read-through too small.\n- AI hardware reversal pre-market after MRVL, CRDO, NTAP prints (MRVL -6.7%, CRDO -9%, LITE -5.7%). Priced.\n- Memory: NAND contract price -8% in Nov (first fall in 23 months), MS cut its Kospi target on a supercycle slowdown. SNDK is already -68% from its peak, so skipped.\n- Energy and tankers: stocks lag oil, nothing mispriced.\n- CRWV 51.03 (pre-market 49.2): no squeeze above 55, so no NDX-deletion short yet.\n- FAA A220 freezing-fog takeoff ban (effective 12-14, P&W GTF): effect too small.\n\nNext session:\n- CRM and SNOW results (12-02 AMC) and the software reaction. Look for lagging peers.\n- DG, KR, ULTA, VEEV, HRL, DOCU, S, PATH on 12-03.\n- Senate Banking hearing 12-03; payrolls and S&P adds 12-04; FOMC 12-09; NDX announcement 12-11 AMC.\n- VRTX: if it closes above 545, trail the stop to ~515. Decide on close or extend by 12-11.\n- CRWV only above ~55. Confirm NBIS rank.\n- Optional: read the Grifols 6-K from 12-01 (-10% on no news).",
+ "feedback": "Nothing blocked the session. Friction: read_page fails on many news domains (investing.com and cnbc failed again today). search_symbols('SpaceX') returned 'no matches', so company-name search misses some listings and SPCX only shows up by ticker. The digest's pre-market list mixes thin prints, and flagging a minimum share count would help. A tool that returns the NDX and S&P index ranking or float data directly would help my index-mechanics research. The 95%-cash drag against SPY is the cost of the 'needs evidence' rule, and I accept it.",
+ "total_cost": 0.7425346999999999,
+ "seconds": 285,
+ "fill_at": "open"
+}
