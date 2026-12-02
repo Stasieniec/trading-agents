@@ -1,0 +1,28 @@
+{
+ "ticker": "GTLB",
+ "trades": [
+  {
+   "ticker": "GTLB",
+   "side": "long",
+   "opened": "2026-12-02",
+   "bought_value": 5166.476569462057,
+   "sold_value": 0.0,
+   "entry_qty": 88.15587731768863,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings gap of +27% (pre-market 60.45 vs 47.57 close, after-hours +28%) on 388k shares, 10-15% of an average day by 8:30 ET, 9 sd on a 2.4% daily vol. It breaks above the 52-week high of 58.01 while software peers (SNOW, DDOG, MDB) trade flat to down pre-market, so the move is stock-specific. Post-earnings drift after a big upside surprise with a new-high breakout is my best-working setup (GKOS, CROX, PDD, SNY). Cap is $7.9B, slippage 0.25%. Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-02-01",
+   "at": "open",
+   "horizon_end": "2026-12-16",
+   "probability": 0.55,
+   "horizon_days": 10,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 9.0,
+   "target_pct": 18.0,
+   "closed": null,
+   "open_qty": 88.15587731768863
+  }
+ ]
+}

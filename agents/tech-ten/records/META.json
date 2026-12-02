@@ -44,7 +44,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "28% off its high after the AI-capex selloff; analysts cut targets but they remain far above the price (MS 720, Loop 890). Small starter in the capitulation bounce, wide 11% stop for a 2.5% daily-vol name.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-02",
+     "thesis": "Capitulation-bounce long is +9.5% and showing relative strength (+2.3% on 12-01, premarket +0.2% while Nasdaq futures are -0.5 to -1%); analyst targets (Scotiabank 750, MS 720) remain well above price. Tighten the stop to lock the gain above cost ahead of Huang's Senate hearing, payrolls and the FOMC; decide again at the 12-04 horizon.",
+     "horizon_end": "2026-12-04"
+    }
+   ],
    "order_id": "tech-ten-2026-11-23-03",
    "at": "open",
    "horizon_end": "2026-12-04",

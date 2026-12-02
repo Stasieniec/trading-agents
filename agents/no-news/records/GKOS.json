@@ -26,11 +26,16 @@
      "date": "2026-11-27",
      "thesis": "Post-earnings gap drift: held 4 weeks and made new highs (263 high 11/25). Stop trailed to about 242, under the 11/23 low of 243.4, which locks in about +6% over cost. Price/volume only.",
      "horizon_end": "2026-12-04"
+    },
+    {
+     "date": "2026-12-02",
+     "thesis": "Post-earnings gap drift is holding: it made a new high of 269.37 on 12/1 after 4+ weeks above the 227 gap base, and the pullback lows have been rising (243, 249, 257, 264). Trail the stop to about 250, under the 11/30 low of 256.90, which locks in about +9% over cost. Target 294 (+11%). Price/volume only.",
+     "horizon_end": "2026-12-14"
     }
    ],
    "order_id": "no-news-2026-10-29-01",
    "at": "after:2026-10-29T14:13:48Z",
-   "horizon_end": "2026-12-04",
+   "horizon_end": "2026-12-14",
    "probability": 0.55,
    "horizon_days": 15,
    "sources": [],

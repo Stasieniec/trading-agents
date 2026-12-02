@@ -1,0 +1,28 @@
+{
+ "ticker": "ARGX",
+ "trades": [
+  {
+   "ticker": "ARGX",
+   "side": "long",
+   "opened": "2026-12-02",
+   "bought_value": 4133.181255569645,
+   "sold_value": 0.0,
+   "entry_qty": 3.6781480356731127,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Pre-market +13.9% (1124 vs 986.78) on 53k shares, 15% of an average day by 8:11 ET, at a new 52-week high (prior high 1070.81 in September). Peer IMVT is flat, so it is stock-specific, probably trial or regulatory news. The 10/8 gap of -12% on 9x volume has now been reversed. It is a $61B biotech with 0.1% slippage, and big-cap biotech gaps like SNY 11/24 have drifted for weeks. Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-02-02",
+   "at": "open",
+   "horizon_end": "2026-12-16",
+   "probability": 0.56,
+   "horizon_days": 10,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7.5,
+   "target_pct": 14.0,
+   "closed": null,
+   "open_qty": 3.6781480356731127
+  }
+ ]
+}
