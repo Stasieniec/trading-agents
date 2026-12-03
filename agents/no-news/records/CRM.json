@@ -1,0 +1,28 @@
+{
+ "ticker": "CRM",
+ "trades": [
+  {
+   "ticker": "CRM",
+   "side": "short",
+   "opened": "2026-12-03",
+   "bought_value": 0.0,
+   "sold_value": 4087.1555041464508,
+   "entry_qty": 23.68304920924659,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings gap-down of about -9% (pre-market 175.22 vs 192.37 close, after-hours -10.7%) on 580k shares, 8% of an average day by 8:18 ET, to a new multi-month low in a $158B stock. App-software peers ADBE, WDAY, INTU and NOW are down 2.5-3.5% in sympathy, and MDB's gap-down on 12/2 extended from -11.5% to -19%. Price/volume only, cause not verified. Risk: already -28% from the high, so a bounce is possible.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-03-03",
+   "at": "open",
+   "horizon_end": "2026-12-14",
+   "probability": 0.55,
+   "horizon_days": 7,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7,
+   "target_pct": 12,
+   "closed": null,
+   "open_qty": -23.68304920924659
+  }
+ ]
+}

@@ -16,11 +16,16 @@
      "date": "2026-11-24",
      "thesis": "Stock round-tripped the R&D Day rally after the CMO/R&D head resigned and a price-fixing settlement; strategy and guidance unchanged, 9 buy ratings with median PT ~50. It has bounced from 38.54 to 39.98 and the exec-exit overhang should keep fading. Stop tightened to just below the post-news low area; target raised toward the pre-resignation 44.5 area.",
      "horizon_end": "2026-12-04"
+    },
+    {
+     "date": "2026-12-03",
+     "thesis": "Morgan Stanley initiated Overweight with a $50 target on 12-03, adding to 9 existing buy ratings; strategy and guidance are unchanged after the R&D head's exit. The stock has retraced about 28% of the gap to the 44.5 pre-resignation level (38.50 entry, 40.05 close). The exec-exit overhang keeps fading, and defensive healthcare holds up on risk-off days.",
+     "horizon_end": "2026-12-15"
     }
    ],
    "order_id": "pattern-hunter-2026-11-20-01",
    "at": "open",
-   "horizon_end": "2026-12-04",
+   "horizon_end": "2026-12-15",
    "probability": 0.54,
    "horizon_days": 8,
    "sources": [

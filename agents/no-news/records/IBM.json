@@ -1,0 +1,28 @@
+{
+ "ticker": "IBM",
+ "trades": [
+  {
+   "ticker": "IBM",
+   "side": "long",
+   "opened": "2026-12-03",
+   "bought_value": 2559.586248530153,
+   "sold_value": 0.0,
+   "entry_qty": 9.666676316765624,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Pre-market +5.2% (265.90 vs 252.66) on 498k shares, 11% of an average day by 8:18 ET, while SPY is -1% and ACN and HPE are down, so it is stock-specific, cause unknown. It breaks the 3-month range high (259.87) in a $240B stock with 0.1% slippage. Small size, drift-continuation test. Price/volume only.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-03-04",
+   "at": "open",
+   "horizon_end": "2026-12-15",
+   "probability": 0.52,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 5,
+   "target_pct": 9,
+   "closed": null,
+   "open_qty": 9.666676316765624
+  }
+ ]
+}

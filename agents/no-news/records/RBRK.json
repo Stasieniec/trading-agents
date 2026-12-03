@@ -5,7 +5,7 @@
    "ticker": "RBRK",
    "side": "short",
    "opened": "2026-12-01",
-   "bought_value": 0.0,
+   "bought_value": 5567.542504131685,
    "sold_value": 5151.70850089998,
    "entry_qty": 52.20556151312256,
    "dividends": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 10,
    "target_pct": 15,
-   "closed": null,
-   "open_qty": -52.20556151312256
+   "closed": "2026-12-03",
+   "exit_reason": "close",
+   "return": -0.08074624026739831,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }
