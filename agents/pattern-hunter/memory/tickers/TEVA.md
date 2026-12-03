@@ -2,8 +2,9 @@
 
 ## Current view
 
-11-20: Long 3% opened for 'headline overreaction (non-earnings incident)'. Fell -8.7% on 11-19 (38.54, closed at low, 1.4x vol) after CMO/R&D head Eric Hughes resigned a week after the 11-11 R&D Day, plus a multistate generics price-fixing settlement; company says strategy unchanged; 9 buy ratings, median PT 50. Stock round-tripped the entire R&D-day run (39 -> 44.5 -> 38.5). Pre-mkt +1.3% (thin). Risk: market stress (QQQ -1.7% pre), hidden pipeline problem. Stop -7%, target +8%, 8 days.
+12-03: 40.05 close (+4% vs 38.50 entry), pre -0.55% in a -1% SPY tape. Morgan Stanley initiated Overweight PT $50 on 12-03 (fresh support for the exec-exit overhang fading). Horizon was 12-04; extended to ~12-15 with stop ~37.9, target ~44 (pre-resignation 44.5 area). Defensive-healthcare long; lags in tech-led rebounds, holds on risk-off days.
 
 ## Log
 
 - 2026-11-20: 2026-11-20: Bought ~3% at open. p=0.54. Sources: quiverquant article (read), seekingalpha 'Teva stock falls as R&D head exits'.
+- 2026-12-03: 2026-12-03: MS initiates Buy PT50. Extending horizon past 12-04 (NFP day). Position 3.1%. Held, no add: defensive cluster already ~19% of equity.
