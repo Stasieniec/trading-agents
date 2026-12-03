@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 156.67 close 12-01 (+2.7%, gap +2.9%, closed near low 0.25), premarket 12-02 ~154-155 (-1.6%). Lawmakers said Huang showed 'willful blindness' on national security after closed House session; DOJ subpoenaed NVDA officials as WITNESSES in chip-smuggling probes (NVDA not a target); general counsel before Congress 12-02, Huang Senate Banking hearing 12-03; Trump equity-stake talk. Binary headline risk both ways; no edge, do not pre-position.
+Not held. 151.72 close 12-02 (-3.2%), premarket 147 (-3.1%) before Huang's 10:00 ET Senate Banking hearing (prepared remarks: no chips knowingly diverted to China; new compliance roles; also Mellanox/China approval conditions report). Binary headline event: no edge, stay out. Revisit after the hearing reaction (look for first-day reaction, not pre-position).
 
 ## Log
 
@@ -13,3 +13,4 @@ Not held. 156.67 close 12-01 (+2.7%, gap +2.9%, closed near low 0.25), premarket
 - 2026-11-24: 2026-11-24: Not traded. Gap +33%, close +31.5%, closed mid-range (0.56); premarket giving back 6%.
 - 2026-11-30: 2026-11-30: Looked, no trade (binary event week, options-implied 9%).
 - 2026-12-02: 2026-12-02: not traded; Nasdaq futures -0.5..-1% on Huang criticism + Marvell sell-the-news (MRVL -6% premarket after record quarter/Lumentum dilution).
+- 2026-12-03: 2026-12-03: no trade; hearing day, premarket -3%.
