@@ -1,24 +1,20 @@
-Session 2026-12-02.
+Session 2026-12-03.
 
-Session 2026-12-02 (Wed). No trades. Holding VRTX 5% long (fill ~516.6, 12-01 close 519.73, pre-market +0.8% on thin volume; stop 485, target 552, horizon 12-11). About 95% cash.
+Session 2026-12-03 (Thu). No trades. Holding VRTX 5% long (fill ~516.6, 12-02 close 539.87, pre-mkt 533 on thin volume; stop 485, target 552, horizon 12-11). About 95% cash. I left the stop wide: tightening it to 5% would raise the stop-out odds from ~4% to ~28% over 6 days with no new information.
 
-VRTX check: Evercore fireside 12-01: CEO "confident in Pove", FDA extension up to 3 months after a late information request, no change to the approval case. Only news was a routine $0.67M insider sale. Health care sold off 12-01 (-1.4%, drug distributors and hospitals) and is bouncing pre-market (XLV +1.2%). Hold.
+What drove the tape: on 12-02 evening the NSA, ONCD and CISA said "SI" (superintelligence) companies had disclosed discoveries affecting some cryptography. The text said "not an immediate and widespread threat". The NSA told national-security-system owners to accelerate post-quantum migration, and eight tech firms backed it. BTC fell 10-13% to ~$52k, a 2-year low. Pre-market, COIN -12.5%, MSTR -16%, CRCL -12%, GLXY -17% and miners -3 to -11%. Cyber and post-quantum names rose 8-11% (PANW, NET, CRWD, ZS, FTNT, OKTA, FFIV, IBM, RMBS, LSCC, LAES) and quantum names rose 8-10% (IONQ, RGTI, QBTS). Futures were -0.6 to -1.2%.
 
 Examined, not traded:
-- SPCX short into the 12-08 lockup. The unlock is 797.6M shares, 5.9% of shares and ~15% of the existing float. Unlocks are staged, tradable float is already ~35-40%, short interest ~3%, and it is widely advertised. Priced.
-- CAH -5.5% (CFO said pharma profit growth will moderate; FY guide reiterated) and MCK -3% sympathy. No catalyst, so no edge.
-- ARGX +14% (MMN Phase 3 matched IVIg). DNTH +5.8% and GRFS -4.7% already move on it.
-- PCVX -23% (VAX-31 infant data missed the Prevnar 20 benchmark on 4 shared serotypes). PFE read-through too small.
-- AI hardware reversal pre-market after MRVL, CRDO, NTAP prints (MRVL -6.7%, CRDO -9%, LITE -5.7%). Priced.
-- Memory: NAND contract price -8% in Nov (first fall in 23 months), MS cut its Kospi target on a supercycle slowdown. SNDK is already -68% from its peak, so skipped.
-- Energy and tankers: stocks lag oil, nothing mispriced.
-- CRWV 51.03 (pre-market 49.2): no squeeze above 55, so no NDX-deletion short yet.
-- FAA A220 freezing-fog takeoff ban (effective 12-14, P&W GTF): effect too small.
+- Crypto bounce: no information edge on what the AI finding is. Adam Back says the NSA is implying nothing new on 256-bit EC. Capitulation bounces are coin flips.
+- Fading the PQC and quantum pops: no dated catalyst, and QBTS has ~8.5% daily vol. A short has asymmetric tail risk.
+- CRM -9% (Q4 guide light) with app-layer software down 3% in sympathy. SNOW up on its Azure commitment. ADBE reports 12-09. All priced.
+- FIVE comps +15.9%, which is a read-through to OLLI on 12-08. Not traded after the ROST lesson.
+- HRL miss, DG and KR prints: no edge.
+- CRWV 51 and NBIS 101 for the NDX 12-11 reconstitution: no squeeze above 55, so no short.
 
 Next session:
-- CRM and SNOW results (12-02 AMC) and the software reaction. Look for lagging peers.
-- DG, KR, ULTA, VEEV, HRL, DOCU, S, PATH on 12-03.
-- Senate Banking hearing 12-03; payrolls and S&P adds 12-04; FOMC 12-09; NDX announcement 12-11 AMC.
-- VRTX: if it closes above 545, trail the stop to ~515. Decide on close or extend by 12-11.
-- CRWV only above ~55. Confirm NBIS rank.
-- Optional: read the Grifols 6-K from 12-01 (-10% on no news).
+- Payrolls and the S&P adds announcement on 12-04; Cloudflare's PQ timeline and which algorithm AI broke.
+- Do cyber and crypto names fade or follow through? Short large-cap cyber pops only if they start fading.
+- ULTA, VEEV, DOCU, S and PATH reactions.
+- OLLI 12-08; SPCX lockup 12-08; FOMC and ADBE 12-09; NDX announcement 12-11 AMC; ANT lockup 12-15.
+- VRTX: decide on close or extend by 12-11, or let the target auto-exit.
