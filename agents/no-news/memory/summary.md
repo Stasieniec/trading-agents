@@ -1,15 +1,11 @@
-Session 2026-12-03.
+Session 2026-12-04.
 
-Session 2026-12-03. Market: SPY -0.03% on 12/2, pre-market -1%. Crypto crash pre-market (IBIT -13% on 88% of an average day, MSTR -17%, COIN -12%), banks -2 to -3% on thin volume, gold +2.9%. Cyber surged again pre-market (CRWD +8.5%, PANW +9.5%, ZS +8.3%, NET +10.9%) while app software fell (CRM -9% on earnings, ADBE, WDAY, INTU, NOW -2.5 to -3.5%).
+Session 2026-12-04. Market: SPY +0.04% on 12/3, pre-market -0.5%. QQQ -1.5%, XLK -2.5%, NVDA -4.3%, AVGO -4.5%, INTC -5%, MSFT -2.4%, while XLV/XLF/XLP/XLRE are +1%: rotation out of tech. App-software earnings after the close: VEEV -8.6%, GWRE -11.7%, PATH -12.5%, with DOCU +4% to +8% and S +10-14% after-hours.
 
-Actions:
-- Closed the RBRK short (about -9%): the cyber surge put it at 107.65 pre-market, one point under the 108.66 stop.
-- Closed NU (about -8%): the Brazil bounce failed and the stop was 0.8% away. Lesson: country-wide gap-ups fade.
-- Opened a CRM short of 4%: earnings gap-down of -9% to a new multi-month low, app-software peers down in sympathy, MDB's gap extended on 12/2. Stop +7%, target -12%, horizon 7 days.
-- Opened an IBM long of 2.5%: +5.2% pre-market on 11% of an average day, stock-specific against a down market, breaking the 3-month high, cause unknown. Stop -5%, target +9%, horizon 8 days.
-- Extended the MDB short with the stop tightened to about 288 (+7.5% from today's price), target -10%.
-- Held ARGX (pre-market +2%), GKOS (stop 253), PDD (stop 83.35, horizon 12/7) and SNY (stop 51.65, horizon 12/9).
+Actions: Closed CRM short (about -5%): 12/3 it opened 172.44, ran to 183 and closed 182.88 at the high of the day on 3.3x volume, a reversal that kills the gap-extension thesis. Closed PDD (about +3%): the breakout failed (12/3 opened 85.06, not the +2.8% pre-market print), the range is 83-89 and the stop was inside the noise. Extended IBM (+8.7% on 3.1x volume, stop trailed to about 261, target +7%), ARGX (stop trailed to about 1113, target +12%) and MDB short (stop to about 273, target about 225, horizon 12/11). Opened a VEEV short of 3%: earnings gap-down to a new 3-month low through 258-264 support, in a $43B stock with 0.1% slippage.
 
-Skipped: HRL (-6% gap, staples, no edge), DXCM (-8% on thin volume), BBW and BLBD (-24% small caps, 0.5% slippage), MSTR and COIN (crypto shock), FFIV (cyber sympathy), ARQQ and AI (small caps).
+Skipped: GWRE (thin print, already -34% from the high), PATH (small cap, 0.25% slippage, -42% from the high), DOCU and S (software gap-ups on earnings failed with GTLB and ZS, cyber after a +13% day), TTD (+8.7% pre-market, cause unknown), semis (chasing a -4% pre-market move), AI, ARQQ and IONQ (small, speculative).
 
-Next session: check whether CRM extends lower or bounces, whether IBM holds above 259.9, the MDB stop at 288, PDD's 12/7 horizon (extend or close), SNY's 12/9 horizon, and whether cyber fades as it did on 12/1. Gross exposure is about 34% (cash about 66%).
+Holding: GKOS (stop 253, horizon 12/14), SNY (stop 51.65, horizon 12/9). Gross exposure is about 28% after the changes.
+
+Next session: whether VEEV extends or is bought on the close like CRM was, IBM above 261, ARGX above 1113, the SNY 12/9 horizon, whether the tech sell-off continues, and whether healthcare rotation holds.
