@@ -1,18 +1,22 @@
-Session 2026-12-03.
+Session 2026-12-04.
 
-Session 2026-12-03 (Thu). Only action: extended TEVA (horizon 12-04 -> ~12-15, stop ~37.9, target ~44, p=0.55) after Morgan Stanley initiated Overweight with a $50 PT. Book otherwise unchanged, about 81% cash. Holdings: ARDT 3.8% (15.62, stop 15.21, horizon 12-08), TEVA 3.1% (40.05), VRTX 5.2% (539.87, pre -1.3%, stop 505.10, horizon 12-11), WCN 7.0% (181.90, stop 176.86, horizon 12-07; only +1% and lagging even defensives, so decide close vs extend on 12-07).
+Session 2026-12-04 (Fri). No trades. Book unchanged at about 81% cash. Holdings: ARDT 3.9% (16.26, stop 15.21, target 17.59, horizon 12-08), TEVA 3.1% (39.72, horizon ~12-15; Eylea biosimilar FDA approval 12-04), VRTX 5.2% (532.75, pre +1.4%, horizon 12-11), WCN 6.9% (178.03, pre +1% to about entry, horizon 12-07).
 
-Market: risk-off pre-market. S&P futures -1.2%, bitcoin -13% to a 2-year low on AI-encryption fears (MSTR -17%, COIN -12%), NVDA -3.6% before Huang's Senate testimony, and a 25bp Fed hike priced for next week. NFP is Friday 12-04 08:30 (consensus 92K).
+Market: WSJ reported OpenAI annualized revenue stalled near $50B, about 20% below its internal Q4 target. AI names fell pre-market: NVDA -4.4%, AMD/AVGO/MU about -4.5%, ORCL -5.7%, CRWV -7.7%, QQQ -1.6%, SPY about -0.4%. Defensives were up (XLV +1.2%, XLP +1%). NFP printed -6K vs +86K expected, unemployment 4.0%. A 25bp Fed hike is still priced for 12-09. Quantum and cyber stocks rallied on the NSA post-quantum advisory.
 
 Rows examined, none traded:
-- HRL (guide 10% below consensus, dividend raised, small edge) and CRM (-9% pre on Q4 guide; software tape split, SNOW +10% AH).
-- DXCM (-8% pre with no identifiable news; the CMS CGM decision is pending), MDB (beat/raise, day-2 p~0.52), BLBD (real EBITDA guide cut, 0.5% slippage), AI (guidance withdrawn).
-- MSTR/COIN/ASST (no edge on BTC direction), ARE (asset-sale guide cut), DLX, VIRT, DNTH, SI, NWL (upgrade chase), DG, KR, FIVE.
-- RKT: S&P inclusion effective before the 12-04 open. It gapped up 6.4% on 12-02 and faded to close at the low, and pre-market is -1.7%.
+- QNT/IONQ/RGTI/QBTS: theme spike with real news, 11% daily vol, and the screen regime favors momentum.
+- DXCM: now explained by the CMS draft CGM coverage LCD (comment period to mid-Jan, two downgrades). p~0.5.
+- BIIB: +18.7% on mixed lupus data, chasing at the 52w high.
+- BAH/SAIC/FFIV/NTSK/S/DOCU: earnings or sympathy gaps, poor entries.
+- RKT: it did not pop into the index close (-4.4% on 12-03), so no short.
+- HRL/VSXY/PHR/BLBD/AI: earnings gap-downs, small edge or high slippage.
+- ORCL/CRWV/NVDA shorts: the drop is already in pre-market, after +10-22% 5-day rebounds.
+
+Lessons: the regime is momentum, since up-no-news screen rows have beaten SPY by 4-9%, so I will not short spikes. Search for the news before passing a move as unexplained. The calendar tool lags releases by 30+ minutes.
 
 Next session:
-- RKT: check the 12-03 close and 12-04 pre-market. Short only if it popped into the index close (pattern 'index inclusion reversal').
-- Watch how NFP lands.
-- Track whether the software 'beat and raise but sold' names (RBRK, MDB, CRM) bounce on day 2-3.
-- Decisions due: WCN 12-07, ARDT 12-08 (the retrace stalled at 16.45; tighten or take profit), VRTX 12-11.
-- The Fed meeting next week.
+- Check the 12-04 close of the AI complex. If it is red on heavy volume, consider ORCL/CRWV shorts.
+- Check whether quantum names (QNT around 53) and cyber names hold their gains.
+- Decisions due: WCN 12-07 (default close if it is still near 0%), ARDT 12-08 (take profit or extend with a tighter stop), VRTX 12-11.
+- Fed meeting 12-09.

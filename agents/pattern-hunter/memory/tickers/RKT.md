@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-03: S&P 500 inclusion effective prior to open Fri 12-04 (replaces TECH, acquired by Merck KGaA). 12-02: gapped +6.4% then faded to close 15.58 at 0.06 of range (+3.4%); pre 12-03 -1.7% thin. Index funds buy at the 12-03 close. Idea: short at the 12-04 open ONLY if it spikes into the 12-03 close (index MOC pop); if already faded (already net +1-2% vs pre-announcement), little to take. Float is small (Gilbert holds most), so demand vs volume is modest. Cap $44B so slippage is only 0.1%.
+12-04: S&P 500 inclusion effective before the open. Did NOT pop into the index close: 12-03 -4.4% to 14.90 (6.9x vol, closed 0.13 of range), pre +0.1%. No short setup; passed. Pattern 'index inclusion reversal' remains untested.
 
 ## Log
 
 - 2026-12-03: 2026-12-03: Not traded. Plan: check 12-03 close and 12-04 pre-market; reversal short only with a clear pop. Pattern name: 'index inclusion reversal'.
+- 2026-12-04: 12-04: no trade, premium was already gone before effective date.

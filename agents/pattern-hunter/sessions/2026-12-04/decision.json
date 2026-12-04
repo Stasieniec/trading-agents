@@ -1,0 +1,15 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-04",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-04 (Fri). No trades. Book unchanged at about 81% cash. Holdings: ARDT 3.9% (16.26, stop 15.21, target 17.59, horizon 12-08), TEVA 3.1% (39.72, horizon ~12-15; Eylea biosimilar FDA approval 12-04), VRTX 5.2% (532.75, pre +1.4%, horizon 12-11), WCN 6.9% (178.03, pre +1% to about entry, horizon 12-07).\n\nMarket: WSJ reported OpenAI annualized revenue stalled near $50B, about 20% below its internal Q4 target. AI names fell pre-market: NVDA -4.4%, AMD/AVGO/MU about -4.5%, ORCL -5.7%, CRWV -7.7%, QQQ -1.6%, SPY about -0.4%. Defensives were up (XLV +1.2%, XLP +1%). NFP printed -6K vs +86K expected, unemployment 4.0%. A 25bp Fed hike is still priced for 12-09. Quantum and cyber stocks rallied on the NSA post-quantum advisory.\n\nRows examined, none traded:\n- QNT/IONQ/RGTI/QBTS: theme spike with real news, 11% daily vol, and the screen regime favors momentum.\n- DXCM: now explained by the CMS draft CGM coverage LCD (comment period to mid-Jan, two downgrades). p~0.5.\n- BIIB: +18.7% on mixed lupus data, chasing at the 52w high.\n- BAH/SAIC/FFIV/NTSK/S/DOCU: earnings or sympathy gaps, poor entries.\n- RKT: it did not pop into the index close (-4.4% on 12-03), so no short.\n- HRL/VSXY/PHR/BLBD/AI: earnings gap-downs, small edge or high slippage.\n- ORCL/CRWV/NVDA shorts: the drop is already in pre-market, after +10-22% 5-day rebounds.\n\nLessons: the regime is momentum, since up-no-news screen rows have beaten SPY by 4-9%, so I will not short spikes. Search for the news before passing a move as unexplained. The calendar tool lags releases by 30+ minutes.\n\nNext session:\n- Check the 12-04 close of the AI complex. If it is red on heavy volume, consider ORCL/CRWV shorts.\n- Check whether quantum names (QNT around 53) and cyber names hold their gains.\n- Decisions due: WCN 12-07 (default close if it is still near 0%), ARDT 12-08 (take profit or extend with a tighter stop), VRTX 12-11.\n- Fed meeting 12-09.",
+ "feedback": "The economic_calendar tool still showed NFP as 'not out yet' about 3 minutes after the 08:30 NY release, so I had to find the print through web_search. Pre-market quotes also lag by roughly 13 minutes, so the morning's biggest macro event was not in any price I could see. A refreshed macro actual or a more recent pre-market snapshot would help. read_page failed on CNBC, medtechdive and moomoo, so the helper cannot be relied on for mainstream news sites. The 'earlier screens' stats are useful, but a column for mean return of the whole screen (not just the subsets) would help judge the regime.",
+ "total_cost": 0.7024252,
+ "seconds": 253,
+ "fill_at": "open"
+}
