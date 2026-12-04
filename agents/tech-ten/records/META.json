@@ -49,11 +49,16 @@
      "date": "2026-12-02",
      "thesis": "Capitulation-bounce long is +9.5% and showing relative strength (+2.3% on 12-01, premarket +0.2% while Nasdaq futures are -0.5 to -1%); analyst targets (Scotiabank 750, MS 720) remain well above price. Tighten the stop to lock the gain above cost ahead of Huang's Senate hearing, payrolls and the FOMC; decide again at the 12-04 horizon.",
      "horizon_end": "2026-12-04"
+    },
+    {
+     "date": "2026-12-04",
+     "thesis": "Capitulation-bounce long +6% vs cost with clear relative strength: flat premarket (IEX ~632) while QQQ is -1.5% on the OpenAI revenue-stall AI selloff, and META has no OpenAI exposure. Barclays PT 880 (Muse app). Extended 5 days through FOMC with the stop above cost (~601 vs cost 591.78). Risks: EU DSA scam-ads fine, AI-capex doubts.",
+     "horizon_end": "2026-12-11"
     }
    ],
    "order_id": "tech-ten-2026-11-23-03",
    "at": "open",
-   "horizon_end": "2026-12-04",
+   "horizon_end": "2026-12-11",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [

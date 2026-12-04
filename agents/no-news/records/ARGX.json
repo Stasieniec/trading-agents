@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Pre-market +13.9% (1124 vs 986.78) on 53k shares, 15% of an average day by 8:11 ET, at a new 52-week high (prior high 1070.81 in September). Peer IMVT is flat, so it is stock-specific, probably trial or regulatory news. The 10/8 gap of -12% on 9x volume has now been reversed. It is a $61B biotech with 0.1% slippage, and big-cap biotech gaps like SNY 11/24 have drifted for weeks. Price/volume only, cause not verified.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-04",
+     "thesis": "Gap +16% on 12/2 on 4x volume held and made a new high on 12/3 (1195, close at the high of the range). Trail the stop to below the 12/2 gap-day low 1121.7 (about 1113). Healthcare is rotating up pre-market while tech sells off. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-16"
+    }
+   ],
    "order_id": "no-news-2026-12-02-02",
    "at": "open",
    "horizon_end": "2026-12-16",

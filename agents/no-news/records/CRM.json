@@ -5,7 +5,7 @@
    "ticker": "CRM",
    "side": "short",
    "opened": "2026-12-03",
-   "bought_value": 0.0,
+   "bought_value": 4345.206955652369,
    "sold_value": 4087.1555041464508,
    "entry_qty": 23.68304920924659,
    "dividends": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 7,
    "target_pct": 12,
-   "closed": null,
-   "open_qty": -23.68304920924659
+   "closed": "2026-12-04",
+   "exit_reason": "close",
+   "return": -0.06315189284798534,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

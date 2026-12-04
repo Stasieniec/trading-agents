@@ -11,10 +11,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Down 14% from its high and hit by the Anthropic IPO flop (owns about 14.6% of ANT). Rebound candidate in a capitulation bounce, with a gap of +3.4% premarket, smaller than GOOGL or NVDA. Starter size, wide stop, 8-day horizon through PCE and Thanksgiving.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-04",
+     "thesis": "Rebound candidate holding above the 11-20 capitulation close (246.82) and range-bound 244-263; premarket -0.7% is better than QQQ -1.5%. AWS/Anthropic stake benefits relative to OpenAI weakness, but capex/ANT sector selling is a risk. Extended 5 days with a stop below the capitulation low zone; close if it closes under 246.8 with SPY near highs.",
+     "horizon_end": "2026-12-11"
+    }
+   ],
    "order_id": "tech-ten-2026-11-23-02",
    "at": "open",
-   "horizon_end": "2026-12-04",
+   "horizon_end": "2026-12-11",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [

@@ -1,0 +1,28 @@
+{
+ "ticker": "VEEV",
+ "trades": [
+  {
+   "ticker": "VEEV",
+   "side": "short",
+   "opened": "2026-12-04",
+   "bought_value": 0.0,
+   "sold_value": 3061.5817249072184,
+   "entry_qty": 12.557452863259563,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings gap-down of about -8.5% (after-hours -8.6%, pre-market 244.7 vs 267.48) breaks the 258-264 support held four times since 11/19, to a new 3-month low in a $43B stock with 0.1% slippage. App software is in a downtrend (MDB, CRM -32% from the high, ADBE, NOW weak) and GWRE and PATH also gap down on earnings. Price/volume only, cause not verified. Risk: CRM's gap-down reversed on 12/3, so dip buyers can show up.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-04-06",
+   "at": "open",
+   "horizon_end": "2026-12-16",
+   "probability": 0.53,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 6,
+   "target_pct": 10,
+   "closed": null,
+   "open_qty": -12.557452863259563
+  }
+ ]
+}

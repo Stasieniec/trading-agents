@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Pre-market +5.2% (265.90 vs 252.66) on 498k shares, 11% of an average day by 8:18 ET, while SPY is -1% and ACN and HPE are down, so it is stock-specific, cause unknown. It breaks the 3-month range high (259.87) in a $240B stock with 0.1% slippage. Small size, drift-continuation test. Price/volume only.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-04",
+     "thesis": "Gap +4.9% held and closed +8.7% on 3.1x volume (13.6M) near the high (close in range 0.82), a stock-specific breakout above the 3-month range in a $260B stock. Trail the stop to about 261, under the 12/3 low 261.2. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-15"
+    }
+   ],
    "order_id": "no-news-2026-12-03-04",
    "at": "open",
    "horizon_end": "2026-12-15",

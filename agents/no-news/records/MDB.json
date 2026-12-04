@@ -16,6 +16,11 @@
      "date": "2026-12-03",
      "thesis": "Gap-down drift worked: the short is +8% after the gap extended from -11.5% to -19% on 12/2. Stop tightened to 7.5% above today's price (about 288, still below the 295 entry) to protect the gain. CRM's -9% earnings gap this morning and weak app-software peers support more downside or at least no rebound. Price/volume only.",
      "horizon_end": "2026-12-11"
+    },
+    {
+     "date": "2026-12-04",
+     "thesis": "Short is +12%: the gap extended from -11.5% to -19% and 12/3 closed 260 near the low (close in range 0.14). Tighten the stop to about 273 (above the 12/2 close of about 271), target about -12% from the pre-market price (about 225). Risk: CRM reversed on 12/3, so software shorts can squeeze. Price/volume only.",
+     "horizon_end": "2026-12-11"
     }
    ],
    "order_id": "no-news-2026-12-02-03",

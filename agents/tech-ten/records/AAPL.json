@@ -44,10 +44,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Defensive leg of the starter basket. AAPL fell only 1.9% on a -5.7% QQQ day, with low vol (1.7%) and a smaller premarket gap (+1.4%) than the rest. It balances the basket if the bounce fails again and still participates if it holds. No company catalyst; this is a risk-balance trade.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-04",
+     "thesis": "Defensive risk-balance leg: only Mag7 name green premarket (+0.5%) while QQQ is -1.5% on OpenAI stalling at $50B revenue; no AI-capex or OpenAI exposure. Weak payrolls (-6K, wages +0.2%) lower the hike pressure. No company catalyst; lags in rebounds, holds in selloffs. Extended 5 days through FOMC 12-09.",
+     "horizon_end": "2026-12-11"
+    }
+   ],
    "order_id": "tech-ten-2026-11-23-04",
    "at": "open",
-   "horizon_end": "2026-12-04",
+   "horizon_end": "2026-12-11",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [
