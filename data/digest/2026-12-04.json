@@ -1,0 +1,2640 @@
+{
+ "date": "2026-12-04",
+ "built_at": "2026-12-04T13:33:10.214117+00:00",
+ "previous_session": "2026-12-03",
+ "intraday": false,
+ "sources": {
+  "index moves": "ok",
+  "economic calendar": "ok",
+  "movers": "ok",
+  "most actives": "ok",
+  "Alpaca news": "ok",
+  "CNBC feed 1": "ok",
+  "CNBC feed 2": "ok",
+  "MarketWatch feed 3": "ok",
+  "screen": "ok"
+ },
+ "etfs": [
+  {
+   "symbol": "SPY",
+   "name": "S&P 500",
+   "close": 739.18,
+   "day_pct": 0.04330996399859455,
+   "week_pct": 3.13659829775359,
+   "pre_pct": -0.5106875186016935,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Nasdaq 100",
+   "close": 672.16,
+   "day_pct": 0.885540179509503,
+   "week_pct": 6.030634297162152,
+   "pre_pct": -1.5174958343251554,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "IWM",
+   "name": "Russell 2000",
+   "close": 276.71,
+   "day_pct": -0.09387298263351385,
+   "week_pct": 2.9159073158031568,
+   "pre_pct": -0.3360919374074012,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "DIA",
+   "name": "Dow 30",
+   "close": 511.73,
+   "day_pct": -0.1716704707282357,
+   "week_pct": 2.086699782552315,
+   "pre_pct": 0.09575362007308019,
+   "pre_time": "2026-12-04T13:16:00Z"
+  },
+  {
+   "symbol": "XLK",
+   "name": "Technology",
+   "close": 167.09,
+   "day_pct": 1.8406777594929036,
+   "week_pct": 7.25335387380448,
+   "pre_pct": -2.507630618229695,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "XLC",
+   "name": "Communication",
+   "close": 108.63,
+   "day_pct": -1.7545446323595892,
+   "week_pct": 3.0840766748908788,
+   "pre_pct": 0.1472889625333762,
+   "pre_time": "2026-12-04T12:54:00Z"
+  },
+  {
+   "symbol": "XLY",
+   "name": "Consumer discretionary",
+   "close": 120.77,
+   "day_pct": -0.4861568885959122,
+   "week_pct": 2.791726955485574,
+   "pre_pct": 0.1904446468493859,
+   "pre_time": "2026-12-04T12:54:00Z"
+  },
+  {
+   "symbol": "XLP",
+   "name": "Consumer staples",
+   "close": 91.7,
+   "day_pct": 0.03272608268789501,
+   "week_pct": -0.6500541711809249,
+   "pre_pct": 0.992366412213741,
+   "pre_time": "2026-12-04T13:15:00Z"
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials",
+   "close": 56.6,
+   "day_pct": -1.0662471595874856,
+   "week_pct": 0.15926384710671648,
+   "pre_pct": 1.0954063604240227,
+   "pre_time": "2026-12-04T13:16:00Z"
+  },
+  {
+   "symbol": "XLV",
+   "name": "Health care",
+   "close": 182.52,
+   "day_pct": -0.7180156657963455,
+   "week_pct": -0.6315331010452896,
+   "pre_pct": 1.2163050624589111,
+   "pre_time": "2026-12-04T13:13:00Z"
+  },
+  {
+   "symbol": "XLI",
+   "name": "Industrials",
+   "close": 172.3,
+   "day_pct": 0.8309925093633153,
+   "week_pct": 5.737956428352264,
+   "pre_pct": -0.16831108531631944,
+   "pre_time": "2026-12-04T13:13:00Z"
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy",
+   "close": 62.83,
+   "day_pct": -1.2727844123192944,
+   "week_pct": 3.1691297208538582,
+   "pre_pct": 0.1909915645392335,
+   "pre_time": "2026-12-04T13:16:00Z"
+  },
+  {
+   "symbol": "XLB",
+   "name": "Materials",
+   "close": 52.2,
+   "day_pct": 1.2412723041117069,
+   "week_pct": 1.9332161687170446,
+   "pre_pct": 0.30651340996168397,
+   "pre_time": "2026-12-04T13:01:00Z"
+  },
+  {
+   "symbol": "XLU",
+   "name": "Utilities",
+   "close": 44.65,
+   "day_pct": 0.3370786516853963,
+   "week_pct": 2.384774134372858,
+   "pre_pct": 0.5375139977603638,
+   "pre_time": "2026-12-04T13:10:00Z"
+  },
+  {
+   "symbol": "XLRE",
+   "name": "Real estate",
+   "close": 43.89,
+   "day_pct": 0.22836263987211503,
+   "week_pct": 0.06839945280439075,
+   "pre_pct": 0.9797220323536138,
+   "pre_time": "2026-12-04T12:01:00Z"
+  },
+  {
+   "symbol": "TLT",
+   "name": "Long Treasuries",
+   "close": 79.87,
+   "day_pct": 0.08771929824562541,
+   "week_pct": -2.8818093385213905,
+   "pre_pct": 0.10016276449229533,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "GLD",
+   "name": "Gold",
+   "close": 342.82,
+   "day_pct": 2.2092364568736755,
+   "week_pct": 4.693846388761647,
+   "pre_pct": -2.7623825914473987,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "USO",
+   "name": "Oil",
+   "close": 140.18,
+   "day_pct": -3.6298638801045002,
+   "week_pct": 0.20730574022447268,
+   "pre_pct": -1.9688971322585402,
+   "pre_time": "2026-12-04T13:17:00Z"
+  },
+  {
+   "symbol": "UUP",
+   "name": "US dollar",
+   "close": 30.04,
+   "day_pct": 0.2670226969292422,
+   "week_pct": 1.4864864864864824,
+   "pre_pct": 0.13315579227695107,
+   "pre_time": "2026-12-04T13:15:00Z"
+  },
+  {
+   "symbol": "VIXY",
+   "name": "VIX short-term futures",
+   "close": 18.29,
+   "day_pct": 0.27412280701755165,
+   "week_pct": -21.43470790378008,
+   "pre_pct": 2.1869874248223287,
+   "pre_time": "2026-12-04T13:11:00Z"
+  }
+ ],
+ "movers": {
+  "gainers": [
+   {
+    "symbol": "ARQQ",
+    "pct": 39.12,
+    "price": 26.05
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "AI",
+    "pct": -34.46,
+    "price": 7.19
+   },
+   {
+    "symbol": "VSXY",
+    "pct": -28.32,
+    "price": 69.26
+   }
+  ],
+  "as_of": "2026-12-04T00:59:00.063044694Z"
+ },
+ "most_actives": [
+  {
+   "symbol": "RKT",
+   "volume": 272487987
+  },
+  {
+   "symbol": "NVDA",
+   "volume": 266189772
+  },
+  {
+   "symbol": "ANT",
+   "volume": 178751471
+  },
+  {
+   "symbol": "SNDK",
+   "volume": 152493428
+  },
+  {
+   "symbol": "INTC",
+   "volume": 101217600
+  },
+  {
+   "symbol": "MSTR",
+   "volume": 95853567
+  },
+  {
+   "symbol": "IONQ",
+   "volume": 82529725
+  },
+  {
+   "symbol": "IREN",
+   "volume": 77896229
+  },
+  {
+   "symbol": "NU",
+   "volume": 73259732
+  },
+  {
+   "symbol": "SPCX",
+   "volume": 68834779
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Mizuho Trust & Banking and Nasdaq Announce Strategic Partnership for Investor Relations Services",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:02:39Z",
+   "url": "https://www.taiwannews.com.tw/zh/news/6484895",
+   "line": "Mizuho Trust & Banking and Nasdaq have entered into a strategic partnership to provide enhanced investor relations and shareholder engagement services to Japanese listed companies.",
+   "symbols": [
+    "MFG"
+   ]
+  },
+  {
+   "title": "S&P Global Energy Announces Winners of 28th Annual Platts Global Energy Awards",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:01:57Z",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-energy-names-winners-of-28th-annual-platts-global-energy-awards-302957318.html",
+   "line": "S&P Global Energy recognized winners across 19 categories for leadership and innovation in the global energy sector during its 28th annual Platts Global Energy Awards.",
+   "symbols": [
+    "SPGI"
+   ]
+  },
+  {
+   "title": "Amazon UK Country Manager John Boumphrey to Step Down",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T12:31:27Z",
+   "url": "https://www.retailtechinnovationhub.com/home/2026/12/4/amazon-uk-head-honcho-john-boumphrey-to-step-down-and-leave-online-giant-in-january",
+   "line": "John Boumphrey, the VP and UK & Ireland Country Manager for Amazon, has announced his decision to leave the company in January 2027.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Amazon Signs 120-Launch Contract with Blue Origin",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T12:31:27Z",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company",
+   "line": "Amazon has entered into a contract for 120 launches with Blue Origin to deploy its satellite network, significantly expanding its launch capacity.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Amazon Removes AI Chatbot Toys Over Child Safety Concerns",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T11:32:24Z",
+   "url": "https://www.varindia.com/news/amazon-removes-ai-chatbot-toys-over-child-safety-concerns",
+   "line": "Amazon has reportedly removed certain AI-powered chatbot toys from its marketplace following concerns regarding child safety.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "S&P Global Reports November 2026 German Construction PMI",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T11:31:28Z",
+   "url": "https://www.finanzen.ch/nachrichten/zinsen/downturn-in-german-construction-sector-eases-1036824432",
+   "line": "S&P Global released survey results showing the German construction Purchasing Managers' Index (PMI) at 42.6 for November 2026.",
+   "symbols": [
+    "SPGI"
+   ]
+  },
+  {
+   "title": "S&P Global Ratings Releases 'Global Credit Outlook 2027' Report",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T11:31:28Z",
+   "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
+   "line": "S&P Global Ratings published its 'Global Credit Outlook 2027: Risk-Reward Reset' report, highlighting expectations for higher funding costs and increased risk compensation in the coming year.",
+   "symbols": [
+    "SPGI"
+   ]
+  },
+  {
+   "title": "Mizuho Securities USA LLC Acts as Co-Manager in Tender Offers and Consent Solicitations",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T10:01:24Z",
+   "url": "https://easternherald.com/press-release/occidental-announces-early-tender-results-and-upsize-in-cash-tender-offers-and-consent-solicitations-for-certain-of-its-senior-notes-and-debentures/",
+   "line": "Mizuho Securities USA LLC is serving as a co-manager for tender offers and consent solicitations, working alongside other financial institutions.",
+   "symbols": [
+    "MFG"
+   ]
+  },
+  {
+   "title": "RBC Analyst Note on Deutsche Bank's Valuation",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:02:39Z",
+   "url": "https://www.marketscreener.com/news/rbc-deutsche-bank-s-discount-set-to-narrow-on-expected-revenue-improvement-cost-discipline-ce7851d2da89f420",
+   "line": "RBC analysts suggest that Deutsche Bank's current valuation discount is likely to narrow, driven by anticipated improvements in revenue and continued cost discipline.",
+   "symbols": [
+    "DB"
+   ]
+  },
+  {
+   "title": "Banco Santander Completes Webster Acquisition and Updates US Financial Reporting",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:02:31Z",
+   "url": "https://www.investegate.co.uk/announcement/rns/banco-santander-s-a---bnc/us-reporting-update-global-business-disclosure/9908832",
+   "line": "Banco Santander has finalized its acquisition of Webster and announced adjustments to its US financial reporting structure effective from the fourth quarter of 2026.",
+   "symbols": [
+    "SAN"
+   ]
+  },
+  {
+   "title": "BNP Paribas Issues Neutral Rating for PACCAR Inc.",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:02:07Z",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/paccar-inc-bnp-paribas-gibt-neutrale-bewertung-ab-ce7851d2da8bf625",
+   "line": "BNP Paribas has initiated coverage on PACCAR Inc. with a neutral rating.",
+   "symbols": [
+    "PCAR"
+   ]
+  },
+  {
+   "title": "Commerzbank CEO Bettina Orlopp Addresses Staff Amid UniCredit Takeover Bid",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:01:59Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/commerzbank-aktie-unter-druck-ceo-orlopp-richtet-eindringlichen-appell-an-mitarbeiter-1036824476",
+   "line": "Commerzbank CEO Bettina Orlopp has called on employees to remain focused on daily operations and maintain stability as the bank faces an aggressive takeover bid from UniCredit.",
+   "symbols": [
+    "CBK"
+   ]
+  },
+  {
+   "title": "Citigroup Downgrades Anheuser-Busch InBev to Neutral",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:01:53Z",
+   "url": "https://www.quantisnow.com/insight/anheuser-busch-inbev-downgraded-by-citigroup-6816780",
+   "line": "Citigroup has downgraded its rating for Anheuser-Busch InBev from Buy to Neutral.",
+   "symbols": [
+    "BUD"
+   ]
+  },
+  {
+   "title": "Analyst Patrick Colville Upgrades Fortinet to Buy",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:01:36Z",
+   "url": "https://www.moomoo.com/hans/news/post/1006701071/scotiabank-upgrades-fortinet-ftntus-to-buy-rating-raises-target-price",
+   "line": "Analyst Patrick Colville has upgraded Fortinet, Inc. to a \"Buy\" rating and increased the price target.",
+   "symbols": [
+    "FTNT"
+   ]
+  },
+  {
+   "title": "Oracle Shares Decline Amid Market Concerns Over OpenAI Performance",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-04T13:01:36Z",
+   "url": "https://www.moomoo.com/hans/news/post/1006706331/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions",
+   "line": "Oracle shares experienced a decline of nearly 7% on December 4, 2026, as market sentiment reacted to reports regarding OpenAI's financial performance.",
+   "symbols": [
+    "ORCL"
+   ]
+  }
+ ],
+ "news_mentions": [
+  {
+   "symbol": "MFG",
+   "stories": 3
+  },
+  {
+   "symbol": "SPGI",
+   "stories": 3
+  },
+  {
+   "symbol": "AMZN",
+   "stories": 3
+  },
+  {
+   "symbol": "HOOD",
+   "stories": 2
+  },
+  {
+   "symbol": "DB",
+   "stories": 2
+  },
+  {
+   "symbol": "SAN",
+   "stories": 2
+  },
+  {
+   "symbol": "PCAR",
+   "stories": 2
+  },
+  {
+   "symbol": "CBK",
+   "stories": 2
+  },
+  {
+   "symbol": "BUD",
+   "stories": 2
+  },
+  {
+   "symbol": "FTNT",
+   "stories": 2
+  }
+ ],
+ "screen": {
+  "day": "2026-12-04",
+  "measured": 3037,
+  "built_at": "2026-12-04T13:33:38.657026+00:00",
+  "rows": [
+   {
+    "ticker": "BIIB",
+    "market_cap": 45546367111.0,
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "shortable": true,
+    "vs_industry": 18.323213667014027,
+    "pre": -0.08110300081103361,
+    "pre_volume": 9875.0,
+    "pre_volume_pct": 0.8947417634830109,
+    "after_hours": -0.36496350364964014,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 18.708360611545416,
+    "sd": 1.8861756514141368,
+    "z": 9.918673585632947,
+    "vol_x": 5.290753471326222,
+    "close": 308.25,
+    "avg_volume": 1103670.4,
+    "gap": 5.863210998575097,
+    "range_pos": 0.9746206174777596,
+    "r5": -3.5078592397161046,
+    "r20": 4.3144659141123975,
+    "from_high": -0.3136925166548177,
+    "from_low": 92.21835256556159,
+    "streak": 2
+   },
+   {
+    "ticker": "SAIC",
+    "market_cap": 7075463111.0,
+    "industry": "EDP Services",
+    "shortable": true,
+    "vs_industry": 12.975418910574444,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.7211254285376612,
+    "stories": 1,
+    "earnings": [
+     "2026-12-03 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": 12.779148056796231,
+    "sd": 1.8078934709602312,
+    "z": 7.068529347588609,
+    "vol_x": 4.150355529478768,
+    "close": 169.18,
+    "avg_volume": 421575.45,
+    "gap": 4.999666688887405,
+    "range_pos": 0.6364977865223811,
+    "r5": 3.6338514680483547,
+    "r20": -1.0422851111550946,
+    "from_high": -4.185308942628973,
+    "from_low": 108.65811544153922,
+    "streak": 3
+   },
+   {
+    "ticker": "BBTX",
+    "market_cap": 797236913.0,
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "shortable": false,
+    "vs_industry": 20.71294065571535,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 21.09808760024674,
+    "sd": 2.9884517442861904,
+    "z": 7.059872270176523,
+    "vol_x": 0.9566736265908626,
+    "close": 19.63,
+    "avg_volume": 221817.55,
+    "gap": -0.4318322023442289,
+    "range_pos": 0.9483695652173909,
+    "r5": -2.934131736526935,
+    "r20": 1.3125000000000053,
+    "from_high": -0.9586276488395606,
+    "from_low": 44.338235294117645,
+    "streak": 2
+   },
+   {
+    "ticker": "NTSK",
+    "market_cap": 15425908669.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": 31.68389828770062,
+    "pre": -0.729138536321905,
+    "pre_volume": 82188.0,
+    "pre_volume_pct": 1.1791964793521497,
+    "after_hours": 0.13691601404266507,
+    "stories": 0,
+    "earnings": [
+     "2026-12-02 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": 30.75564971751412,
+    "sd": 4.863454975145501,
+    "z": 6.3238273767701525,
+    "vol_x": 4.163433894525576,
+    "close": 37.03,
+    "avg_volume": 6969830.85,
+    "gap": 11.264124293785315,
+    "range_pos": 0.961672473867596,
+    "r5": 10.928319623971806,
+    "r20": 29.670329670329675,
+    "from_high": -0.5906040268456314,
+    "from_low": 383.10502283105023,
+    "streak": 2
+   },
+   {
+    "ticker": "BAH",
+    "market_cap": 11632546735.0,
+    "industry": "Professional Services",
+    "shortable": true,
+    "vs_industry": 11.264447481286622,
+    "pre": -0.1631654089333079,
+    "pre_volume": 2895.0,
+    "pre_volume_pct": 0.16213251922460445,
+    "after_hours": -0.06118702834999601,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 11.343249687748402,
+    "sd": 2.322754253770375,
+    "z": 4.883534135966233,
+    "vol_x": 2.155898229837715,
+    "close": 98.06,
+    "avg_volume": 1785576.4,
+    "gap": 1.9984103553991162,
+    "range_pos": 0.8856604788808179,
+    "r5": 4.323619995261785,
+    "r20": 1.2066191680073501,
+    "from_high": -10.119156736938583,
+    "from_low": 64.80672268907564,
+    "streak": 2
+   },
+   {
+    "ticker": "SGHC",
+    "market_cap": 5842883062.0,
+    "industry": "Services-Misc. Amusement & Recreation",
+    "shortable": true,
+    "vs_industry": 9.098385918619911,
+    "pre": 1.7391304347825987,
+    "pre_volume": 500.0,
+    "pre_volume_pct": 0.018560129297284737,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 9.211775878442552,
+    "sd": 1.942682008676479,
+    "z": 4.741782668136408,
+    "vol_x": 2.1923948570995324,
+    "close": 11.5,
+    "avg_volume": 2693946.75,
+    "gap": 7.312440645773988,
+    "range_pos": 0.892561983471075,
+    "r5": 0.5730659025787732,
+    "r20": -5.982142857142858,
+    "from_high": -27.490542244640604,
+    "from_low": 35.93380614657209,
+    "streak": 2
+   },
+   {
+    "ticker": "RSI",
+    "market_cap": 2977096026.0,
+    "industry": "Services-Misc. Amusement & Recreation",
+    "shortable": true,
+    "vs_industry": 17.786153419172802,
+    "pre": -1.4717273431448463,
+    "pre_volume": 914.0,
+    "pre_volume_pct": 0.02997670098632694,
+    "after_hours": 1.0658404337722693,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 17.899543378995443,
+    "sd": 3.8090262514827096,
+    "z": 4.699243900466117,
+    "vol_x": 2.142944816976744,
+    "close": 12.91,
+    "avg_volume": 3049034.65,
+    "gap": 8.40182648401826,
+    "range_pos": 0.6242774566473988,
+    "r5": -2.6666666666666727,
+    "r20": -12.609736632083003,
+    "from_high": -62.61222125687807,
+    "from_low": 18.7672493100276,
+    "streak": 1
+   },
+   {
+    "ticker": "SAIL",
+    "market_cap": 15674378884.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": 18.580347970357884,
+    "pre": -2.4034959941733436,
+    "pre_volume": 33884.0,
+    "pre_volume_pct": 0.6833015767359327,
+    "after_hours": 1.1831755280407918,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 before open"
+    ],
+    "date": "2026-12-03",
+    "r1": 17.652099400171384,
+    "sd": 3.9725557305685713,
+    "z": 4.443512085768758,
+    "vol_x": 2.0551065257962478,
+    "close": 27.46,
+    "avg_volume": 4958864.6,
+    "gap": 6.2982005141388075,
+    "range_pos": 0.8798798798798803,
+    "r5": 6.1874431301182975,
+    "r20": 22.906793048973164,
+    "from_high": -1.4357501794687644,
+    "from_low": 166.60194174757282,
+    "streak": 1
+   },
+   {
+    "ticker": "FFIV",
+    "market_cap": 22318377919.0,
+    "industry": "Computer Communications Equipment",
+    "shortable": true,
+    "vs_industry": 15.38112408491774,
+    "pre": -1.6177596325593235,
+    "pre_volume": 1900.0,
+    "pre_volume_pct": 0.23259744195454324,
+    "after_hours": 1.0461852513396375,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 18.14180634269864,
+    "sd": 3.610507137934883,
+    "z": 5.024725239312305,
+    "vol_x": 3.495626158128678,
+    "close": 391.9,
+    "avg_volume": 816861.95,
+    "gap": 7.322440612564796,
+    "range_pos": 0.8296795952782453,
+    "r5": 4.6864644807018685,
+    "r20": 0.17212743469727787,
+    "from_high": -18.91164907924685,
+    "from_low": 67.51084610288301,
+    "streak": 1
+   },
+   {
+    "ticker": "QNT",
+    "market_cap": 14917597119.0,
+    "industry": "EDP Services",
+    "shortable": true,
+    "vs_industry": 27.838916909700007,
+    "pre": -5.040071237756005,
+    "pre_volume": 235619.0,
+    "pre_volume_pct": 7.933122303258944,
+    "after_hours": 0.08904719501336977,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": 27.642646055921794,
+    "sd": 6.545746437869796,
+    "z": 4.222993713291105,
+    "vol_x": 4.117123442088702,
+    "close": 56.15,
+    "avg_volume": 2970066.4,
+    "gap": 9.615821777676747,
+    "range_pos": 0.8954501452081318,
+    "r5": 45.037916254533485,
+    "r20": 35.06294135707706,
+    "from_high": -35.30360640626801,
+    "from_low": 107.13901001202623,
+    "streak": 8
+   },
+   {
+    "ticker": "BLBD",
+    "market_cap": 1371689005.0,
+    "industry": "Construction/Ag Equipment/Trucks",
+    "shortable": true,
+    "vs_industry": -24.741655864940014,
+    "pre": -1.068067610781187,
+    "pre_volume": 3350.0,
+    "pre_volume_pct": 0.6707973096822883,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-02 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -24.216721481737924,
+    "sd": 2.228736110629788,
+    "z": -10.865674660287551,
+    "vol_x": 12.757399444980303,
+    "close": 43.78,
+    "avg_volume": 499405.7,
+    "gap": -22.67612947896832,
+    "range_pos": 0.5196629213483147,
+    "r5": 2.2658877677464995,
+    "r20": -0.13828867761451757,
+    "from_high": -47.49970020386137,
+    "from_low": 4.412115430479369,
+    "streak": -2
+   },
+   {
+    "ticker": "AI",
+    "market_cap": 1154737004.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": -33.52936309799946,
+    "pre": -0.6954102920723293,
+    "pre_volume": 119217.0,
+    "pre_volume_pct": 2.870888129496351,
+    "after_hours": -0.13908205841447474,
+    "stories": 0,
+    "earnings": [
+     "2026-12-02 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -34.45761166818596,
+    "sd": 3.3835868152595956,
+    "z": -10.183752789432212,
+    "vol_x": 7.921994451017809,
+    "close": 7.19,
+    "avg_volume": 4152617.4,
+    "gap": -18.869644484958982,
+    "range_pos": 0.021621621621621644,
+    "r5": 11.483739837398389,
+    "r20": -4.939341421143839,
+    "from_high": -56.15853658536585,
+    "from_low": 0.5594405594405494,
+    "streak": -1
+   },
+   {
+    "ticker": "VSXY",
+    "market_cap": 5534842837.0,
+    "industry": "Clothing/Shoe/Accessory Stores",
+    "shortable": true,
+    "vs_industry": -26.91745971303129,
+    "pre": 4.389257868899787,
+    "pre_volume": 85279.0,
+    "pre_volume_pct": 5.500685658703222,
+    "after_hours": -0.8930118394455788,
+    "stories": 1,
+    "earnings": [
+     "2026-12-03 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -28.32453689330435,
+    "sd": 3.3763605874736853,
+    "z": -8.389073429653374,
+    "vol_x": 8.41193123546281,
+    "close": 69.26,
+    "avg_volume": 1550334.0,
+    "gap": -18.7571147676705,
+    "range_pos": 0.05322580645161375,
+    "r5": 3.4804026558149515,
+    "r20": -3.879438973440774,
+    "from_high": -40.45730782093175,
+    "from_low": 69.83815595880334,
+    "streak": -3
+   },
+   {
+    "ticker": "PHR",
+    "market_cap": 641585920.0,
+    "industry": "Business Services",
+    "shortable": true,
+    "vs_industry": -16.609280540884313,
+    "pre": -0.1949563530552978,
+    "pre_volume": 200.0,
+    "pre_volume_pct": 0.02733890481987626,
+    "after_hours": 1.4548981571290032,
+    "stories": 0,
+    "earnings": [
+     "2026-12-02 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -17.519999999999992,
+    "sd": 2.4851576790474366,
+    "z": -7.049854481151242,
+    "vol_x": 2.657947105233733,
+    "close": 10.31,
+    "avg_volume": 731558.2,
+    "gap": 0.40000000000000036,
+    "range_pos": 0.026086956521739337,
+    "r5": 3.47682119205297,
+    "r20": 2.2076860179885527,
+    "from_high": -51.45951035781544,
+    "from_low": 32.6898326898327,
+    "streak": -1
+   },
+   {
+    "ticker": "DXCM",
+    "market_cap": 26680908960.0,
+    "industry": "Medical/Dental Instruments",
+    "shortable": true,
+    "vs_industry": -15.190068508544242,
+    "pre": 0.9085826111266293,
+    "pre_volume": 6091.0,
+    "pre_volume_pct": 0.15830383123600467,
+    "after_hours": 0.1540396980709957,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -15.924315430720416,
+    "sd": 2.3240107056616366,
+    "z": -6.852083508878169,
+    "vol_x": 4.588302311092993,
+    "close": 71.54,
+    "avg_volume": 3847664.3,
+    "gap": -13.838288870607595,
+    "range_pos": 0.24930408981065424,
+    "r5": 0.5316635160680594,
+    "r20": 2.5551404121971766,
+    "from_high": -22.73463656982395,
+    "from_low": 26.128349788434434,
+    "streak": -1
+   },
+   {
+    "ticker": "HRL",
+    "market_cap": 10737915985.0,
+    "industry": "Meat/Poultry/Fish",
+    "shortable": true,
+    "vs_industry": -10.24246253853509,
+    "pre": 1.2198872373141878,
+    "pre_volume": 47979.0,
+    "pre_volume_pct": 0.8947963171370455,
+    "after_hours": 0.05125576627369455,
+    "stories": 0,
+    "earnings": [
+     "2026-12-03 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -11.599456275487086,
+    "sd": 1.6759555596752553,
+    "z": -6.921100150015121,
+    "vol_x": 4.194162240583854,
+    "close": 19.51,
+    "avg_volume": 5362002.4,
+    "gap": -9.515178975985506,
+    "range_pos": 0.624521072796936,
+    "r5": -5.15685431886549,
+    "r20": 3.8099717779868314,
+    "from_high": -26.654135338345863,
+    "from_low": 4.3594543995720825,
+    "streak": -6
+   },
+   {
+    "ticker": "ELRY",
+    "market_cap": 569790920.0,
+    "industry": "Aerospace",
+    "shortable": false,
+    "vs_industry": -14.10357153357592,
+    "pre": -1.724137931034475,
+    "pre_volume": 3065.0,
+    "pre_volume_pct": 2.3902754392764756,
+    "after_hours": -1.724137931034475,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -13.432835820895528,
+    "sd": 2.885425908390805,
+    "z": -4.6554083339422805,
+    "vol_x": 1.1684430611434797,
+    "close": 5.8,
+    "avg_volume": 128227.9,
+    "gap": 0.14925373134329067,
+    "range_pos": 0.09900990099009868,
+    "r5": -35.514918190567855,
+    "r20": -34.31372549019607,
+    "from_high": -64.59096459096459,
+    "from_low": 1.754385964912264,
+    "streak": -6
+   },
+   {
+    "ticker": "QSPC",
+    "market_cap": 344635682.0,
+    "industry": "Military/Government/Technical",
+    "shortable": false,
+    "vs_industry": -18.000391473767863,
+    "pre": 5.283757338551842,
+    "pre_volume": 7289.0,
+    "pre_volume_pct": 3.5064172872289254,
+    "after_hours": 1.4285714285714235,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -16.775244299674252,
+    "sd": 4.04036591853945,
+    "z": -4.151912138130877,
+    "vol_x": 2.3823240778156207,
+    "close": 5.11,
+    "avg_volume": 207876.0,
+    "gap": -1.4657980456026065,
+    "range_pos": 0.11250000000000034,
+    "r5": -38.538538538538546,
+    "r20": -39.5371738060069,
+    "from_high": -55.2930883639545,
+    "from_low": 3.6511156186612714,
+    "streak": -1
+   },
+   {
+    "ticker": "DOO",
+    "market_cap": 4057059993.0,
+    "industry": "Industrial Specialties",
+    "shortable": true,
+    "vs_industry": -8.430826551622705,
+    "pre": 0.0,
+    "pre_volume": 163.0,
+    "pre_volume_pct": 0.09500332074490762,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-03 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": -8.354838709677415,
+    "sd": 2.277535152281571,
+    "z": -3.6683687192743304,
+    "vol_x": 4.99327545513439,
+    "close": 56.82,
+    "avg_volume": 171572.95,
+    "gap": 2.2741935483870934,
+    "range_pos": 0.0910344827586212,
+    "r5": -1.4778325123152691,
+    "r20": -0.24135156878519748,
+    "from_high": -30.61000183183734,
+    "from_low": 16.361223574513573,
+    "streak": -1
+   },
+   {
+    "ticker": "ASST",
+    "market_cap": 1497243045.0,
+    "industry": "Finance: Consumer Services",
+    "shortable": true,
+    "vs_industry": -18.412376781263866,
+    "pre": -1.1082693947144118,
+    "pre_volume": 934759.0,
+    "pre_volume_pct": 12.810795243135416,
+    "after_hours": 4.518329070758731,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -19.877049180327866,
+    "sd": 5.620141013243087,
+    "z": -3.5367527493510114,
+    "vol_x": 3.8923374002471287,
+    "close": 11.73,
+    "avg_volume": 7296650.85,
+    "gap": -12.909836065573776,
+    "range_pos": 0.04117647058823548,
+    "r5": 3.1712473572938826,
+    "r20": -29.138431752178118,
+    "from_high": -63.435162094763086,
+    "from_low": 67.0940170940171,
+    "streak": -2
+   },
+   {
+    "ticker": "ARQQ",
+    "market_cap": 453332807.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": false,
+    "vs_industry": 40.04707367032002,
+    "pre": -8.560460652591173,
+    "pre_volume": 118412.0,
+    "pre_volume_pct": 20.654624182805602,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-03",
+    "r1": 39.11882510013351,
+    "sd": 9.406829245419098,
+    "z": 4.158555883129637,
+    "vol_x": 15.450552668881755,
+    "close": 26.05,
+    "avg_volume": 573295.35,
+    "gap": 32.38985313751668,
+    "range_pos": 0.5263157894736843,
+    "r5": 88.19095477386938,
+    "r20": 24.83333333333335,
+    "from_high": -17.952755905511808,
+    "from_low": 192.36812570145904,
+    "streak": 2
+   },
+   {
+    "ticker": "REF",
+    "market_cap": 1063427760.0,
+    "industry": "Apparel",
+    "shortable": true,
+    "vs_industry": -5.711650017621767,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 1.0227651304830498,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -6.538661131292156,
+    "sd": 4.585788490961411,
+    "z": -1.4258531862470012,
+    "vol_x": 8.799681601653571,
+    "close": 18.01,
+    "avg_volume": 578771.85,
+    "gap": -1.660612350804358,
+    "range_pos": 0.20512820512820548,
+    "r5": -1.5329586101175297,
+    "r20": 13.419658622719254,
+    "from_high": -16.736014794267206,
+    "from_low": 51.98312236286922,
+    "streak": -4
+   },
+   {
+    "ticker": "JCAP",
+    "market_cap": 1115868054.0,
+    "industry": "Finance Companies",
+    "shortable": true,
+    "vs_industry": -6.123227948621274,
+    "pre": -0.0514933058702427,
+    "pre_volume": 500.0,
+    "pre_volume_pct": 0.20948181739721353,
+    "after_hours": -0.9268795056642798,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -6.634615384615383,
+    "sd": 1.9310197730309442,
+    "z": -3.4358091394380894,
+    "vol_x": 8.599848670335112,
+    "close": 19.42,
+    "avg_volume": 238684.2,
+    "gap": -6.874999999999998,
+    "range_pos": 0.4810126582278519,
+    "r5": -1.4684983420179987,
+    "r20": 3.5856573705179473,
+    "from_high": -20.540098199672663,
+    "from_low": 25.290322580645164,
+    "streak": -4
+   },
+   {
+    "ticker": "WLYB",
+    "market_cap": 2366598566.0,
+    "industry": "Books",
+    "shortable": false,
+    "vs_industry": -0.7378027800002518,
+    "pre": 1.8232518232518258,
+    "pre_volume": 880.0,
+    "pre_volume_pct": 260.66350710900474,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 before open"
+    ],
+    "date": "2026-12-03",
+    "r1": -0.5758157389635365,
+    "sd": 1.901720648036213,
+    "z": -0.30278671031843984,
+    "vol_x": 8.062796208530806,
+    "close": 46.62,
+    "avg_volume": 337.6,
+    "gap": -1.194284495628073,
+    "range_pos": 0.8787878787878808,
+    "r5": -8.342781187693028,
+    "r20": -7.733175914994095,
+    "from_high": -16.015132408575028,
+    "from_low": 59.876543209876544,
+    "streak": -2
+   },
+   {
+    "ticker": "RKT",
+    "market_cap": 42369795715.0,
+    "industry": "Finance: Consumer Services",
+    "shortable": true,
+    "vs_industry": -2.8998975624250853,
+    "pre": -0.26845637583893245,
+    "pre_volume": 78735.0,
+    "pre_volume_pct": 0.198984957852978,
+    "after_hours": -0.26845637583893245,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-03",
+    "r1": -4.364569961489084,
+    "sd": 3.3262936780838794,
+    "z": -1.3121420968467543,
+    "vol_x": 6.863773943807727,
+    "close": 14.9,
+    "avg_volume": 39568317.55,
+    "gap": -2.1181001283697043,
+    "range_pos": 0.12727272727272762,
+    "r5": 9.333333333333327,
+    "r20": 12.816799420709636,
+    "from_high": -38.83415435139573,
+    "from_low": 46.365422396856594,
+    "streak": -1
+   }
+  ],
+  "industry_moves": {
+   "AI": -0.928,
+   "ARQQ": -0.928,
+   "ASST": -1.465,
+   "BAH": 0.079,
+   "BBTX": 0.385,
+   "BIIB": 0.385,
+   "BLBD": 0.525,
+   "DOO": 0.076,
+   "DXCM": -0.734,
+   "ELRY": 0.671,
+   "FFIV": 2.761,
+   "HRL": -1.357,
+   "JCAP": -0.511,
+   "NTSK": -0.928,
+   "PHR": -0.911,
+   "QNT": -0.196,
+   "QSPC": 1.225,
+   "REF": -0.827,
+   "RKT": -1.465,
+   "RSI": 0.113,
+   "SAIC": -0.196,
+   "SAIL": -0.928,
+   "SGHC": 0.113,
+   "VSXY": -1.407,
+   "WLYB": 0.162
+  },
+  "mentions": {
+   "IBN": 1,
+   "HG": 1,
+   "EQNR": 1,
+   "EW": 1,
+   "HOOD": 2,
+   "VRT": 1,
+   "DB": 2,
+   "MFG": 3,
+   "FANG": 1,
+   "SAN": 2,
+   "OFG": 1,
+   "CRM": 1,
+   "BX": 1,
+   "SNY": 1,
+   "PCAR": 2,
+   "AMP": 1,
+   "PNC": 1,
+   "USB": 1,
+   "BG": 1,
+   "AEG": 1,
+   "CBK": 2,
+   "SPGI": 3,
+   "FMS": 1,
+   "TGS": 1,
+   "BUD": 2,
+   "AD": 1,
+   "TKO": 1,
+   "AIR": 1,
+   "TM": 1,
+   "KKR": 1,
+   "VMRK": 1,
+   "MC": 1,
+   "SPOT": 1,
+   "FTNT": 2,
+   "ORCL": 2,
+   "JPM": 2,
+   "PATH": 1,
+   "VC": 1,
+   "SON": 1,
+   "CDP": 1,
+   "CNM": 1,
+   "XHR": 1,
+   "T": 1,
+   "ATEN": 1,
+   "LFST": 1,
+   "PVH": 1,
+   "GWRE": 1,
+   "INGM": 1,
+   "VSTS": 1,
+   "OGN": 1,
+   "HALO": 1,
+   "MIAX": 1,
+   "PAY": 1,
+   "TTMI": 1,
+   "VSXY": 1,
+   "HLI": 1,
+   "DG": 1,
+   "PRMB": 1,
+   "TTAN": 1,
+   "SAIC": 1,
+   "SITE": 1,
+   "JXN": 1,
+   "VCYT": 1,
+   "GDDY": 1,
+   "EVR": 1,
+   "FCN": 1,
+   "CHD": 1,
+   "VEEV": 1,
+   "PKG": 1,
+   "CHYM": 1,
+   "ENS": 1,
+   "SII": 1,
+   "BIIB": 1,
+   "BLSH": 1,
+   "ETSY": 1,
+   "FIX": 1,
+   "HOG": 1,
+   "COO": 1,
+   "PAYC": 1,
+   "ULTA": 1,
+   "AKAM": 1,
+   "MAIN": 1,
+   "PNR": 1,
+   "NTRS": 1,
+   "PLSE": 1,
+   "MAIR": 1,
+   "S": 1,
+   "HST": 1,
+   "LAZ": 1,
+   "WFC": 1,
+   "PIPR": 1,
+   "FRT": 1,
+   "VLTO": 1,
+   "FDS": 1,
+   "HAL": 1,
+   "GH": 1,
+   "DXCM": 1,
+   "MDB": 1,
+   "ULS": 1,
+   "LLY": 1,
+   "PCVX": 1,
+   "FISV": 1,
+   "INSM": 1,
+   "CMG": 1,
+   "HD": 1,
+   "KIM": 1,
+   "RPM": 1,
+   "CPNG": 1,
+   "SUZ": 1,
+   "CBOE": 1,
+   "CORT": 1,
+   "RKT": 1,
+   "DKNG": 1,
+   "NWS": 1,
+   "COST": 1,
+   "ILMN": 1,
+   "RIVN": 1,
+   "OWL": 1,
+   "KR": 1,
+   "FITB": 1,
+   "MKC": 1,
+   "CART": 1,
+   "BNS": 1,
+   "EBAY": 1,
+   "VIK": 1,
+   "AEE": 1,
+   "FTS": 1,
+   "FFIV": 1,
+   "CVX": 1,
+   "ENTG": 1,
+   "AMZN": 3,
+   "SLF": 1,
+   "TSLA": 2,
+   "CHKP": 1,
+   "TEVA": 1,
+   "IEX": 1,
+   "GEV": 1,
+   "GOOG": 1,
+   "BDX": 1,
+   "TFC": 1,
+   "GS": 1,
+   "ANET": 1,
+   "FAST": 1,
+   "NKE": 1,
+   "MCO": 1,
+   "MNST": 1,
+   "SNDK": 1,
+   "WAB": 1,
+   "CM": 1,
+   "PM": 1,
+   "GWW": 1,
+   "BAC": 1,
+   "AVGO": 1,
+   "SNOW": 1,
+   "KO": 1,
+   "MO": 1,
+   "GILD": 1,
+   "BLK": 1,
+   "PLTR": 1,
+   "CVNA": 1,
+   "BRK.A": 1,
+   "REGN": 1,
+   "CRWD": 1,
+   "META": 1,
+   "NVDA": 1,
+   "TSM": 1,
+   "DEO": 1,
+   "CCEP": 1,
+   "SONY": 1,
+   "LTM": 1,
+   "BIDU": 1,
+   "UMC": 1,
+   "JAZZ": 1,
+   "RELX": 1,
+   "AZN": 1,
+   "NVGS": 1,
+   "CMCL": 1,
+   "NET": 1,
+   "ROP": 1,
+   "BIO": 1
+  },
+  "earnings": {
+   "CRM": [
+    "2026-12-02 time not given"
+   ],
+   "BMO": [
+    "2026-12-02 time not given"
+   ],
+   "SNOW": [
+    "2026-12-02 time not given"
+   ],
+   "BNS": [
+    "2026-12-02 time not given"
+   ],
+   "NTSK": [
+    "2026-12-02 time not given"
+   ],
+   "FIVE": [
+    "2026-12-02 time not given"
+   ],
+   "DCI": [
+    "2026-12-02 time not given"
+   ],
+   "DSGX": [
+    "2026-12-02 time not given"
+   ],
+   "VFS": [
+    "2026-12-02 time not given"
+   ],
+   "M": [
+    "2026-12-02 time not given"
+   ],
+   "SIG": [
+    "2026-12-02 time not given"
+   ],
+   "AEO": [
+    "2026-12-02 time not given"
+   ],
+   "KEN": [
+    "2026-12-02 time not given"
+   ],
+   "LYCA": [
+    "2026-12-02 time not given"
+   ],
+   "BLBD": [
+    "2026-12-02 time not given"
+   ],
+   "AI": [
+    "2026-12-02 time not given"
+   ],
+   "CBRL": [
+    "2026-12-02 time not given"
+   ],
+   "CXM": [
+    "2026-12-02 time not given"
+   ],
+   "PHR": [
+    "2026-12-02 time not given"
+   ],
+   "YB": [
+    "2026-12-02 time not given"
+   ],
+   "MEI": [
+    "2026-12-02 time not given"
+   ],
+   "WDH": [
+    "2026-12-02 time not given"
+   ],
+   "AOUT": [
+    "2026-12-02 time not given"
+   ],
+   "SY": [
+    "2026-12-02 time not given"
+   ],
+   "TLYS": [
+    "2026-12-02 time not given"
+   ],
+   "HNNA": [
+    "2026-12-02 time not given"
+   ],
+   "RY": [
+    "2026-12-03 time not given"
+   ],
+   "TD": [
+    "2026-12-03 time not given"
+   ],
+   "CM": [
+    "2026-12-03 time not given"
+   ],
+   "VEEV": [
+    "2026-12-03 time not given"
+   ],
+   "KR": [
+    "2026-12-03 time not given"
+   ],
+   "DG": [
+    "2026-12-03 time not given"
+   ],
+   "ULTA": [
+    "2026-12-03 time not given"
+   ],
+   "IOT": [
+    "2026-12-03 time not given"
+   ],
+   "DOCU": [
+    "2026-12-03 time not given"
+   ],
+   "BF.A": [
+    "2026-12-03 time not given"
+   ],
+   "BF.B": [
+    "2026-12-03 time not given"
+   ],
+   "GWRE": [
+    "2026-12-03 time not given"
+   ],
+   "COO": [
+    "2026-12-03 time not given"
+   ],
+   "HRL": [
+    "2026-12-03 time not given"
+   ],
+   "S": [
+    "2026-12-03 time not given"
+   ],
+   "SAIC": [
+    "2026-12-03 time not given"
+   ],
+   "TTAN": [
+    "2026-12-03 time not given"
+   ],
+   "PATH": [
+    "2026-12-03 time not given"
+   ],
+   "VSXY": [
+    "2026-12-03 time not given"
+   ],
+   "PVH": [
+    "2026-12-03 time not given"
+   ],
+   "AGX": [
+    "2026-12-03 time not given"
+   ],
+   "DOO": [
+    "2026-12-03 time not given"
+   ],
+   "IDT": [
+    "2026-12-03 time not given"
+   ],
+   "WLTH": [
+    "2026-12-03 time not given"
+   ],
+   "REX": [
+    "2026-12-03 time not given"
+   ],
+   "PD": [
+    "2026-12-03 time not given"
+   ],
+   "SWBI": [
+    "2026-12-03 time not given"
+   ],
+   "HOV": [
+    "2026-12-03 time not given"
+   ],
+   "CAL": [
+    "2026-12-03 time not given"
+   ],
+   "GCO": [
+    "2026-12-03 time not given"
+   ],
+   "KNOP": [
+    "2026-12-03 time not given"
+   ],
+   "CSIQ": [
+    "2026-12-03 time not given"
+   ],
+   "CURV": [
+    "2026-12-03 time not given"
+   ],
+   "CHPT": [
+    "2026-12-03 time not given"
+   ],
+   "BBW": [
+    "2026-12-03 time not given"
+   ],
+   "LE": [
+    "2026-12-03 time not given"
+   ],
+   "ZUMZ": [
+    "2026-12-03 time not given"
+   ],
+   "HUCK": [
+    "2026-12-03 time not given"
+   ],
+   "LX": [
+    "2026-12-03 time not given"
+   ],
+   "DSC": [
+    "2026-12-03 time not given"
+   ],
+   "NORD": [
+    "2026-12-03 time not given"
+   ],
+   "TPCS": [
+    "2026-12-03 time not given"
+   ],
+   "MNY": [
+    "2026-12-03 time not given"
+   ],
+   "DXLG": [
+    "2026-12-03 time not given"
+   ],
+   "DDC": [
+    "2026-12-03 time not given"
+   ],
+   "AREC": [
+    "2026-12-04 time not given"
+   ],
+   "SIDU": [
+    "2026-12-04 time not given"
+   ],
+   "TORO": [
+    "2026-12-04 time not given"
+   ],
+   "CMCM": [
+    "2026-12-04 before open"
+   ],
+   "JFIN": [
+    "2026-12-04 before open"
+   ],
+   "PVL": [
+    "2026-12-04 time not given"
+   ],
+   "TOUR": [
+    "2026-12-04 time not given"
+   ],
+   "AAME": [
+    "2026-12-04 time not given"
+   ],
+   "CELU": [
+    "2026-12-04 time not given"
+   ],
+   "SCLX": [
+    "2026-12-04 time not given"
+   ],
+   "ENLV": [
+    "2026-12-04 time not given"
+   ],
+   "TOL": [
+    "2026-12-07 after close"
+   ],
+   "ODC": [
+    "2026-12-07 after close"
+   ],
+   "MOMO": [
+    "2026-12-07 before open"
+   ],
+   "CURR": [
+    "2026-12-07 time not given"
+   ],
+   "HTT": [
+    "2026-12-07 time not given"
+   ],
+   "AIV": [
+    "2026-12-07 time not given"
+   ],
+   "GDEV": [
+    "2026-12-07 time not given"
+   ],
+   "LOT": [
+    "2026-12-07 time not given"
+   ],
+   "CBAT": [
+    "2026-12-07 time not given"
+   ],
+   "GDC": [
+    "2026-12-07 time not given"
+   ],
+   "IPST": [
+    "2026-12-07 time not given"
+   ],
+   "BHP": [
+    "2026-12-08 time not given"
+   ],
+   "SNPS": [
+    "2026-12-08 after close"
+   ],
+   "AZO": [
+    "2026-12-08 before open"
+   ],
+   "SUNB": [
+    "2026-12-08 before open"
+   ],
+   "CASY": [
+    "2026-12-08 after close"
+   ],
+   "SAIL": [
+    "2026-12-08 before open"
+   ],
+   "GME": [
+    "2026-12-08 time not given"
+   ],
+   "LULU": [
+    "2026-12-08 after close"
+   ],
+   "CNM": [
+    "2026-12-08 before open"
+   ],
+   "NAVN": [
+    "2026-12-08 after close"
+   ],
+   "OLLI": [
+    "2026-12-08 before open"
+   ],
+   "AVAV": [
+    "2026-12-08 after close"
+   ],
+   "BRZE": [
+    "2026-12-08 after close"
+   ],
+   "ASO": [
+    "2026-12-08 before open"
+   ],
+   "KFY": [
+    "2026-12-08 before open"
+   ],
+   "THO": [
+    "2026-12-08 before open"
+   ],
+   "BRC": [
+    "2026-12-08 before open"
+   ],
+   "UNFI": [
+    "2026-12-08 before open"
+   ],
+   "WLY": [
+    "2026-12-08 before open"
+   ],
+   "WLYB": [
+    "2026-12-08 before open"
+   ],
+   "DRVN": [
+    "2026-12-08 time not given"
+   ],
+   "GIII": [
+    "2026-12-08 before open"
+   ],
+   "YEXT": [
+    "2026-12-08 before open"
+   ],
+   "WOOF": [
+    "2026-12-08 after close"
+   ],
+   "MAMA": [
+    "2026-12-08 after close"
+   ],
+   "ARQQ": [
+    "2026-12-08 time not given"
+   ],
+   "BNED": [
+    "2026-12-08 after close"
+   ],
+   "GLOO": [
+    "2026-12-08 after close"
+   ],
+   "GENC": [
+    "2026-12-08 time not given"
+   ],
+   "DBI": [
+    "2026-12-08 before open"
+   ],
+   "ESOA": [
+    "2026-12-08 time not given"
+   ],
+   "VNCE": [
+    "2026-12-08 time not given"
+   ],
+   "ZENA": [
+    "2026-12-08 time not given"
+   ],
+   "DAVA": [
+    "2026-12-08 time not given"
+   ],
+   "HERE": [
+    "2026-12-08 time not given"
+   ],
+   "AVXL": [
+    "2026-12-08 time not given"
+   ],
+   "AFJK": [
+    "2026-12-08 time not given"
+   ],
+   "EVTL": [
+    "2026-12-08 time not given"
+   ],
+   "ANTA": [
+    "2026-12-08 before open"
+   ],
+   "VERU": [
+    "2026-12-08 before open"
+   ],
+   "YRD": [
+    "2026-12-08 time not given"
+   ],
+   "YQ": [
+    "2026-12-08 time not given"
+   ],
+   "MIND": [
+    "2026-12-08 after close"
+   ],
+   "ALZN": [
+    "2026-12-08 time not given"
+   ],
+   "FRGT": [
+    "2026-12-08 time not given"
+   ],
+   "AVGO": [
+    "2026-12-09 after close"
+   ],
+   "ADBE": [
+    "2026-12-09 after close"
+   ],
+   "CHWY": [
+    "2026-12-09 before open"
+   ],
+   "CPB": [
+    "2026-12-09 before open"
+   ],
+   "MTN": [
+    "2026-12-09 after close"
+   ],
+   "PLAB": [
+    "2026-12-09 before open"
+   ],
+   "VRSA": [
+    "2026-12-09 time not given"
+   ],
+   "DAKT": [
+    "2026-12-09 after close"
+   ],
+   "NWCL": [
+    "2026-12-09 time not given"
+   ],
+   "FEIM": [
+    "2026-12-09 after close"
+   ],
+   "CGNT": [
+    "2026-12-09 before open"
+   ],
+   "OXM": [
+    "2026-12-09 after close"
+   ],
+   "JILL": [
+    "2026-12-09 before open"
+   ],
+   "JACK": [
+    "2026-12-09 after close"
+   ],
+   "PPIH": [
+    "2026-12-09 before open"
+   ],
+   "ASYS": [
+    "2026-12-09 after close"
+   ],
+   "ELVA": [
+    "2026-12-09 time not given"
+   ],
+   "EH": [
+    "2026-12-09 time not given"
+   ],
+   "USAU": [
+    "2026-12-09 time not given"
+   ],
+   "CAAS": [
+    "2026-12-09 time not given"
+   ],
+   "KEQU": [
+    "2026-12-09 after close"
+   ],
+   "NTRB": [
+    "2026-12-09 time not given"
+   ],
+   "SPWH": [
+    "2026-12-09 after close"
+   ],
+   "LITB": [
+    "2026-12-09 time not given"
+   ],
+   "SJ": [
+    "2026-12-09 time not given"
+   ],
+   "CULP": [
+    "2026-12-09 time not given"
+   ],
+   "DLHC": [
+    "2026-12-09 after close"
+   ],
+   "AACG": [
+    "2026-12-09 time not given"
+   ],
+   "BRLS": [
+    "2026-12-09 time not given"
+   ],
+   "SKIL": [
+    "2026-12-09 after close"
+   ],
+   "OPHI": [
+    "2026-12-09 time not given"
+   ],
+   "CETY": [
+    "2026-12-09 time not given"
+   ],
+   "REBN": [
+    "2026-12-09 time not given"
+   ],
+   "ALAR": [
+    "2026-12-09 time not given"
+   ],
+   "EOCN": [
+    "2026-12-09 time not given"
+   ],
+   "EDVA": [
+    "2026-12-09 time not given"
+   ],
+   "BRTX": [
+    "2026-12-09 time not given"
+   ],
+   "AEXA": [
+    "2026-12-09 time not given"
+   ],
+   "COST": [
+    "2026-12-10 after close"
+   ],
+   "CIEN": [
+    "2026-12-10 before open"
+   ],
+   "BIRK": [
+    "2026-12-10 before open"
+   ],
+   "PL": [
+    "2026-12-10 after close"
+   ],
+   "FIZZ": [
+    "2026-12-10 time not given"
+   ],
+   "UEC": [
+    "2026-12-10 before open"
+   ],
+   "RH": [
+    "2026-12-10 time not given"
+   ],
+   "HUBG": [
+    "2026-12-10 time not given"
+   ],
+   "VZLA": [
+    "2026-12-10 time not given"
+   ],
+   "UROY": [
+    "2026-12-10 time not given"
+   ],
+   "NX": [
+    "2026-12-10 time not given"
+   ],
+   "MITK": [
+    "2026-12-10 after close"
+   ],
+   "QUIT": [
+    "2026-12-10 time not given"
+   ],
+   "SFIX": [
+    "2026-12-10 after close"
+   ],
+   "FWDI": [
+    "2026-12-10 time not given"
+   ],
+   "IMPP": [
+    "2026-12-10 time not given"
+   ],
+   "LOVE": [
+    "2026-12-10 before open"
+   ],
+   "VRA": [
+    "2026-12-10 before open"
+   ],
+   "DLTH": [
+    "2026-12-10 before open"
+   ],
+   "LEE": [
+    "2026-12-10 before open"
+   ],
+   "HOFT": [
+    "2026-12-10 before open"
+   ],
+   "ICG": [
+    "2026-12-10 time not given"
+   ],
+   "LAKE": [
+    "2026-12-10 after close"
+   ],
+   "DOYU": [
+    "2026-12-10 time not given"
+   ],
+   "MAYS": [
+    "2026-12-10 time not given"
+   ],
+   "RENT": [
+    "2026-12-10 before open"
+   ],
+   "RFL": [
+    "2026-12-10 time not given"
+   ],
+   "CMTL": [
+    "2026-12-10 time not given"
+   ],
+   "BCTX": [
+    "2026-12-10 time not given"
+   ],
+   "BZAI": [
+    "2026-12-10 time not given"
+   ],
+   "LIVE": [
+    "2026-12-10 before open"
+   ],
+   "SHPH": [
+    "2026-12-10 time not given"
+   ],
+   "PRT": [
+    "2026-12-10 time not given"
+   ],
+   "DTSS": [
+    "2026-12-10 time not given"
+   ],
+   "MTR": [
+    "2026-12-10 time not given"
+   ],
+   "SEGG": [
+    "2026-12-10 time not given"
+   ],
+   "CIIT": [
+    "2026-12-10 time not given"
+   ],
+   "ITP": [
+    "2026-12-10 time not given"
+   ],
+   "JOUT": [
+    "2026-12-11 before open"
+   ],
+   "MSB": [
+    "2026-12-11 time not given"
+   ],
+   "AXR": [
+    "2026-12-11 time not given"
+   ],
+   "PFX": [
+    "2026-12-11 time not given"
+   ],
+   "ZDGE": [
+    "2026-12-11 time not given"
+   ],
+   "EDSA": [
+    "2026-12-11 time not given"
+   ]
+  },
+  "premarket_movers": [
+   {
+    "ticker": "PD",
+    "pct": 13.478556841388723,
+    "z": 5.188242512573958,
+    "volume": 14026.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 1.0239155755108535
+   },
+   {
+    "ticker": "SWBI",
+    "pct": 10.133901399878265,
+    "z": 4.291083496270836,
+    "volume": 55279.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 6.878811148703848
+   },
+   {
+    "ticker": "DOCU",
+    "pct": 8.422575599582904,
+    "z": 3.4592006016362853,
+    "volume": 84293.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 3.603565936967329
+   },
+   {
+    "ticker": "TTD",
+    "pct": 9.133964817320695,
+    "z": 2.514070688921605,
+    "volume": 784021.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 3.299236205615905
+   },
+   {
+    "ticker": "S",
+    "pct": 10.534236267870579,
+    "z": 2.466591706610766,
+    "volume": 721866.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 6.905549836825384
+   },
+   {
+    "ticker": "AFL",
+    "pct": 1.9755485385798632,
+    "z": 2.0077120557043933,
+    "volume": 257.0,
+    "time": "2026-12-04T12:00:00Z",
+    "volume_pct": 0.013607636457325446
+   },
+   {
+    "ticker": "AVTR",
+    "pct": 3.82513661202184,
+    "z": 1.9567695654782573,
+    "volume": 2347.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 0.03386133132698814
+   },
+   {
+    "ticker": "FPI",
+    "pct": 5.005440696409158,
+    "z": 1.9279539386654723,
+    "volume": 3066.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 0.3224215647236316
+   },
+   {
+    "ticker": "NIQ",
+    "pct": 4.99120750293085,
+    "z": 1.9260495999150795,
+    "volume": 150.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 0.010187647640238573
+   },
+   {
+    "ticker": "SVC",
+    "pct": 7.604562737642584,
+    "z": 1.893134893768514,
+    "volume": 201.0,
+    "time": "2026-12-04T11:00:00Z",
+    "volume_pct": 0.011881023782499478
+   },
+   {
+    "ticker": "BDJ",
+    "pct": -12.654320987654321,
+    "z": -11.951474462892953,
+    "volume": 29265.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 6.03187588248261
+   },
+   {
+    "ticker": "CII",
+    "pct": -9.956709956709965,
+    "z": -6.755723895307078,
+    "volume": 516.0,
+    "time": "2026-12-04T12:00:00Z",
+    "volume_pct": 0.5184892669707265
+   },
+   {
+    "ticker": "FRHC",
+    "pct": -14.58831568158524,
+    "z": -5.301345115744844,
+    "volume": 13794.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 9.05592595595527
+   },
+   {
+    "ticker": "VEEV",
+    "pct": -8.404366681621067,
+    "z": -4.401980937634439,
+    "volume": 16139.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 1.080580333036211
+   },
+   {
+    "ticker": "PATH",
+    "pct": -9.553023663453109,
+    "z": -3.2954015306972066,
+    "volume": 1074748.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 4.1604480482037
+   },
+   {
+    "ticker": "GWRE",
+    "pct": -10.324288550628724,
+    "z": -2.993780550891101,
+    "volume": 4855.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 0.4812217700367538
+   },
+   {
+    "ticker": "BST",
+    "pct": -6.619987269255256,
+    "z": -2.4112561316274332,
+    "volume": 300.0,
+    "time": "2026-12-04T12:00:00Z",
+    "volume_pct": 0.21101334940786137
+   },
+   {
+    "ticker": "BWLP",
+    "pct": -5.076791808873726,
+    "z": -2.339745690069772,
+    "volume": 3292.0,
+    "time": "2026-12-04T13:00:00Z",
+    "volume_pct": 0.5913060940361697
+   },
+   {
+    "ticker": "GLPI",
+    "pct": -2.6666666666666616,
+    "z": -2.1054874722764945,
+    "volume": 1600.0,
+    "time": "2026-12-04T12:00:00Z",
+    "volume_pct": 0.05932921719584682
+   },
+   {
+    "ticker": "KEP",
+    "pct": -3.960396039603964,
+    "z": -1.6293501997568074,
+    "volume": 4857.0,
+    "time": "2026-12-04T11:00:00Z",
+    "volume_pct": 0.31621665039846913
+   }
+  ]
+ },
+ "economy": [
+  {
+   "date": "2026-12-03",
+   "time": "05:30",
+   "event": "Challenger Job Cuts",
+   "actual": "5.6%",
+   "consensus": "",
+   "previous": "-71.3%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "05:30",
+   "event": "Challenger Job Cuts",
+   "actual": "75.321K",
+   "consensus": "",
+   "previous": "43.994K"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:30",
+   "event": "Continuing Jobless Claims",
+   "actual": "1,730K",
+   "consensus": "1,720K",
+   "previous": "1,686K"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:30",
+   "event": "Initial Jobless Claims",
+   "actual": "181K",
+   "consensus": "192K",
+   "previous": "191K"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:30",
+   "event": "Jobless Claims 4-Week Avg.",
+   "actual": "194.00K",
+   "consensus": "",
+   "previous": "196.50K"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:45",
+   "event": "S&P Global Composite PMI",
+   "actual": "53.7",
+   "consensus": "54.6",
+   "previous": "55.9"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "09:45",
+   "event": "S&P Global Services PMI",
+   "actual": "53.8",
+   "consensus": "54.7",
+   "previous": "56.1"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "Durables Excluding Defense",
+   "actual": "0.4%",
+   "consensus": "",
+   "previous": "0.4%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "Durables Excluding Transport",
+   "actual": "0.5%",
+   "consensus": "0.5%",
+   "previous": "0.5%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "Factory Orders",
+   "actual": "1.0%",
+   "consensus": "0.4%",
+   "previous": "2.0%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "Factory orders ex transportation",
+   "actual": "1.3%",
+   "consensus": "",
+   "previous": "1.4%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Non-Manufacturing Business Activity",
+   "actual": "59.4",
+   "consensus": "",
+   "previous": "53.8"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Non-Manufacturing Employment",
+   "actual": "48.9",
+   "consensus": "51.4",
+   "previous": "51.4"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Non-Manufacturing New Orders",
+   "actual": "61.9",
+   "consensus": "56.1",
+   "previous": "55.9"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Non-Manufacturing PMI",
+   "actual": "55.8",
+   "consensus": "54.6",
+   "previous": "54.5"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Non-Manufacturing Prices",
+   "actual": "68.5",
+   "consensus": "70.8",
+   "previous": "73.0"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:30",
+   "event": "Natural Gas Storage",
+   "actual": "-24B",
+   "consensus": "-22B",
+   "previous": "-24B"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:30",
+   "event": "4-Week Bill Auction",
+   "actual": "4.100%",
+   "consensus": "",
+   "previous": "4.115%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "11:30",
+   "event": "8-Week Bill Auction",
+   "actual": "4.160%",
+   "consensus": "",
+   "previous": "4.120%"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:30",
+   "event": "Fed's Balance Sheet",
+   "actual": "6,738B",
+   "consensus": "",
+   "previous": "6,732B"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "16:30",
+   "event": "Reserve Balances with Federal Reserve Banks",
+   "actual": "2.911T",
+   "consensus": "",
+   "previous": "2.928T"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Average Hourly Earnings",
+   "actual": "",
+   "consensus": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Average Hourly Earnings",
+   "actual": "",
+   "consensus": "3.0%",
+   "previous": "3.1%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Average Weekly Hours",
+   "actual": "",
+   "consensus": "34.4",
+   "previous": "34.4"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Government Payrolls",
+   "actual": "",
+   "consensus": "",
+   "previous": "6.0K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Manufacturing Payrolls",
+   "actual": "",
+   "consensus": "15K",
+   "previous": "19K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Nonfarm Payrolls",
+   "actual": "",
+   "consensus": "92K",
+   "previous": "165K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Participation Rate",
+   "actual": "",
+   "consensus": "",
+   "previous": "61.9%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Private Nonfarm Payrolls",
+   "actual": "",
+   "consensus": "86K",
+   "previous": "159K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "U6 Unemployment Rate",
+   "actual": "",
+   "consensus": "",
+   "previous": "7.9%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Unemployment Rate",
+   "actual": "",
+   "consensus": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "Michigan 1-Year Inflation Expectations",
+   "actual": "",
+   "consensus": "",
+   "previous": "3.7%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "Michigan 5-Year Inflation Expectations",
+   "actual": "",
+   "consensus": "",
+   "previous": "3.3%"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "Michigan Consumer Expectations",
+   "actual": "",
+   "consensus": "",
+   "previous": "52.9"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "Michigan Consumer Sentiment",
+   "actual": "",
+   "consensus": "53.4",
+   "previous": "51.5"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "Michigan Current Conditions",
+   "actual": "",
+   "consensus": "",
+   "previous": "49.4"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "13:00",
+   "event": "U.S. Baker Hughes Oil Rig Count",
+   "actual": "",
+   "consensus": "469",
+   "previous": "470"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "13:00",
+   "event": "U.S. Baker Hughes Total Rig Count",
+   "actual": "",
+   "consensus": "",
+   "previous": "607"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Aluminium speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-2.3K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Copper speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "9.6K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Corn speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "5.3K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Crude Oil speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "52.4K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Gold speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "157.3K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Nasdaq 100 speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "14.4K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Natural Gas speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-257.5K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC S&P 500 speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-52.2K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Silver speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "15.8K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Soybeans speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "155.7K"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "15:30",
+   "event": "CFTC Wheat speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-64.6K"
+  }
+ ],
+ "summary": "**Market summary, December 4, 2026 (data as of 13:33 UTC)**\n\nIn the previous session, the S&P 500 (SPY) was flat at +0.04%, while the Nasdaq 100 (QQQ) rose 0.89%, led by technology (XLK, +1.84%). The Russell 2000 (IWM) and Dow (DIA) each slipped slightly. Communication services (XLC, -1.75%) and energy (XLE, -1.27%) were the weakest sectors. Gold (GLD) gained 2.21%, and oil (USO) fell 3.63%.\n\nPre-market, SPY was down 0.51%, QQQ down 1.52%, and XLK down 2.51%. Pre-market readings on individual stocks often rest on thin volume. For example, FRHC's -14.6% move came on about 9% of an average day's volume.\n\nYesterday's data showed the ISM Non-Manufacturing PMI at 55.8 against a 54.6 consensus, and initial jobless claims at 181K against 192K expected. The S&P Global Composite PMI came in at 53.7, below its 54.6 consensus. November nonfarm payrolls are due at 08:30 New York time, with a consensus of 92K and unemployment expected at 4.1%.",
+ "usage": {
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 6689,
+   "output_tokens": 934,
+   "output_tokens_details": {
+    "thinking_tokens": 508
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  },
+  "cost": 0.0011359
+ }
+}
