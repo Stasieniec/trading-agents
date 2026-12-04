@@ -5,7 +5,7 @@
    "ticker": "VEEV",
    "side": "short",
    "opened": "2026-12-04",
-   "bought_value": 0.0,
+   "bought_value": 3251.773678708762,
    "sold_value": 3061.5817249072184,
    "entry_qty": 12.557452863259563,
    "dividends": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 6,
    "target_pct": 10,
-   "closed": null,
-   "open_qty": -12.557452863259563
+   "closed": "2026-12-04",
+   "exit_reason": "stop",
+   "return": -0.062122122122122155,
+   "spy_return": -0.008214027870482643,
+   "excess": -0.07033614999260479,
+   "beat_spy": false
   }
  ]
 }
