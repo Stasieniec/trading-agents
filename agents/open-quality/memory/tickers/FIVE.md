@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-03: bought 4% at the open after Q3 FY26 (12-02 AMC) beat/raise: adj EPS 1.55 vs 1.16-1.19, rev 1.30B +25.4% vs 1.23B, comps +15.9% (guide 8-10%), adj GM +190bp to 35.8% (lower tariff costs; adj EPS EXCLUDES tariff refunds), adj op margin 8% (+360bp), $400M buyback in Q3. FY EPS guide 10.57-10.81 vs 10.34-10.38 consensus; Q4 EPS guide 5.20-5.44 vs 5.03 but Q4 rev guide 1.91-1.95B (mid 1.93B) is below 1.945B consensus, Q4 comps +4-6% and QTD is in line with that (decel vs 15.9%; CFO: 'balanced', traffic-driven, 20% two-year stack). Stock closed 207.26 (-2.8% 12-02, -18% over 60d, 21% below the 52w high 263.9), pre +6.9% (~221.5). Plan: stop 8.5% (below the 12-02 low 203 / ~202), target +11% (~245, Nov 9-12 level), horizon 6d. Exit signal: gap fully filled (<207) on volume.
+12-04: day 1 (12-03): opened ~217.25 (my fill), closed 213.97 (+3.2% vs prior close 207.25; gap +4.7%, closed at 0.13 of range near the low, 3.4x volume) = gap faded 1.5% below my fill. Pre today +1.2% (216.5, thin). Hold: stop 198.58, target 240.90, horizon 12-11; exit rule: close below ~207 (gap fully filled). Rotation out of tech pre-market (XLP/XLV/XLF +1%) is mildly supportive.
 
 ## Log
 
 - 2026-12-03: 2026-12-03: Opened long 4% FIVE at the open (pre +6.9% ~221.5). Evidence: clean beat/raise, margin expansion, buyback, oversold base; drift scorecard (ANF/DKS/HPQ). Risks: QTD comps decel, macro (futures -1.2% on encryption/crypto crash, NVDA hearing, NFP 12-04, FOMC 12-09), gap fade (GTLB lesson).
+- 2026-12-04: 2026-12-04: held. Day-1 close 213.97 vs fill 217.25 (-1.5%); no new news; Truist PT 284.
