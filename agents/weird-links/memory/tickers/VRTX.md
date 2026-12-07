@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-04: Holding 5% long (fill ~516.6; 12-03 close 532.75, -1.3%; pre-mkt ~540 on thin volume while XLV +1.2% pre as tech sells off on OpenAI report). Stop 485, target 552, horizon 12-11. No new Vertex news (BofA PT 679, insider sale small). Decide close/extend by 12-11 or let target exit.
+12-07: Holding 5% (fill 516.6). 12-04 close 547.34 (+2.7%), pre-mkt ~551.8 vs target 552.23 so the target will likely fire at the open. Pre-news close was 564.12 (11-25), 52w high 571.75; XLV +1.6% Fri and +0.9% pre (defensive rotation out of AI). Retrace thesis is essentially complete (fair loss from a 3-month PDUFA delay ~1-3%); remaining upside to 564 is ~2% vs 2.5% daily vol, so do not extend without a new catalyst. Horizon ends 12-11: close then if still open.
 
 ## Log
 
@@ -11,3 +11,4 @@
 - 2026-12-02: 2026-12-02: held. No new info beyond Evercore reassurance. XLV pre-mkt +1.2% after -1.4% on 12-01 (drug distributors/hospitals).
 - 2026-12-03: 2026-12-03: Held. Scan: VRTX 539.87, 20d -6%, -5.6% from 52w high. Pre-market -1.3% thin. No news except BofA PT raise.
 - 2026-12-04: 2026-12-04: Held. Health care rotation bid during AI selloff; no company news. No change.
+- 2026-12-07: 12-07: held; target ~hit pre-mkt; no extend (thesis played out).
