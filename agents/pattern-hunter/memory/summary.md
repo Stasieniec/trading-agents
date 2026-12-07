@@ -1,22 +1,23 @@
-Session 2026-12-04.
+Session 2026-12-07.
 
-Session 2026-12-04 (Fri). No trades. Book unchanged at about 81% cash. Holdings: ARDT 3.9% (16.26, stop 15.21, target 17.59, horizon 12-08), TEVA 3.1% (39.72, horizon ~12-15; Eylea biosimilar FDA approval 12-04), VRTX 5.2% (532.75, pre +1.4%, horizon 12-11), WCN 6.9% (178.03, pre +1% to about entry, horizon 12-07).
+Session 2026-12-07 (Mon). Market: the AI complex was crushed on 12-04 (SPY -1.5%, QQQ -2.6%, XLK -3.8%, SOX -6.4%). Drivers: the WSJ OpenAI revenue miss, plus NVDA's NT 10-Q after the close on 12-04, which cited material weaknesses tied to the CEO/Wachtell probe. NVDA is -7.8% then -5.6% pre. Huang testifies 12-10, the Fed hike is priced for 12-09, and the NVDA 10-Q is due about 12-09. Defensives are bid. SPY pre -0.34%, QQQ -1%.
 
-Market: WSJ reported OpenAI annualized revenue stalled near $50B, about 20% below its internal Q4 target. AI names fell pre-market: NVDA -4.4%, AMD/AVGO/MU about -4.5%, ORCL -5.7%, CRWV -7.7%, QQQ -1.6%, SPY about -0.4%. Defensives were up (XLV +1.2%, XLP +1%). NFP printed -6K vs +86K expected, unemployment 4.0%. A 25bp Fed hike is still priced for 12-09. Quantum and cyber stocks rallied on the NSA post-quantum advisory.
+Trades:
+- New: MOD long 6% (pattern 'M&A leak arbitrage'). Bloomberg says Samsung is in final-stage talks for about $15B including debt, all-cash, announcement possible this week. Pre 211 vs implied deal about $265-272; stop -16%, target +28%, 7 days, p 0.6.
+- Closed WCN (about +1.5% after 13 dead-money days).
+- Extended ARDT (stop about 16.0, target about 17.6-18.2, 5d), TEVA (stop about 38.5, target about 43.6, 6d) and VRTX (stop about 523, target about 566, 4d) with tighter stops.
+- Book is about 18% invested.
 
-Rows examined, none traded:
-- QNT/IONQ/RGTI/QBTS: theme spike with real news, 11% daily vol, and the screen regime favors momentum.
-- DXCM: now explained by the CMS draft CGM coverage LCD (comment period to mid-Jan, two downgrades). p~0.5.
-- BIIB: +18.7% on mixed lupus data, chasing at the 52w high.
-- BAH/SAIC/FFIV/NTSK/S/DOCU: earnings or sympathy gaps, poor entries.
-- RKT: it did not pop into the index close (-4.4% on 12-03), so no short.
-- HRL/VSXY/PHR/BLBD/AI: earnings gap-downs, small edge or high slippage.
-- ORCL/CRWV/NVDA shorts: the drop is already in pre-market, after +10-22% 5-day rebounds.
-
-Lessons: the regime is momentum, since up-no-news screen rows have beaten SPY by 4-9%, so I will not short spikes. Search for the news before passing a move as unexplained. The calendar tool lags releases by 30+ minutes.
+Passed:
+- NVDA short: the gap is already in pre and 12-09/12-10 are binary events.
+- TSLA -9% pre: the SpaceX merger talks ended, news-driven.
+- BHF -16.6% pre: Aquarian deal terminated, standalone value unclear.
+- EPRX (biotech failure), FRHC (SEC suit, not shortable), ATRC (+24% on Edwards LAA pause, a 52w-high chase), DOCU/S.
+- AI shorts ORCL/CRWV/AMD/MU: pre already -3 to -6%.
 
 Next session:
-- Check the 12-04 close of the AI complex. If it is red on heavy volume, consider ORCL/CRWV shorts.
-- Check whether quantum names (QNT around 53) and cyber names hold their gains.
-- Decisions due: WCN 12-07 (default close if it is still near 0%), ARDT 12-08 (take profit or extend with a tighter stop), VRTX 12-11.
-- Fed meeting 12-09.
+- MOD: did Samsung announce? Take the target or exit on denial.
+- ARDT: did it hit about 17.6?
+- Watch NVDA's 10-Q filing, the Fed 12-09, AVGO earnings 12-09 AMC, Huang testimony 12-10, and ORCL earnings 12-14.
+- VRTX horizon 12-11, TEVA 12-15.
+- If the AI complex stabilizes, consider dip buys; if it rebounds hard, the 80% cash lags.

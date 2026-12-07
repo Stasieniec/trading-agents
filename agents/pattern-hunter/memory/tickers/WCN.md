@@ -2,8 +2,9 @@
 
 ## Current view
 
-11-18: Long 7% opened for headline-overreaction bounce. Fell -8% on 11-17 (2.4x vol, closed 0.14 in range, WM/RSG only -1%) after a methane eruption/500ft trash geyser at Chiquita Canyon landfill (6 workers hospitalized, LA County health order for hotels/air purifiers). Leak capped, evacuation lifted; Citi (Neutral, PT 192) sees no change to 2027-28 cash remediation costs. Risks: 10-Q says CARB penalties 'could be substantial', civil suits ongoing, stock had run +27% in 6 weeks (from 155 to 197). Wrong if new regulatory/closure/liability news or stock breaks <171.
+12-07: horizon expired; closed at the open (~+1.5% vs 179.89 entry, pre 182.6). Thesis (headline overreaction retrace) stalled: stock peaked 187.3 on 11-25, back to 178 on 12-03, range 178-188, never approached the 197 pre-incident level. Redburn initiated Buy 12-07, defensive rotation helping, but no edge left.
 
 ## Log
 
 - 2026-11-18: 2026-11-18: Bought WCN ~7% at open as 'headline overreaction' reversal. Sources: tipranks/Citi note, finimize, ktla, gurufocus. Stop -6%, target +6%, 6 days.
+- 2026-12-07: 12-07: closed WCN after 13 trading days, roughly +1.5%. Dead money for 3 weeks; freed risk budget.
