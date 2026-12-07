@@ -1,11 +1,11 @@
-Session 2026-12-04.
+Session 2026-12-07.
 
-Session 2026-12-04. Market: SPY +0.04% on 12/3, pre-market -0.5%. QQQ -1.5%, XLK -2.5%, NVDA -4.3%, AVGO -4.5%, INTC -5%, MSFT -2.4%, while XLV/XLF/XLP/XLRE are +1%: rotation out of tech. App-software earnings after the close: VEEV -8.6%, GWRE -11.7%, PATH -12.5%, with DOCU +4% to +8% and S +10-14% after-hours.
+Session 2026-12-07. Market: SPY -1.5% on 12/4 (QQQ -2.6%, XLK -3.8%), pre-market SPY -0.3%, QQQ -0.9%, XLK -1.6%. AI/tech unwind continues: NVDA -7.8% then -5.5% pre-market, AVGO and AMD -8%, ORCL -9.4%, AI-power names (VRT, GEV, POWL, FIX) -5 to -7%. Rotation into healthcare (XLV +1.6%, pre-market +0.7%), staples, real estate and gold. TSLA is -8.6% pre-market on 5.3M shares, cause unknown.
 
-Actions: Closed CRM short (about -5%): 12/3 it opened 172.44, ran to 183 and closed 182.88 at the high of the day on 3.3x volume, a reversal that kills the gap-extension thesis. Closed PDD (about +3%): the breakout failed (12/3 opened 85.06, not the +2.8% pre-market print), the range is 83-89 and the stop was inside the noise. Extended IBM (+8.7% on 3.1x volume, stop trailed to about 261, target +7%), ARGX (stop trailed to about 1113, target +12%) and MDB short (stop to about 273, target about 225, horizon 12/11). Opened a VEEV short of 3%: earnings gap-down to a new 3-month low through 258-264 support, in a $43B stock with 0.1% slippage.
+Holdings unchanged: GKOS (stop 253.19, horizon 12/14), ARGX (stop 1116.69, horizon 12/16), SNY (stop 51.65, horizon 12/9, decide then), IBM (pre-market +1.8%, stop 264.61), MDB short (pre-market -1.4%, stop 274.42, target 226.75, horizon 12/11). VEEV short was stopped 12/4 (-6.2%) after it opened -9% and closed at the high of the day, the second software gap-down reversal after CRM.
 
-Skipped: GWRE (thin print, already -34% from the high), PATH (small cap, 0.25% slippage, -42% from the high), DOCU and S (software gap-ups on earnings failed with GTLB and ZS, cyber after a +13% day), TTD (+8.7% pre-market, cause unknown), semis (chasing a -4% pre-market move), AI, ARQQ and IONQ (small, speculative).
+New: bought S (SentinelOne) 2.5%. It rose 20% on earnings on 3.7x volume with a close at 0.89 of range, against a -3.8% tech day. It is at a 52-week high, the pre-market holds, and the stop is under the gap-day open 29.21.
 
-Holding: GKOS (stop 253, horizon 12/14), SNY (stop 51.65, horizon 12/9). Gross exposure is about 28% after the changes.
+Skipped: MOD (+48% pre-market, cause unknown, peers down, past +27% gap faded), BHF (-16.6% pre-market, cause unknown, small cap), TSLA, NVDA, AVGO, AMD (sector sell-off with no stock-specific edge), ORCL (earnings this week), DOCU (faded off the high), EPRX (small biotech -63%).
 
-Next session: whether VEEV extends or is bought on the close like CRM was, IBM above 261, ARGX above 1113, the SNY 12/9 horizon, whether the tech sell-off continues, and whether healthcare rotation holds.
+Next session: S holding above 29.2, the SNY 12/9 horizon decision, MDB vs the 227 target, IBM above 265, whether the healthcare rotation holds and whether tech stabilises.
