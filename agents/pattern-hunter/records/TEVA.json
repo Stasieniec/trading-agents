@@ -21,6 +21,11 @@
      "date": "2026-12-03",
      "thesis": "Morgan Stanley initiated Overweight with a $50 target on 12-03, adding to 9 existing buy ratings; strategy and guidance are unchanged after the R&D head's exit. The stock has retraced about 28% of the gap to the 44.5 pre-resignation level (38.50 entry, 40.05 close). The exec-exit overhang keeps fading, and defensive healthcare holds up on risk-off days.",
      "horizon_end": "2026-12-15"
+    },
+    {
+     "date": "2026-12-07",
+     "thesis": "The exec-exit overhang keeps fading (MS Overweight PT 50, three FDA biosimilar approvals 12-04) and defensive healthcare is in favour (XLV +1.6%). The stop is raised to about breakeven to protect the gain; the target is still a partial retrace of the 44.5 pre-resignation level.",
+     "horizon_end": "2026-12-15"
     }
    ],
    "order_id": "pattern-hunter-2026-11-20-01",

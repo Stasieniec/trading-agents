@@ -21,11 +21,16 @@
      "date": "2026-11-30",
      "thesis": "Offering-supply gap (14.50 sale vs 17.75 close) has retraced ~62% to 16.45 with no company news; overhang cleared, analyst PTs 18-22 intact. Stop raised from 14.42 to ~15.4 to lock most of the gain; target is a full retrace to the 17.75 pre-offering close.",
      "horizon_end": "2026-12-08"
+    },
+    {
+     "date": "2026-12-07",
+     "thesis": "Offering-supply gap (14.50 sale vs 17.75 pre-offering close) has retraced about 85% to 16.6-17.2 with no company news. The thesis is a full retrace to 17.75; the stop is raised to lock most of the gain and the horizon extended to give the last ~3% room. The greenshoe window runs to about 12-18.",
+     "horizon_end": "2026-12-14"
     }
    ],
    "order_id": "pattern-hunter-2026-11-19-01",
    "at": "open",
-   "horizon_end": "2026-12-08",
+   "horizon_end": "2026-12-14",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [

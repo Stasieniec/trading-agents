@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-11-18",
    "bought_value": 6981.736872275101,
-   "sold_value": 0.0,
+   "sold_value": 7083.32908917771,
    "entry_qty": 38.81120755753679,
    "dividends": 0.0,
    "fees": 0.0,
@@ -45,8 +45,12 @@
    "target_pct": 6.5,
    "pattern": "headline overreaction (non-earnings incident)",
    "wrong_if": "New regulatory, closure or liability disclosures at Chiquita Canyon, or the stock breaks below about 171 on rising volume.",
-   "closed": null,
-   "open_qty": 38.81120755753679
+   "closed": "2026-12-07",
+   "exit_reason": "close",
+   "return": 0.014551138027850685,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

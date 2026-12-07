@@ -1,0 +1,28 @@
+{
+ "ticker": "S",
+ "trades": [
+  {
+   "ticker": "S",
+   "side": "long",
+   "opened": "2026-12-07",
+   "bought_value": 2557.7567809486372,
+   "sold_value": 0.0,
+   "entry_qty": 79.85004935528963,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings gap of +10% on 12/4 extended to +20% (open 29.21, high 32.30, close 31.89 at 0.89 of range) on 3.7x volume (42M) while XLK fell 3.8% and SPY 1.5%. This is stock-specific relative strength at a new 52-week high in an $11B stock with 0.1% slippage. Pre-market is +0.5%, so the gap is holding on day 2. Stop under the gap-day open 29.21. Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-07-01",
+   "at": "open",
+   "horizon_end": "2026-12-17",
+   "probability": 0.54,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 9,
+   "target_pct": 16,
+   "closed": null,
+   "open_qty": 79.85004935528963
+  }
+ ]
+}

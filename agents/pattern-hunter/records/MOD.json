@@ -1,0 +1,46 @@
+{
+ "ticker": "MOD",
+ "trades": [
+  {
+   "ticker": "MOD",
+   "side": "long",
+   "opened": "2026-12-07",
+   "bought_value": 6048.397006114845,
+   "sold_value": 0.0,
+   "entry_qty": 29.039823458848286,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Bloomberg (Fri 12-04 after close, reiterated 12-07) says Samsung is in final-stage talks to buy Modexus (ex-Modine, data-center cooling +95% y/y) for about $15B including debt, all-cash, with an announcement possible this week. That implies roughly $265-272 a share against a pre-market near 211 (+48%) and a fail price near 150. The market prices about a 55% chance of a deal; I put it at 70-75% because 'final stage' Bloomberg leaks usually convert.",
+   "extensions": [],
+   "order_id": "pattern-hunter-2026-12-07-01",
+   "at": "open",
+   "horizon_end": "2026-12-16",
+   "probability": 0.6,
+   "horizon_days": 7,
+   "sources": [
+    {
+     "answer": "PAGE DATE: Dec. 6, 2026 (published 14:44:42, per the page)\n\n**Samsung\u2013Modexus deal (per The Korea Herald, citing a Bloomberg report)**\n\n- **Price:** About $15 billion for Modexus Solutions, a US data center cooling equipment maker. The page gives no per-share price.\n- **Premium:** Not reported.\n- **Timing:** Bloomberg reported Friday that Samsung was finalizing the deal, which could be announced \"as early as this week.\" The page says no final decision has been made.\n- **Financing:** Described as an all-cash deal.\n- **Regulatory hurdles:** Not discussed.\n- **Other bidders:** Not mentioned.\n- **",
+     "read": true,
+     "url": "https://www.koreaherald.com/article/10960428"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63905122/why-is-modexus-solutions-stock-skyrocketing-monday"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 16,
+   "target_pct": 28,
+   "pattern": "M&A leak arbitrage",
+   "wrong_if": "Samsung or Modexus denies, talks collapse, or the deal is repriced well below $15B including debt.",
+   "closed": null,
+   "open_qty": 29.039823458848286
+  }
+ ]
+}
