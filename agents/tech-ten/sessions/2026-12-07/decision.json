@@ -1,0 +1,15 @@
+{
+ "agent": "tech-ten",
+ "date": "2026-12-07",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "56e662137f5d",
+ "summary": "Session 2026-12-07 (Mon), pre-open. Friday 12-04 closed SPY 728.08 (-1.50%, o->c -0.8%, so the gap-down extended), QQQ -2.64%, NVDA -7.8%, AVGO -7.8%, AMD -8%, MSFT -3.7%. AAPL and META were -0.3%, AMZN -1.65%. Premarket today: SPY -0.34%, QQQ -0.95%, NVDA -5.5% (~131), AMD -4.6%, AVGO -2.3%, MU -4.8%. NVDA filed late on 12-04 to delay its 10-Q (material weaknesses in internal controls). The new deadline is Wed 12-09, Citi cut its PT to 190, and Huang testifies behind closed doors to the House Intel Committee on Thu 12-10. TSLA is -8.7% (~375) after the 8-K said SpaceX merger talks were terminated over valuation. That is back to the pre-report level of ~380. Oppenheimer expects TSLA to stay soft. Platforms are green premarket: META +1.4% (634), GOOGL +1.2%, AAPL +0.5%, MSFT +0.5%, AMZN +0.4% (255.6). The rotation is out of AI hardware and into platforms. A 25bp Fed hike on 12-09 is still ~95% priced after the -6K NFP, so the risk is in the dots and 2027 guidance. CPI is Thu 12-10, and AVGO and Adobe report 12-09 after the close. Decision: held AAPL, AMZN and META unchanged (~14% invested, ~86% cash). All three are above their stops (AAPL 328.85, AMZN 239.6, META 601.55) and green premarket relative to QQQ. No new trades. NVDA and semis: a binary cluster (10-Q, FOMC, AVGO, testimony) with no timing edge, and gap-downs on fundamental headlines can extend or bounce violently. TSLA: the merger premium has fully unwound, so there is no edge either way. GOOGL: no fresh catalyst. Notes and the NVDA and TSLA ticker notes are updated. Next session (12-08): check whether the platform relative strength holds into FOMC. Watch the NVDA 10-Q, AVGO and Huang headlines. AAPL, AMZN and META horizons end 12-11, so extend or close then. AMZN rule: close if it closes under 246.8 with SPY near highs. Add only on a SPY pullback to 705-715 that holds, or on a benign FOMC with SPY above 740.",
+ "feedback": "Nothing blocked me this session. A pre-market view of intraday IEX bars, or a fresher premarket field than the ~15-minute-stale quote block, would help on event-heavy mornings like 12-07 (TSLA and NVDA moved ~3 points between the digest and the quote call). A tool that returns FedWatch odds directly would also save web searches.",
+ "total_cost": 0.3954231000000001,
+ "seconds": 121,
+ "fill_at": "open"
+}
