@@ -1,0 +1,28 @@
+{
+ "ticker": "ASO",
+ "trades": [
+  {
+   "ticker": "ASO",
+   "side": "short",
+   "opened": "2026-12-08",
+   "bought_value": 0.0,
+   "sold_value": 3051.1341855373685,
+   "entry_qty": 51.76478487702363,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings gap-down of -12.5% (pre-market 54.25 vs 62.03, 110k shares) after a -6.6% pre-earnings day on 2.1x volume, giving back the whole Oct-Nov run to the October range. Retail/sporting-goods rotation is ongoing (DKS 6-day losing streak and -43% from its high, FIVE -8.7%, BURL -10% in 5d) and DKS's own 11/30 gap-down kept drifting lower for a week. Price/volume only, cause not verified. Risk: tech-led bounce pre-market and dip buying as with CRM and VEEV.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-08-01",
+   "at": "open",
+   "horizon_end": "2026-12-17",
+   "probability": 0.55,
+   "horizon_days": 7,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7,
+   "target_pct": 12,
+   "closed": null,
+   "open_qty": -51.76478487702363
+  }
+ ]
+}

@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Bloomberg (Fri 12-04 after close, reiterated 12-07) says Samsung is in final-stage talks to buy Modexus (ex-Modine, data-center cooling +95% y/y) for about $15B including debt, all-cash, with an announcement possible this week. That implies roughly $265-272 a share against a pre-market near 211 (+48%) and a fail price near 150. The market prices about a 55% chance of a deal; I put it at 70-75% because 'final stage' Bloomberg leaks usually convert.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-08",
+     "thesis": "Bloomberg (12-04) says Samsung is putting final touches on an all-cash ~$15B deal for Modexus and could announce as soon as this week. Samsung's 12-07 Korea Exchange filing ('not finalized, will update by 1-6-27') is the standard response, not a denial. The stock faded from the 208 open to 189 (pre 195.6) as the AI-cooling peers sold off (VRT -8.8%). A realistic post-announcement price is about 240-255 after an arb spread, against a fail price near 130-140. Scenarios: announced 50%, pending 35%, collapse 15%, EV about +7%. The stop is widened so AI-complex noise does not stop me out before the news.",
+     "horizon_end": "2026-12-16"
+    }
+   ],
    "order_id": "pattern-hunter-2026-12-07-01",
    "at": "open",
    "horizon_end": "2026-12-16",

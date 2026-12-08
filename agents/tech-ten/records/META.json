@@ -54,11 +54,16 @@
      "date": "2026-12-04",
      "thesis": "Capitulation-bounce long +6% vs cost with clear relative strength: flat premarket (IEX ~632) while QQQ is -1.5% on the OpenAI revenue-stall AI selloff, and META has no OpenAI exposure. Barclays PT 880 (Muse app). Extended 5 days through FOMC with the stop above cost (~601 vs cost 591.78). Risks: EU DSA scam-ads fine, AI-capex doubts.",
      "horizon_end": "2026-12-11"
+    },
+    {
+     "date": "2026-12-08",
+     "thesis": "Capitulation-bounce long now +12% vs cost 591.78 after the Muse EU launch, MS PT 720 and Stifel init at $765 while QQQ fell 1.6%. No size change; trail the stop to ~5.5% below the fill (~629, under the pre-pop range and above 12-04 close 625.7) to protect the gain through FOMC 12-09, CPI 12-10 and ex-div 12-14. Target ~+8% near the MS PT. A news pop with a sell-side chorus can mean-revert, so no add.",
+     "horizon_end": "2026-12-15"
     }
    ],
    "order_id": "tech-ten-2026-11-23-03",
    "at": "open",
-   "horizon_end": "2026-12-11",
+   "horizon_end": "2026-12-15",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [

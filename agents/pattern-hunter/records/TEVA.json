@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-11-20",
    "bought_value": 3005.0843383093174,
-   "sold_value": 0.0,
+   "sold_value": 3045.8676960093367,
    "entry_qty": 78.0572609478228,
    "dividends": 0.0,
    "fees": 0.0,
@@ -50,8 +50,12 @@
    "target_pct": 8.0,
    "pattern": "headline overreaction (non-earnings incident)",
    "wrong_if": "Further disclosures show the exit is tied to a pipeline setback or the market-stress selloff drags TEVA below about 36 without a bounce.",
-   "closed": null,
-   "open_qty": 78.0572609478228
+   "closed": "2026-12-08",
+   "exit_reason": "close",
+   "return": 0.013571451948987345,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }
