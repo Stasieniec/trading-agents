@@ -1,0 +1,72 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-08",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "MOD",
+   "target_weight": 0.055,
+   "thesis": "Bloomberg (12-04) says Samsung is putting final touches on an all-cash ~$15B deal for Modexus and could announce as soon as this week. Samsung's 12-07 Korea Exchange filing ('not finalized, will update by 1-6-27') is the standard response, not a denial. The stock faded from the 208 open to 189 (pre 195.6) as the AI-cooling peers sold off (VRT -8.8%). A realistic post-announcement price is about 240-255 after an arb spread, against a fail price near 130-140. Scenarios: announced 50%, pending 35%, collapse 15%, EV about +7%. The stop is widened so AI-complex noise does not stop me out before the news.",
+   "horizon_days": 6,
+   "stop_pct": 16,
+   "target_pct": 27,
+   "probability": 0.55,
+   "sources": [
+    {
+     "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+     "read": true,
+     "answer": "PAGE DATE: December 4, 2026 (the page shows \"December 4, 2026, 9:33 PM UTC\"; metadata also gives published 2026-12-04T21:33:09Z)\n\n**Report summary (Bloomberg, per the fetched page; the article text is cut off after the second paragraph):**\n\n- **Price / value:** Samsung Electronics Co. is in advanced talks to acquire Modexus Solutions Inc. for approximately $15 billion, according to people familiar with the matter. The page gives no per-share price or enterprise value.\n- **Structure:** A cash deal, per the page: Samsung is \"putting the final touches on a cash deal\" for the Racine, Wisconsin-bas"
+    },
+    {
+     "url": "https://asiadaily.org/news/22382/",
+     "read": true,
+     "answer": "PAGE DATE: 2026-12-07 (the page's published_time metadata and \"Last Updated: December 7, 2026 \u2022 21:39 UTC\")\n\n**What the Dec 7 filing said:** Per the page, Samsung told the Korea Exchange that it \"has not finalized a reported plan\" to buy US data center cooling company Modexus Solutions. The exchange had asked it to respond to reports that negotiations were nearing completion. Samsung said it would give an update when details are settled or within one month. The page gives the scheduled date as Jan. 6, 2027. The page does not quote the filing's exact wording.\n\n**Denial or standard response?** T"
+    },
+    {
+     "url": "https://www.investing.com/analysis/modexus-stocks-path-to-240-hinges-on-samsungs-15-billion-deal-200693077",
+     "read": true,
+     "answer": "PAGE DATE: 12/07/2026 (published 04:38 PM, per the page)\n\n**Implied per-share price:** The page says that if the full $15B went to equity, it would be **$281 per share** across **53 million shares outstanding**. It then says the $15B figure includes debt, so the equity value and per-share price would be lower once net debt is subtracted. It gives no per-share figure net of debt. (Note: $15B \u00f7 53M is about $283, so the page's $281 is slightly off on its own inputs.)\n\n**Net debt:** The page does not state a net debt figure for Modexus.\n\n**Path to $240:** The page calls $240 the \"upside target.\" "
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "M&A leak arbitrage",
+   "wrong_if": "Samsung or Bloomberg reports the talks have ended or stalled, or nothing is announced by about 12-16 and the stock slides below ~165.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-08-01",
+   "session_date": "2026-12-08",
+   "fill_at": "open",
+   "decided_at": "2026-12-08T13:39:20.365931+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  },
+  {
+   "action": "close",
+   "ticker": "TEVA",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 0,
+   "stop_pct": 0,
+   "target_pct": 0,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "pattern": "",
+   "wrong_if": "",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-08-02",
+   "session_date": "2026-12-08",
+   "fill_at": "open",
+   "decided_at": "2026-12-08T13:39:20.365938+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-08 (Tue). Market: SPY -0.95% on 12-07 (XLK -2.2%, VRT -8.8% on AI-growth doubts, retail names down 3-9% with no news); pre SPY +0.4%, QQQ +0.65%. Fed hike priced 12-09, NVDA 10-Q about 12-09, AVGO earnings 12-09 AMC, Huang testimony 12-10, ORCL earnings 12-14.\n\nPositions:\n- MOD (5.5%, entry 208.28, close 189.06, pre 195.6): it gapped +46% on the open and faded to the low after Samsung's Korea Exchange filing ('not finalized', update by 1-6-27). That is boilerplate, not a denial. Bloomberg still says an all-cash ~$15B deal could be announced this week. Held, not added: EV is about +7% but the entry is binary and a realistic post-announcement price is ~240-255. Extended with a wider stop (~-16% from today's fill, about 165), target +27% (~248), 6 days. Exit if talks end.\n- TEVA: closed (stalled retrace on day 12, ~10% of the gap, same lesson as WCN).\n- ARDT (stop 15.76, tgt 17.87, horizon 12-14), VRTX (stop 522, tgt 566, horizon 12-11): held, no news.\n\nPassed: COGT (-31% pre, REMS/ETASU is a permanent label burden; revisit if it stabilises at 26-28), BKV (offering scrapped, pre +13%, but debt-funded $2B deal), TOL/THO (earnings misses, drift shorts not paying), OLLI, MMSI, CRTO, FIVE/retail (sector-wide), ELRY, BHF.\n\nNext session:\n- MOD: announcement or denial? Take the ~248 target or exit.\n- Check the Fed result, NVDA 10-Q and AVGO reaction.\n- VRTX horizon 12-11; ARDT horizon 12-14.\n- Book is about 15% invested; the rest is cash.",
+ "feedback": "Nothing blocked me this session. Two small gaps: (1) there is no intraday price tool, so I could not see that MOD faded from 208 to 189 until the next day; a 'today's open vs pre-market' hint or hourly bars would help when sizing leak-driven gaps. (2) read_page fails on many news domains (yahoo, benzinga, invezz, aistockwire), so I had to fall back to search snippets for key facts.",
+ "total_cost": 0.7888915,
+ "seconds": 328,
+ "fill_at": "open"
+}
