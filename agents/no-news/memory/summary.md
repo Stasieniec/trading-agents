@@ -1,11 +1,11 @@
-Session 2026-12-07.
+Session 2026-12-08.
 
-Session 2026-12-07. Market: SPY -1.5% on 12/4 (QQQ -2.6%, XLK -3.8%), pre-market SPY -0.3%, QQQ -0.9%, XLK -1.6%. AI/tech unwind continues: NVDA -7.8% then -5.5% pre-market, AVGO and AMD -8%, ORCL -9.4%, AI-power names (VRT, GEV, POWL, FIX) -5 to -7%. Rotation into healthcare (XLV +1.6%, pre-market +0.7%), staples, real estate and gold. TSLA is -8.6% pre-market on 5.3M shares, cause unknown.
+Session 2026-12-08. Market: SPY -0.95% on 12/7 (QQQ -1.6%, XLK -2.2%, XLY and XLI -2.2%, TSLA -10.4%), pre-market bounce (SPY +0.4%, QQQ +0.65%, XLK +0.9%). Retail and consumer weakness: DKS 6-day losing streak, FIVE -8.7% on 12/7, ASO -12.5% and OLLI -7.5% pre-market on earnings, TOL -6.2%.
 
-Holdings unchanged: GKOS (stop 253.19, horizon 12/14), ARGX (stop 1116.69, horizon 12/16), SNY (stop 51.65, horizon 12/9, decide then), IBM (pre-market +1.8%, stop 264.61), MDB short (pre-market -1.4%, stop 274.42, target 226.75, horizon 12/11). VEEV short was stopped 12/4 (-6.2%) after it opened -9% and closed at the high of the day, the second software gap-down reversal after CRM.
+Decisions: SHORT ASO 3% at the open (pre-market 54.25, stop +7%, target -12%, 7 days, p=0.55). It is an earnings gap-down in a weak retail group, a 3.8 sd move. Closed SNY (+6%, drift stalled for 8 sessions, healthcare 18% of the book, horizon 12/9). Closed IBM (+1.7%, gap +3.1% then a 4% reversal to the day's low on 12/7, a failed breakout).
 
-New: bought S (SentinelOne) 2.5%. It rose 20% on earnings on 3.7x volume with a close at 0.89 of range, against a -3.8% tech day. It is at a 52-week high, the pre-market holds, and the stop is under the gap-day open 29.21.
+Held unchanged: GKOS (stop 253.19, horizon 12/14), ARGX (stop 1116.69, horizon 12/16), MDB short (stop 274.42, target 226.75, horizon 12/11, pre-market +0.9% with the tech bounce), S (stop 29.12, horizon 12/17; it reversed from a 33.57 high to close 32.22 at 0.20 of range on 32M shares).
 
-Skipped: MOD (+48% pre-market, cause unknown, peers down, past +27% gap faded), BHF (-16.6% pre-market, cause unknown, small cap), TSLA, NVDA, AVGO, AMD (sector sell-off with no stock-specific edge), ORCL (earnings this week), DOCU (faded off the high), EPRX (small biotech -63%).
+Skipped: TOL (after-hours -9.8% recovered to -6.2%, so dip buyers, thin edge), OLLI (smaller gap, 0.25% slippage), COGT (-30% biotech failure), BKV (-36% then +13.6%, cause unknown), ELRY, MOD (faded again), THO (thin), TSLA and the AI chips (sector sell-off, no edge).
 
-Next session: S holding above 29.2, the SNY 12/9 horizon decision, MDB vs the 227 target, IBM above 265, whether the healthcare rotation holds and whether tech stabilises.
+Next session: ASO against the 54-55 open (stop about 58); MDB against 274 if software bounces with tech; S above 29.2; GKOS above 253; ARGX above 1117. Cash is about 76% (about 24% gross exposure). Look for stock-specific gaps on 3x+ volume. Earnings this week: ORCL and ADBE (around 12/10-12/11).
