@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 12-04 close 138.81 (-7.8%, gap -7%), premarket 12-07 ~131 (-5.5%). Cause: NVDA filed late 12-04 to delay its 10-Q (missed 12-04 deadline, 'material weaknesses in internal controls'); new deadline Wed 12-09; Citi cut PT 20% to 190; DOJ probing ex-Megaspeed exec Alice Huang (AG Blanche: no evidence to charge Jensen Huang); Huang closed-door House Intel testimony Thu 12-10. Also OpenAI stall. No edge on binaries (10-Q filing on Wed along with FOMC + AVGO print). Stay out unless 10-Q filed clean and price stabilises; half-size at most.
+Not held. 12-07 close 130.87 (-5.7%), premarket 12-08 ~132.5 (+1.2%). Binary cluster: 10-Q due 12-09 (material weaknesses), Huang House Intel testimony 12-10, shareholder suit vs board over reinstatement, AVGO print 12-09 AMC (options +-10%). No timing edge; wait for the 10-Q and testimony headlines to resolve.
 
 ## Log
 
@@ -15,3 +15,4 @@ Not held. 12-04 close 138.81 (-7.8%, gap -7%), premarket 12-07 ~131 (-5.5%). Cau
 - 2026-12-02: 2026-12-02: not traded; Nasdaq futures -0.5..-1% on Huang criticism + Marvell sell-the-news (MRVL -6% premarket after record quarter/Lumentum dilution).
 - 2026-12-03: 2026-12-03: no trade; hearing day, premarket -3%.
 - 2026-12-07: 2026-12-07: premarket 131 (-5.5%) after delayed 10-Q (material weakness in controls) + Citi PT cut; semis sold across (MU -4.8, AMD -4, MRVL -4). No trade.
+- 2026-12-08: 2026-12-08: no trade; chip bounce premarket; event cluster 12-09/10 unresolved.
