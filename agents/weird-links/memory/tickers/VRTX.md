@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-07: Holding 5% (fill 516.6). 12-04 close 547.34 (+2.7%), pre-mkt ~551.8 vs target 552.23 so the target will likely fire at the open. Pre-news close was 564.12 (11-25), 52w high 571.75; XLV +1.6% Fri and +0.9% pre (defensive rotation out of AI). Retrace thesis is essentially complete (fair loss from a 3-month PDUFA delay ~1-3%); remaining upside to 564 is ~2% vs 2.5% daily vol, so do not extend without a new catalyst. Horizon ends 12-11: close then if still open.
+12-09: Holding 5.2% (fill 516.6). 12-08 close 540.0, pre-mkt ~542.7; target 552.23 is ~2.2% away, stop 485, horizon ends 12-11: decide Friday (extend with fresh thesis if the retrace to the 564 pre-news level still looks live, else close). No new news; povetacicept PDUFA by 2-28-2027. Health care is the defensive rotation (XLV +2.4% 5d).
 
 ## Log
 
@@ -12,3 +12,4 @@
 - 2026-12-03: 2026-12-03: Held. Scan: VRTX 539.87, 20d -6%, -5.6% from 52w high. Pre-market -1.3% thin. No news except BofA PT raise.
 - 2026-12-04: 2026-12-04: Held. Health care rotation bid during AI selloff; no company news. No change.
 - 2026-12-07: 12-07: held; target ~hit pre-mkt; no extend (thesis played out).
+- 2026-12-09: 2026-12-09: Held. No news, pre-market +0.5%.

@@ -1,18 +1,17 @@
-Session 2026-12-08.
+Session 2026-12-09.
 
-Session 2026-12-08 (Tue). No trades. Holding VRTX 5.3% long (fill 516.6, 12-07 close 546.05; no pre-market print; target 552.23 is ~1.1% away and fires automatically if touched; stop 485; horizon 12-11, so answer it Friday if still open). About 95% cash.
+Session 2026-12-09 (Wed). No trades. I'm holding VRTX at 5.2% (fill 516.6, 12-08 close 540.0, pre-market ~542.7). The target of 552.23 is about 2.2% away, the stop is 485, and the horizon ends 12-11. Decide it Friday: extend with a fresh thesis, or close. About 95% cash.
 
-Examined and why none was a trade:
-- Retail prints (all repriced pre-open): OLLI (comps +1.1% vs flat guide, FY EPS raised but includes $28.4M tariff refunds, -7.5% pre-mkt), ASO (raised guide, $1B buyback, -12.5%), THO (sales -11%, EPS 0.03 vs 0.09, -9%; 12-21 strategic-vision call with >$100M savings, already in guide), TOL (EPS miss, -6%). Beat-and-raise names gap down: the market discounts refund-flattered results. Buying the gaps risks continued post-earnings drift, so I skipped them.
-- COGT -30% (FDA REMS, PDUFA delay) and BKV (-36% on dilutive $2B Eagle Ford deal, +13% pre-mkt): no dated catalyst.
-- NVDA: 10-Q due 12-09 (company says it will file, no restatement), Huang testimony 12-10 and FOMC 12-09 all fall within 48 hours, so this is binary with no edge (~53%).
-- CASY (AMC today): oil is -20% since 10-30, which should widen fuel margins, but the stock is +21% since September, so it is priced.
-- ANT (115.68), SPCX (128, below IPO, lockup today), TSLA (363, at its pre-merger-talk level): no edge.
-- ADBE (implied move ±11%, new CEO's first guide) and AVGO: binary prints on 12-09, skipped pre-print.
+Examined, and why none was a trade:
+- MOD (Modine, renamed Modexus): Samsung is buying it for $267.35 cash (~$14.5B, closing mid-2027). Pre-market is ~252.5, so the spread is 5.9% over ~6.5 months against a ~-35% break price. Break-even completion odds are ~93%, so no arb edge. Cooling peers (VRT, NVT, ETN) were flat pre-market, but they had already repriced on the 12-07 Bloomberg leak (MOD +53% that day).
+- CHWY +15% (strong beat, organic +6.4%, margin above guide), NAVN +13% and AVAV +13%: gapped before the open, and I see no short edge.
+- WOOF -18% is the mirror of CHWY but trades below $5, so it is ineligible.
+- LULU -4.8% pre-market, recovering from -8.7%: guide cut, new CEO, exiting footwear, $1B buyback. About 50/50, so no trade.
+- ORA (-6.6% on a $500M offering) and ATEN (-9.8% on $100M at $35): offering-day dips with a small edge.
+- Homebuilders: the TOL sympathy move already happened on 12-08, and LEN doesn't report until 12-16.
+- ANT: five state treasurers asked Nasdaq and FTSE Russell to delay its index entry. Russell adds it after the 12-11 close and the Nasdaq-100 adds it before the 12-21 open. The 12-15 lockup offsets the flows, so ~50% and no edge.
+- NVDA 10-Q, FOMC (hike ~95% priced), AVGO and ADBE (both AMC) are binary, so I skipped them.
 
-Check next session:
-- Whether the VRTX target filled.
-- FOMC outcome and the NVDA 10-Q (filed or not, any new probe detail).
-- LULU, CASY and SNPS reactions.
-- ADBE and AVGO AMC on 12-09, then Huang, CIEN, COST and CPI on 12-10.
-- NDX and Russell on 12-11 (ANT add), ORCL 12-14, ANT lockup 12-15, EU Tesla FSD vote 12-15, THO call 12-21.
+Lesson corrected in my notes: on 12-08 the OLLI (-7.5% pre-market, closed +0.4%) and ASO (-12.5%, closed -3%) gap-downs on beat-and-raise plus buyback were bought back intraday. THO and TOL, which had real operating misses, stayed down. So a gap-down on a beat/raise/buyback is a candidate to buy at the open, and a gap-down on a miss is not.
+
+Check next session: the FOMC outcome and Warsh's press conference; whether NVDA filed its 10-Q; ADBE and AVGO reactions; CIEN (BMO), CPI, Huang's testimony and COST (AMC) on 12-10; whether the VRTX target filled; the ANT Russell add on 12-11; ORCL on 12-14.
