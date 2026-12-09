@@ -5,7 +5,7 @@
    "ticker": "MDB",
    "side": "short",
    "opened": "2026-12-02",
-   "bought_value": 0.0,
+   "bought_value": 3359.6126204324128,
    "sold_value": 3609.307757267549,
    "entry_qty": 12.230190846435443,
    "dividends": 0.0,
@@ -32,8 +32,12 @@
    "causal_chain": [],
    "stop_pct": 9.0,
    "target_pct": 12.0,
-   "closed": null,
-   "open_qty": -12.230190846435443
+   "closed": "2026-12-09",
+   "exit_reason": "stop",
+   "return": 0.06909444532301089,
+   "spy_return": -0.017887390744630416,
+   "excess": 0.05120705457838047,
+   "beat_spy": true
   }
  ]
 }
