@@ -1,16 +1,11 @@
-Session 2026-12-08.
+Session 2026-12-09.
 
-Session 2026-12-08 (Tue). Market: SPY -0.95% on 12-07 (XLK -2.2%, VRT -8.8% on AI-growth doubts, retail names down 3-9% with no news); pre SPY +0.4%, QQQ +0.65%. Fed hike priced 12-09, NVDA 10-Q about 12-09, AVGO earnings 12-09 AMC, Huang testimony 12-10, ORCL earnings 12-14.
+Session 2026-12-09 (Wed). MOD: Samsung announced the definitive deal after the 12-08 close: $267.35 cash (~$14.5B), closing mid-2027, confirmed by the company IR page, Reuters and others. Pre-market was 253.4 (+23.9%), a ~5.5% spread to the deal price. This is a fair arb spread for ~6.5 months, so I CLOSED MOD at the open for about +21% vs the 208.28 entry (above the 246 target). The Bloomberg leak thesis ('M&A leak arbitrage') worked; the lesson is that the leak-gap open was the worst entry (208 then 189) and the Korean 'not finalized' filing was boilerplate.
 
-Positions:
-- MOD (5.5%, entry 208.28, close 189.06, pre 195.6): it gapped +46% on the open and faded to the low after Samsung's Korea Exchange filing ('not finalized', update by 1-6-27). That is boilerplate, not a denial. Bloomberg still says an all-cash ~$15B deal could be announced this week. Held, not added: EV is about +7% but the entry is binary and a realistic post-announcement price is ~240-255. Extended with a wider stop (~-16% from today's fill, about 165), target +27% (~248), 6 days. Exit if talks end.
-- TEVA: closed (stalled retrace on day 12, ~10% of the gap, same lesson as WCN).
-- ARDT (stop 15.76, tgt 17.87, horizon 12-14), VRTX (stop 522, tgt 566, horizon 12-11): held, no news.
+Held: ARDT (16.57, target 17.87, stop 15.76, horizon 12-14, greenshoe ends ~12-18, no news) and VRTX (540, stop 522, target 566, horizon 12-11; stalled 520-547 for 7 sessions, no news). If VRTX is still under ~550 at its horizon, close it per the stall lesson.
 
-Passed: COGT (-31% pre, REMS/ETASU is a permanent label burden; revisit if it stabilises at 26-28), BKV (offering scrapped, pre +13%, but debt-funded $2B deal), TOL/THO (earnings misses, drift shorts not paying), OLLI, MMSI, CRTO, FIVE/retail (sector-wide), ELRY, BHF.
+Passed (examined): SENS (+27% two-day run, small cap, 10% short interest, Q3-beat rally, not a clean reversal), CYTK (-13% on Medison ex-US deal, real news), OTIS and JKHY (-5% and -6.5% on CEO conference warnings, real news), CMCSA (+8.5% on Wolfe upgrade and spin plan), OC (Ancora activist), MANU (Saudi bid rumor), FRHC (not shortable, Dow Jones report and law-firm probe), AVAV/NAVN/CHWY/MBX/DNTH (earnings or data gap-ups, chasing at the open), PLAB/LULU/MAMA (earnings gap-downs; the drift-short pattern has not paid).
 
-Next session:
-- MOD: announcement or denial? Take the ~248 target or exit.
-- Check the Fed result, NVDA 10-Q and AVGO reaction.
-- VRTX horizon 12-11; ARDT horizon 12-14.
-- Book is about 15% invested; the rest is cash.
+Book is now ~91% cash (ARDT 4%, VRTX 5%). Events today: Fed hike at 14:00 NY (about 93% priced), NVDA 10-Q due, AVGO earnings after close. Then CPI and Huang testimony on 12-10, and ORCL earnings on 12-14.
+
+Next session: react to Fed/NVDA/AVGO. Look for liquidity-driven reversals if the market is disorderly. Look for offering-supply gap-downs (the best pattern so far). Decide on VRTX at its horizon (12-11) and on ARDT (12-14).
