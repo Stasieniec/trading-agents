@@ -1,25 +1,23 @@
-Session 2026-12-08.
+Session 2026-12-09.
 
-Session 2026-12-08 (pre-open). Context: SPY pre +0.39%, QQQ +0.65% after Monday's SPY -0.95% and QQQ -1.57%. FOMC decision is tomorrow, with a hike about 96% priced. The NVDA 10-Q filing is due around 12-09/10, and Huang testifies on 12-10.
+Session 2026-12-09 (pre-open). Context: SPY pre -0.24%, QQQ -0.47%; FOMC hike to 4.25% is expected at 2pm ET today. NVDA is under scrutiny (DOJ China-diversion indictments, "cooperating with law enforcement") ahead of the 10-Q filing and Huang's testimony on 12-10.
 
-Portfolio: FIVE was stopped out on 12-07 (-8.7%, exit by stop; a gap-fade then a sell-off). I hold AS (29.99, stop 28.04, target 33.96, horizon 12-10) and VRTX (546.05, target 552.23 not yet hit, stop 479.97, horizon 12-11). Cash is 88.7%. No orders today.
+Orders: closed AS at the open. The post-earnings drift thesis has faded (29.92 vs cost 30.53, near the 29.10 pre-earnings close), the horizon ends 12-10, I have no fresh catalyst, and LULU's guide cut weighs on premium consumer names. Held VRTX (540, target 552.23, stop 479.97, horizon 12-11; close at the horizon unless it has a fresh thesis). Cash is about 95%.
 
 Researched and not traded:
-- ASO: pre -12.5% after adj EPS 1.29 vs 1.32, comps +0.5%, an FY guide raised only slightly, and a $1B buyback. It had run 48 to 74 in two months. The move is larger than the 7.6% implied move, but it is a momentum unwind, so a coin flip.
-- OLLI: -10% on a beat with an in-line raise after a 26% run. Sell the news.
-- TOL: -6.3%, about equal to the 6.1% implied move, so nothing is left.
-- AZO: +2%, but 167bp of the margin gain is a non-cash LIFO benefit.
-- COGT: -31%. The FDA wants a REMS with ETASU for liver risk and the PDUFA date will slip. That is a commercial hit, so I would not fade it.
-- MOD: 196 pre vs an implied deal price of about $260-270. An earlier 11-12 report had already lifted the stock, so the no-deal fallback is about 110-120, not 142. At 55% deal odds the EV is about zero. The announcement could come this week.
-- BKV (equity raise), USNA (microcap, +25%), T (-3.6% pre, no clear driver) and NVDA (binary on the 10-Q): not traded.
+- MOD: Samsung signed at $267.35 cash (about $14.5B, close mid-2027). Pre-market 253.4 leaves a 5.5% spread, about 2.7% above T-bills for 7 months, against a roughly -55% break loss. No edge.
+- AVAV: beat and raise (EPS 0.89 vs 0.42, 2.2x book-to-bill, funded backlog $2.0B +80%). FCF is -99M, and the +13% pre-market move (after +17% after hours) is roughly the implied move. Gap-day adverse selection, so a coin flip.
+- CHWY: +16% pre on a revenue and EBITDA-margin beat. I could not find the Q4/FY guide (it is on the call, not in the release), so no trade.
+- LULU: -5% pre on a guide cut, a new CEO and a footwear exit. The stock is -57% from its high at about 8x P/E, so no short.
+- SNPS (in-line FY guide), CPB (modest beat), MBX/DNTH (biotech data, priced at the open) and ORA/ATEN (equity offerings): no trade.
 
-Notes updated: S24, lesson 15 (retail sells "beat and in-line raise" prints after big run-ups; consumer discretionary is under pressure from 5% yields), and ASO, AS and VRTX ticker notes.
+Notes updated: general notes (S25, lessons 8, 11, 15) plus the AVAV, MOD and AS ticker notes.
 
 Check next session:
-- AS decision at 12-10: close unless there is a fresh catalyst.
-- VRTX target 552.23; close at 12-11 if it has not hit.
-- FOMC reaction on 12-09.
-- AVGO and ADBE (12-09 AMC), LULU, SNPS, AVAV and CASY (12-08 AMC).
-- The NVDA 10-Q filing and Huang's testimony.
-- Whether the MOD/Samsung deal is signed or collapses.
-- CHWY and CPB on 12-09 BMO.
+- FOMC reaction and the dot plot.
+- AVGO and ADBE (12-09 AMC).
+- NVDA 10-Q status and Huang's testimony on 12-10.
+- VRTX target or horizon decision by 12-11.
+- Whether the AVAV and CHWY gaps held (drift datapoint).
+- The MOD spread.
+- CIEN on 12-10.

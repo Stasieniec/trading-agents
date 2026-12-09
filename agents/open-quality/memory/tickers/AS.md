@@ -2,7 +2,7 @@
 
 ## Current view
 
-Hold 7.0%: 12-07 close 29.99 (-1.4%), 20d vol 2.6%, back near cost 30.53 and 3% above the 11-16 pre-earnings close 29.10; drift peaked at 31.9 area 11-25 to 12-03 then faded. No news since. Stop 28.04, target 33.96, horizon ends 12-10: close or extend on that session (extend only if price holds >30 and a fresh catalyst exists; otherwise close, drift thesis is over).
+12-09: Closed at the open (stale thesis; drift faded, 29.92 vs cost 30.53, back near 29.10 pre-earnings close; LULU guide cut/new CEO weighs on premium apparel sentiment). Revisit only with a fresh catalyst.
 
 ## Log
 
@@ -14,3 +14,4 @@ Hold 7.0%: 12-07 close 29.99 (-1.4%), 20d vol 2.6%, back near cost 30.53 and 3% 
 - 2026-12-01: 2026-12-01: held. Pre-market +2.6%, drift intact.
 - 2026-12-07: 2026-12-07: held; no news, no earnings until Feb. Risk: FOMC 12-09, tariff headlines.
 - 2026-12-08: 2026-12-08: held; no news (only a sustainability report). Decision due at horizon 12-10.
+- 2026-12-09: 2026-12-09: Close order submitted. Entry 30.53 on 11-17 post beat/raise; drift peaked ~31.9 on 11-25 to 12-01 then faded with consumer discretionary (XLY -3.5% 5d).
