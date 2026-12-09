@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held (closed 12-02 at ~-6%). 12-04 premarket 456 (-2.4%) on WSJ report OpenAI annualized revenue stalled ~$50B, ~20% below Q4 target (GPT-6.2 lukewarm, Anthropic competition); MSFT is OpenAI's largest holder/cloud provider. Persistent relative weakness (12-01 -2.4% on QQQ +1.8%, 12-03 -2.0% on QQQ +0.9%). Short idea considered but rejected: gap-down already -2.4%, weak NFP could spark relief bounce, no edge on timing. Revisit if it fails to bounce on a QQQ-up day.
+Not held (closed 12-02 ~-6%). 12-08 +4.0% to 476.88 on Brad Smith AI-safety law push + Tigress PT 710 + software rally; 12-09 premarket 463.5 (-2.7%) with no company news = pop fading. Nvidia/OpenAI/MSFT AI-agent consortium headline 12-09. No chase; wait for relative strength that survives a down tape.
 
 ## Log
 
@@ -14,3 +14,4 @@ Not held (closed 12-02 at ~-6%). 12-04 premarket 456 (-2.4%) on WSJ report OpenA
 - 2026-12-01: 2026-12-01: Held. Premarket 484.8 (-0.5%). No MSFT news; software sold on Amodei essay. No edge to cut ahead of CRM/SNOW (short-term reversal vs negative narrative ~50/50); stop at 460 is the risk limit.
 - 2026-12-02: 2026-12-02: closed full position at open (avg 506.51, ~-6% vs prior close 475.46). Reason: pre-committed trigger (no relative strength by 12-02, new low under capitulation close).
 - 2026-12-04: 2026-12-04: considered short on OpenAI stall; no trade (don't short after gap on headline; payrolls -6K could ease hike odds).
+- 2026-12-09: 2026-12-09: pop of 12-08 giving back 2.7% premarket. No trade.
