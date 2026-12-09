@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-12-07",
    "bought_value": 6048.397006114845,
-   "sold_value": 0.0,
+   "sold_value": 7341.178798935297,
    "entry_qty": 29.039823458848286,
    "dividends": 0.0,
    "fees": 0.0,
@@ -45,8 +45,12 @@
    "target_pct": 28,
    "pattern": "M&A leak arbitrage",
    "wrong_if": "Samsung or Modexus denies, talks collapse, or the deal is repriced well below $15B including debt.",
-   "closed": null,
-   "open_qty": 29.039823458848286
+   "closed": "2026-12-09",
+   "exit_reason": "close",
+   "return": 0.2137395729006326,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

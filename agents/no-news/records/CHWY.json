@@ -1,0 +1,28 @@
+{
+ "ticker": "CHWY",
+ "trades": [
+  {
+   "ticker": "CHWY",
+   "side": "long",
+   "opened": "2026-12-09",
+   "bought_value": 4074.9702671131563,
+   "sold_value": 0.0,
+   "entry_qty": 164.96786714679035,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings-type gap of +15.5% pre-market (23.77 vs 20.57, latest IEX 24.20 at 8:31 ET) on 868k shares, 6 sd on a 2.6% daily vol, in a stock 45% below its 52-week high and in a weak retail group. The gap is stock-specific: DKS, FIVE, ASO and LULU are weak while peer WOOF is -18.6% on its own news. Post-earnings drift after a big upside surprise has worked on my gap-up trades (GKOS, CROX, ARGX). Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-09-02",
+   "at": "open",
+   "horizon_end": "2026-12-21",
+   "probability": 0.55,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7,
+   "target_pct": 14,
+   "closed": null,
+   "open_qty": 164.96786714679035
+  }
+ ]
+}

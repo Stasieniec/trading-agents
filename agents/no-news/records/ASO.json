@@ -5,7 +5,7 @@
    "ticker": "ASO",
    "side": "short",
    "opened": "2026-12-08",
-   "bought_value": 0.0,
+   "bought_value": 3143.2315025513244,
    "sold_value": 3051.1341855373685,
    "entry_qty": 51.76478487702363,
    "dividends": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 7,
    "target_pct": 12,
-   "closed": null,
-   "open_qty": -51.76478487702363
+   "closed": "2026-12-09",
+   "exit_reason": "close",
+   "return": -0.03019879996525769,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

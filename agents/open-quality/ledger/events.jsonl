@@ -50,3 +50,4 @@
 {"date": "2026-12-07", "order_id": "", "price": 198.38386755000002, "qty": 17.99920502155604, "reason": "stop", "ref_price": 198.58245000000002, "side": "sell", "slippage_bp": 10, "ticker": "FIVE", "type": "fill"}
 {"cash": 86350.9102615755, "date": "2026-12-07", "equity": 97342.45777710626, "gross": 10991.547515530765, "invested": 10991.547515530765, "prices": {"AS": 29.99, "VRTX": 546.05}, "qty": {"AS": 228.22631913541008, "VRTX": 7.594616252467391}, "type": "mark"}
 {"cash": 86350.9102615755, "date": "2026-12-08", "equity": 97280.53450643936, "gross": 10929.624244863862, "invested": 10929.624244863862, "prices": {"AS": 29.92, "VRTX": 540.0}, "qty": {"AS": 228.22631913541008, "VRTX": 7.594616252467391}, "type": "mark"}
+{"at": "open", "date": "2026-12-09", "order_id": "open-quality-2026-12-09-01", "price": 29.72025, "qty": 228.22631913541008, "reason": "close", "ref_price": 29.75, "side": "sell", "slippage_bp": 10, "ticker": "AS", "type": "fill"}
