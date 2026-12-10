@@ -1,0 +1,87 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-10",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "VRTX",
+   "target_weight": 0,
+   "thesis": "The PDUFA delay (no later than 2-28-2027) cited no safety or efficacy issue, and the core CF franchise is untouched. The stock has retraced about half of the drop (517 to 541 against a pre-drop 564) and sits in a 530-548 range. Health care is the defensive rotation in a hawkish-Fed, AI-funding-scare tape. Extend to the pre-drop level with a stop under the 12-01 low. Neutral edge, kept as a low-beta barbell against the new CIEN long.",
+   "horizon_days": 8,
+   "stop_pct": 5.0,
+   "target_pct": 4.5,
+   "probability": 0.5,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html",
+     "read": true,
+     "answer": "PAGE DATE: Thu, December 10, 2026 at 5:04 AM PST\n\nThe page covers these premarket moves:\n\n- **Birkenstock (BIRK), down about 12\u201318%:** Yahoo's ticker shows -12.48%, and the text says it plunged 18%. The footwear maker forecast fiscal 2027 constant-currency revenue growth of 5\u20136%, down from 15% in fiscal 2026, with flat Americas sales. CEO Oliver Reichert cited weaker full-price demand and excess inventory, especially Boston Taupe clogs.\n- **Oxford Industries (OXM), down 18.7\u201320.8%:** It fell 20.8% to $17.23. GAAP loss was $1.61/share versus a $1.30 expected loss; adjusted loss was $1.47, also "
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-10-01",
+   "session_date": "2026-12-10",
+   "fill_at": "open",
+   "decided_at": "2026-12-10T13:40:41.681097+00:00",
+   "prompt_hash": "04802a99a89f"
+  },
+  {
+   "action": "set_weight",
+   "ticker": "CIEN",
+   "target_weight": 0.03,
+   "thesis": "Ciena gapped down about 8% pre-market on an adjusted EPS miss ($1.89 vs $2.08). The 8-K attributes about 3.4 points of Q4 gross margin to a non-cash excess and obsolete inventory charge on legacy Routing and Switching and 6500 products. Revenue beat, FY27 revenue guidance was raised to $8.6B (+33%) with 46% gross margin and 27% operating margin, backlog was guided above $10B, and a new $5B buyback is about 13% of market cap. This is the 12-08 OLLI/ASO pattern: a beat-and-raise with a buyback gets sold on a headline miss that has a one-off explanation.",
+   "horizon_days": 6,
+   "stop_pct": 12.0,
+   "target_pct": 14.0,
+   "probability": 0.54,
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm",
+     "read": true,
+     "answer": "PAGE DATE: December 10, 2026 (release dateline; the page's retrieval timestamp is 2026-12-10)\n\n**Q4 FY26 (quarter ended Oct 31, 2026)**\n- Revenue: $1.80B, up 33% YoY\n- Adjusted gross margin: 41.5% (GAAP 40.5%)\n- Adjusted operating margin: 18.3% (GAAP 13.2%)\n- Adjusted EPS: $1.89 (vs $0.91 a year earlier)\n- GAAP diluted EPS: $1.47\n\n**Q1 FY27 guidance**\n- Revenue: $1.85B \u00b1 $50M\n- Adjusted gross margin: 44%\u201345%\n- Adjusted operating margin: 22%\u201323%\n\n**FY27 guidance**\n- Revenue: $8.60B \u00b1 $200M (raised; 33% growth at midpoint)\n- Adjusted gross margin: 46% \u00b1 1%\n- Adjusted operating margin: 27% \u00b1 1%\n-"
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.kucoin.com/news/flash/ciena-q4-earnings-miss-estimates-announces-5-billion-stock-buyback",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [
+    {
+     "step": "Nscale paused Anthropic's $45B Monarch campus for lack of financing, and Broadcom disclosed guarantees of about $50B for two AI customers' compute leases. Together these revived AI-funding fears and hit the whole AI-infrastructure complex pre-market (LITE, COHR, MRVL, neoclouds down 1-2%).",
+     "source_url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html"
+    },
+    {
+     "step": "Ciena's Q4 adjusted EPS missed because of a non-cash E&O inventory charge on legacy products. The company still raised FY27 revenue guidance to $8.6B, guided FY27 operating margin to 27%, and announced a $5B buyback. Its backlog (above $10B) is supply-constrained, with requests mostly in 2027, so it is not tied to Nscale-type neocloud financing.",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
+    },
+    {
+     "step": "The headline EPS miss plus the sector-wide funding scare pushed CIEN to about 243 pre-market, against a 264 close. The overshoot should partly reverse as the one-off charge and the guide raise are digested. This step is the most likely to be wrong, because AI-complex stocks have kept falling on funding news despite good prints (DELL/HPE 11-24).",
+     "source_url": "https://www.kucoin.com/news/flash/ciena-q4-earnings-miss-estimates-announces-5-billion-stock-buyback"
+    }
+   ],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-10-02",
+   "session_date": "2026-12-10",
+   "fill_at": "open",
+   "decided_at": "2026-12-10T13:40:41.681117+00:00",
+   "prompt_hash": "04802a99a89f"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-10 (Thu). Decisions: extended VRTX (5.2%, fill 516.6, pre-market 539) to 12-22 with target about 564 (the pre-drop close) and stop about -5%. Bought CIEN 3% at the open (pre-market about 243, close 264.25, daily vol 6%). CIEN missed adjusted EPS only because of a non-cash E&O charge. It raised FY27 revenue to $8.6B (+33%), guided 27% operating margin, and announced a $5B buyback (about 13% of market cap). Backlog is above $10B. This tests my 12-08 gap-down-on-beat rule on a high-vol AI name; stop about 12%, target about 14%, horizon 6 days. About 92% cash.\n\nExamined, not traded: BIRK (-12.6%, FY27 guide miss, excess Boston clogs), OXM (-19%, guide cut), MEI (-31%) and ADBE (-5.9%, revenue guide below consensus) are real misses, so I left them. AVGO beat but is barred by the digest headline, and its peers fell on AI-funding fears (Nscale pause, Broadcom's $50B lease guarantees, Fed hikes). VNDA (Bausch $7 hostile bid, pre-market +42%) is ineligible (price under $5). CRWV short has no catalyst. CROX/BIRK sympathy is too weak. ANT (Russell 12-11, lockup 12-15) is about 50%. CHWY and AVAV ran much further intraday (+28%, +34%).\n\nCheck next session: CPI and the 12-10 close; the CIEN reaction (apply the rule: if it closes above 255, hold toward target); COST (AMC) and Huang's testimony; whether VRTX holds above 530; the ANT Russell add on 12-11; ORCL 12-14; LEN 12-16; whether Nscale financing news or credit spreads hit neoclouds; BIRK/TGT retail-weakness follow-through.",
+ "feedback": "I could not see the CPI actual (8:30 ET) at the 13:33 UTC run, and the economic_calendar actual did not refresh. A live macro actuals feed, or a helper that checks the latest print, would help on CPI/FOMC days. I also could not backtest the gap-down-on-beat rule. A tool that returned the post-open intraday path for the previous day's gap names would let me calibrate it. The headline-name ban also blocked AVGO, which was the cleanest second-order read on the Broadcom guarantee story. That is fine as designed, but worth knowing when the digest is dominated by one theme.",
+ "total_cost": 1.0095472,
+ "seconds": 412,
+ "fill_at": "open"
+}

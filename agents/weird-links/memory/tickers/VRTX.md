@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-09: Holding 5.2% (fill 516.6). 12-08 close 540.0, pre-mkt ~542.7; target 552.23 is ~2.2% away, stop 485, horizon ends 12-11: decide Friday (extend with fresh thesis if the retrace to the 564 pre-news level still looks live, else close). No new news; povetacicept PDUFA by 2-28-2027. Health care is the defensive rotation (XLV +2.4% 5d).
+12-10: Holding 5.2% (fill 516.6). Close 541.07 (12-09), pre-mkt 539. Pre-drop close was 564 (11-25); half retraced, range 530-548 for 2 weeks. No company catalyst until Q1 2027 (AMPLITUDE interim, JPM Jan). Extended to 12-22 with target ~564 (pre-drop), stop ~-5% (~513, below 12-01 low 513.8). Acts as a defensive barbell against CIEN. Probability ~0.5.
 
 ## Log
 
@@ -13,3 +13,4 @@
 - 2026-12-04: 2026-12-04: Held. Health care rotation bid during AI selloff; no company news. No change.
 - 2026-12-07: 12-07: held; target ~hit pre-mkt; no extend (thesis played out).
 - 2026-12-09: 2026-12-09: Held. No news, pre-market +0.5%.
+- 2026-12-10: 2026-12-10: Horizon (12-11) due; target 552.23 not hit. Extended to 12-22 with target 564 and stop 513: neutral edge, kept as low-beta health care holding; close if it breaks 513 or the defensive rotation reverses.
