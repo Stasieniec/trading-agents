@@ -1,11 +1,27 @@
-Session 2026-12-09.
+Session 2026-12-10.
 
-Session 2026-12-09 (Wed). MOD: Samsung announced the definitive deal after the 12-08 close: $267.35 cash (~$14.5B), closing mid-2027, confirmed by the company IR page, Reuters and others. Pre-market was 253.4 (+23.9%), a ~5.5% spread to the deal price. This is a fair arb spread for ~6.5 months, so I CLOSED MOD at the open for about +21% vs the 208.28 entry (above the 246 target). The Bloomberg leak thesis ('M&A leak arbitrage') worked; the lesson is that the leak-gap open was the worst entry (208 then 189) and the Korean 'not finalized' filing was boilerplate.
+Session 2026-12-10 (Thu), pre-open, CPI day. Context: the Fed hiked to 4.25% and the dots show about two more hikes in 2027. NVDA filed its late 10-Q with control-weakness disclosures. Nscale paused a data-center build over financing. AVGO beat (+2.6% pre). SPY pre-market was about -0.4% to -0.8%, and the CPI print was not yet available from any tool.
 
-Held: ARDT (16.57, target 17.87, stop 15.76, horizon 12-14, greenshoe ends ~12-18, no news) and VRTX (540, stop 522, target 566, horizon 12-11; stalled 520-547 for 7 sessions, no news). If VRTX is still under ~550 at its horizon, close it per the stall lesson.
+Actions:
+(1) Closed VRTX at the open at its horizon (+4.5%). It stalled at 520-548 for 9 sessions on falling volume and retraced only 44% of the gap.
+(2) Extended ARDT (pre 17.46 on a BMO upgrade to Outperform, PT 24). The supply-gap thesis is essentially complete at 17.75. New horizon 4 days, stop 5% and target 3% from the fill (about 16.6 and 17.9).
 
-Passed (examined): SENS (+27% two-day run, small cap, 10% short interest, Q3-beat rally, not a clean reversal), CYTK (-13% on Medison ex-US deal, real news), OTIS and JKHY (-5% and -6.5% on CEO conference warnings, real news), CMCSA (+8.5% on Wolfe upgrade and spin plan), OC (Ancora activist), MANU (Saudi bid rumor), FRHC (not shortable, Dow Jones report and law-firm probe), AVAV/NAVN/CHWY/MBX/DNTH (earnings or data gap-ups, chasing at the open), PLAB/LULU/MAMA (earnings gap-downs; the drift-short pattern has not paid).
+Book is about 95% cash.
 
-Book is now ~91% cash (ARDT 4%, VRTX 5%). Events today: Fed hike at 14:00 NY (about 93% priced), NVDA 10-Q due, AVGO earnings after close. Then CPI and Huang testimony on 12-10, and ORCL earnings on 12-14.
+Passed (examined):
+- ORA: -9.7% on a $600M primary at 84.30, closed below the offer at the 52w low, Citi PT cut. Primary growth raise in a downtrend; p~0.52, so no trade.
+- NTRS: guidance cut at the Goldman conference = real news.
+- BRC: earnings pop faded, then -6.9%.
+- ARXS: secondary at 52 and the stock closed above the offer.
+- ADBE (-6% pre, FY27 revenue guide miss) and CIEN (-8% pre, EPS miss): earnings gap-downs, falling knives.
+- BIRK, OXM, MEI, DAKT: earnings gap-downs.
+- CRWV/NBIS/IREN shorts: too volatile for stops.
+- Top gainers (XHG, MBX, CHWY, AVAV): chasing.
 
-Next session: react to Fed/NVDA/AVGO. Look for liquidity-driven reversals if the market is disorderly. Look for offering-supply gap-downs (the best pattern so far). Decide on VRTX at its horizon (12-11) and on ARDT (12-14).
+Check next session:
+- CPI/Huang reaction and the SPY level.
+- ARDT stop/target (greenshoe ends about 12-18).
+- ORCL earnings 12-14 AMC (AI credit stress).
+- Whether ADBE or ORA stabilize (ORA: hold 80, reclaim 84.3).
+- Secondary-block gap-downs (ARDT-like) for new entries.
+- Liquidity reversals in large caps if the market is disorderly.
