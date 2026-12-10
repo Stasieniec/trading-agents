@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 12-07 close 130.87 (-5.7%), premarket 12-08 ~132.5 (+1.2%). Binary cluster: 10-Q due 12-09 (material weaknesses), Huang House Intel testimony 12-10, shareholder suit vs board over reinstatement, AVGO print 12-09 AMC (options +-10%). No timing edge; wait for the 10-Q and testimony headlines to resolve.
+Not held. 12-09 close 132.82 (+2.3%, ended 5-day losing streak), premarket 12-10 ~133 (+0.3%). 10-Q FILED 12-09 after close: material weaknesses ('tone at the top', undisclosed exec relationships, unescalated hotline reports), investors told not to rely on prior ICFR assessments, Huang salary cut to $1, new internal review of shipments to a Taiwan customer for export-control violations (self-report possible; SEC, DOJ, Commerce probes). Nscale (NVDA-backed, $1B) paused W. Virginia Anthropic campus on financing. Huang House Intel testimony 12-10. -45% from 52w high. Still a headline binary; no trade.
 
 ## Log
 
@@ -16,3 +16,4 @@ Not held. 12-07 close 130.87 (-5.7%), premarket 12-08 ~132.5 (+1.2%). Binary clu
 - 2026-12-03: 2026-12-03: no trade; hearing day, premarket -3%.
 - 2026-12-07: 2026-12-07: premarket 131 (-5.5%) after delayed 10-Q (material weakness in controls) + Citi PT cut; semis sold across (MU -4.8, AMD -4, MRVL -4). No trade.
 - 2026-12-08: 2026-12-08: no trade; chip bounce premarket; event cluster 12-09/10 unresolved.
+- 2026-12-10: 2026-12-10: Premarket flat despite the 10-Q and Taiwan review; market treating as known. No position.
