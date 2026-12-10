@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-11-27",
    "bought_value": 5018.2780588480455,
-   "sold_value": 0.0,
+   "sold_value": 5177.101706762598,
    "entry_qty": 9.713746936744801,
    "dividends": 0.0,
    "fees": 0.0,
@@ -50,8 +50,12 @@
    "target_pct": 7.0,
    "pattern": "regulatory delay overreaction",
    "wrong_if": "VRTX breaks below ~490 (the Oct lows), or the FDA request turns out to involve manufacturing or data-integrity problems.",
-   "closed": null,
-   "open_qty": 9.713746936744801
+   "closed": "2026-12-10",
+   "exit_reason": "close",
+   "return": 0.03164903300535937,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

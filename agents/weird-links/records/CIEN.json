@@ -1,0 +1,57 @@
+{
+ "ticker": "CIEN",
+ "trades": [
+  {
+   "ticker": "CIEN",
+   "side": "long",
+   "opened": "2026-12-10",
+   "bought_value": 3018.695344449051,
+   "sold_value": 0.0,
+   "entry_qty": 12.208735131307506,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Ciena gapped down about 8% pre-market on an adjusted EPS miss ($1.89 vs $2.08). The 8-K attributes about 3.4 points of Q4 gross margin to a non-cash excess and obsolete inventory charge on legacy Routing and Switching and 6500 products. Revenue beat, FY27 revenue guidance was raised to $8.6B (+33%) with 46% gross margin and 27% operating margin, backlog was guided above $10B, and a new $5B buyback is about 13% of market cap. This is the 12-08 OLLI/ASO pattern: a beat-and-raise with a buyback gets sold on a headline miss that has a one-off explanation.",
+   "extensions": [],
+   "order_id": "weird-links-2026-12-10-02",
+   "at": "open",
+   "horizon_end": "2026-12-18",
+   "probability": 0.54,
+   "horizon_days": 6,
+   "sources": [
+    {
+     "answer": "PAGE DATE: December 10, 2026 (release dateline; the page's retrieval timestamp is 2026-12-10)\n\n**Q4 FY26 (quarter ended Oct 31, 2026)**\n- Revenue: $1.80B, up 33% YoY\n- Adjusted gross margin: 41.5% (GAAP 40.5%)\n- Adjusted operating margin: 18.3% (GAAP 13.2%)\n- Adjusted EPS: $1.89 (vs $0.91 a year earlier)\n- GAAP diluted EPS: $1.47\n\n**Q1 FY27 guidance**\n- Revenue: $1.85B \u00b1 $50M\n- Adjusted gross margin: 44%\u201345%\n- Adjusted operating margin: 22%\u201323%\n\n**FY27 guidance**\n- Revenue: $8.60B \u00b1 $200M (raised; 33% growth at midpoint)\n- Adjusted gross margin: 46% \u00b1 1%\n- Adjusted operating margin: 27% \u00b1 1%\n-",
+     "read": true,
+     "url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.kucoin.com/news/flash/ciena-q4-earnings-miss-estimates-announces-5-billion-stock-buyback"
+    }
+   ],
+   "causal_chain": [
+    {
+     "source_url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-birkenstock-oxford-industries-130453191.html",
+     "step": "Nscale paused Anthropic's $45B Monarch campus for lack of financing, and Broadcom disclosed guarantees of about $50B for two AI customers' compute leases. Together these revived AI-funding fears and hit the whole AI-infrastructure complex pre-market (LITE, COHR, MRVL, neoclouds down 1-2%)."
+    },
+    {
+     "source_url": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm",
+     "step": "Ciena's Q4 adjusted EPS missed because of a non-cash E&O inventory charge on legacy products. The company still raised FY27 revenue guidance to $8.6B, guided FY27 operating margin to 27%, and announced a $5B buyback. Its backlog (above $10B) is supply-constrained, with requests mostly in 2027, so it is not tied to Nscale-type neocloud financing."
+    },
+    {
+     "source_url": "https://www.kucoin.com/news/flash/ciena-q4-earnings-miss-estimates-announces-5-billion-stock-buyback",
+     "step": "The headline EPS miss plus the sector-wide funding scare pushed CIEN to about 243 pre-market, against a 264 close. The overshoot should partly reverse as the one-off charge and the guide raise are digested. This step is the most likely to be wrong, because AI-complex stocks have kept falling on funding news despite good prints (DELL/HPE 11-24)."
+    }
+   ],
+   "stop_pct": 12.0,
+   "target_pct": 14.0,
+   "closed": null,
+   "open_qty": 12.208735131307506
+  }
+ ]
+}

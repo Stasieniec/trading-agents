@@ -11,10 +11,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "FDA classed Vertex's reply to a late-cycle information request as a major amendment, so the povetacicept IgAN PDUFA moves from 11-30 to no later than 2-28-2027. VRTX fell about 7% (roughly $10B) for a drug JPM puts at $3.4B peak sales with 95% PoA. The core CF franchise is untouched, no safety or efficacy issue was cited, and Vera already has an approved rival, so the first-mover loss is not new. Citi (PT 585) and JPM (PT 570) reiterated. Expect a partial retrace of the overshoot.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-10",
+     "thesis": "The PDUFA delay (no later than 2-28-2027) cited no safety or efficacy issue, and the core CF franchise is untouched. The stock has retraced about half of the drop (517 to 541 against a pre-drop 564) and sits in a 530-548 range. Health care is the defensive rotation in a hawkish-Fed, AI-funding-scare tape. Extend to the pre-drop level with a stop under the 12-01 low. Neutral edge, kept as a low-beta barbell against the new CIEN long.",
+     "horizon_end": "2026-12-22"
+    }
+   ],
    "order_id": "weird-links-2026-11-27-01",
    "at": "open",
-   "horizon_end": "2026-12-11",
+   "horizon_end": "2026-12-22",
    "probability": 0.55,
    "horizon_days": 10,
    "sources": [

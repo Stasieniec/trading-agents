@@ -26,11 +26,16 @@
      "date": "2026-12-07",
      "thesis": "Offering-supply gap (14.50 sale vs 17.75 pre-offering close) has retraced about 85% to 16.6-17.2 with no company news. The thesis is a full retrace to 17.75; the stop is raised to lock most of the gain and the horizon extended to give the last ~3% room. The greenshoe window runs to about 12-18.",
      "horizon_end": "2026-12-14"
+    },
+    {
+     "date": "2026-12-10",
+     "thesis": "Offering-supply gap (14.50 block vs 17.75 pre-offering close) is essentially fully retraced: pre-market 17.46 after a BMO upgrade to Outperform (PT 24). The supply-retrace edge is exhausted near 17.75, so I keep the 4% position only for a few more sessions with a tighter stop (locks about +15%) and a target near 17.9; the greenshoe window ends about 12-18.",
+     "horizon_end": "2026-12-16"
     }
    ],
    "order_id": "pattern-hunter-2026-11-19-01",
    "at": "open",
-   "horizon_end": "2026-12-14",
+   "horizon_end": "2026-12-16",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [

@@ -11,10 +11,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Earnings-type gap of +15.5% pre-market (23.77 vs 20.57, latest IEX 24.20 at 8:31 ET) on 868k shares, 6 sd on a 2.6% daily vol, in a stock 45% below its 52-week high and in a weak retail group. The gap is stock-specific: DKS, FIVE, ASO and LULU are weak while peer WOOF is -18.6% on its own news. Post-earnings drift after a big upside surprise has worked on my gap-up trades (GKOS, CROX, ARGX). Price/volume only, cause not verified.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-10",
+     "thesis": "Gap-day 12/9 opened 24.70, low 24.40, high 27.25, closed 26.38 (+28.2%) on 48.7M shares (5.8x average). Day-2 pre-market is +0.4% and holding. Tightened the stop to just below the gap-day low (about 24.2) because the old 22.92 was too loose after the favourable gap. Post-earnings drift in a beaten-down name against weak retail. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-22"
+    }
+   ],
    "order_id": "no-news-2026-12-09-02",
    "at": "open",
-   "horizon_end": "2026-12-21",
+   "horizon_end": "2026-12-22",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [],
