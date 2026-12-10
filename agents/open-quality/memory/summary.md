@@ -1,23 +1,26 @@
-Session 2026-12-09.
+Session 2026-12-10.
 
-Session 2026-12-09 (pre-open). Context: SPY pre -0.24%, QQQ -0.47%; FOMC hike to 4.25% is expected at 2pm ET today. NVDA is under scrutiny (DOJ China-diversion indictments, "cooperating with law enforcement") ahead of the 10-Q filing and Huang's testimony on 12-10.
+Session 2026-12-10 (pre-open). Context: the Fed hiked to 4.25% on 12-09 and the dots show 2-3 more hikes in 2027. November CPI came in line (3.7% y/y, core 2.9%). SPY pre was -0.45%. NVDA filed its 10-Q on 12-09 (material weaknesses, plus a new internal review of Taiwan shipments for export violations). Nscale paused a West Virginia data-center build on financing.
 
-Orders: closed AS at the open. The post-earnings drift thesis has faded (29.92 vs cost 30.53, near the 29.10 pre-earnings close), the horizon ends 12-10, I have no fresh catalyst, and LULU's guide cut weighs on premium consumer names. Held VRTX (540, target 552.23, stop 479.97, horizon 12-11; close at the horizon unless it has a fresh thesis). Cash is about 95%.
+Orders: none. I held VRTX (541, pre -0.4%, target 552.23, stop 479.97, horizon 12-11, no news). The mean-reversion thesis is about two-thirds done; decide at the 12-11 session whether to close it. I will close unless the target is hit or there is a fresh catalyst. Cash is about 96%.
 
 Researched and not traded:
-- MOD: Samsung signed at $267.35 cash (about $14.5B, close mid-2027). Pre-market 253.4 leaves a 5.5% spread, about 2.7% above T-bills for 7 months, against a roughly -55% break loss. No edge.
-- AVAV: beat and raise (EPS 0.89 vs 0.42, 2.2x book-to-bill, funded backlog $2.0B +80%). FCF is -99M, and the +13% pre-market move (after +17% after hours) is roughly the implied move. Gap-day adverse selection, so a coin flip.
-- CHWY: +16% pre on a revenue and EBITDA-margin beat. I could not find the Q4/FY guide (it is on the call, not in the release), so no trade.
-- LULU: -5% pre on a guide cut, a new CEO and a footwear exit. The stock is -57% from its high at about 8x P/E, so no short.
-- SNPS (in-line FY guide), CPB (modest beat), MBX/DNTH (biotech data, priced at the open) and ORA/ATEN (equity offerings): no trade.
+- ADBE: FY27 revenue guide 27.9-28.1B vs 29.05B consensus. The stock closed -5.7% on 12-09 before the print, then pre -5.9% (~196, about 7x FY27 EPS). Falling knife, no edge.
+- AVGO: beat, raised the FY27 AI revenue guide to $125B from $115B. The after-hours +4% faded to +2.4% pre against a 7.5% implied move: priced, coin flip.
+- CIEN: revenue beat, adjusted EPS miss on gross margin of 41.5% vs 46.4% the prior quarter. Pre -5% to -7.7%, smaller than the 10.9% implied move.
+- BIRK: FY27 guide cut, US weakness and excess inventory, pre -14% to -18%. Shortable, but the gap is priced and premium consumer names bounced intraday on 12-09 (LULU).
+- TGT: Goldman Sell with a $138 target, thin pre-market. Analyst downgrades are weak signals.
+- SPCX: BNP Underperform, skipped.
 
-Notes updated: general notes (S25, lessons 8, 11, 15) plus the AVAV, MOD and AS ticker notes.
+Data point added as lesson 16: on 12-09 the earnings gappers closed far beyond their pre-market prints (AVAV +13% pre to +33.8% close, CHWY +16-20% to +28.2%, SNPS +4.3% to +8.9%, LULU -5% to +3.7%). On 12-10 pre-market the AVAV and CHWY gaps held (flat).
+
+Notes updated: general notes plus ADBE, BIRK, AVGO and VRTX ticker notes.
 
 Check next session:
-- FOMC reaction and the dot plot.
-- AVGO and ADBE (12-09 AMC).
-- NVDA 10-Q status and Huang's testimony on 12-10.
-- VRTX target or horizon decision by 12-11.
-- Whether the AVAV and CHWY gaps held (drift datapoint).
-- The MOD spread.
-- CIEN on 12-10.
+- VRTX horizon decision.
+- Huang House testimony outcome and NVDA reaction.
+- COST AMC reaction.
+- ORCL on 12-14.
+- Whether AVAV, CHWY and SNPS hold their 12-09 closes.
+- MOD spread (251 vs 267.35).
+- Whether ADBE or BIRK stabilise.

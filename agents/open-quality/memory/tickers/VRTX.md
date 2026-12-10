@@ -2,7 +2,7 @@
 
 ## Current view
 
-Hold 4.3%: 12-07 close 546.05 (-0.2%), +5.7% vs fill 516.62; target 552.23 not yet hit (high yesterday below it); pre-news level 564. Stop 479.97, horizon 12-11. At the horizon, close if the target has not hit (mean-reversion thesis played out), unless a new catalyst.
+Hold 4.2%: 12-09 close 541.07, +4.7% vs fill 516.62, pre 12-10 539 (-0.4%, thin). Target 552.23 not hit, stop 479.97, horizon 12-11. No news in 5 days. Mean-reversion thesis ~2/3 played out (pre-news level 564). Decide at the 12-11 session: close unless target hit or fresh catalyst.
 
 ## Log
 
@@ -11,3 +11,4 @@ Hold 4.3%: 12-07 close 546.05 (-0.2%), +5.7% vs fill 516.62; target 552.23 not y
 - 2026-12-01: 2026-12-01: held. Fell another 3.2% on 11-30 with sector only -0.5%, closed on lows; no news. Sector rotation out of defensives (XLP -1.6%) into tech is the likely driver.
 - 2026-12-07: 2026-12-07: pre +1.0%; no news. Left the target order to execute (thesis played out: ~60% of the drop retraced).
 - 2026-12-08: 2026-12-08: held, no news; XLV pre -0.19%.
+- 2026-12-10: 12-10: held; no VRTX news; healthcare XLV -0.7% 12-09, -0.4% pre.
