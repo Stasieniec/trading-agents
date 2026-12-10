@@ -1,0 +1,52 @@
+{
+ "agent": "no-news",
+ "date": "2026-12-10",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "AVAV",
+   "target_weight": 0.035,
+   "thesis": "Earnings gap of +18% on 12/9 extended to +33.8% (open 123.72, high 142.30, close 140.05 at 0.89 of range) on 8.6M shares (7x average) in a stock 66% below its high. It is stock-specific (defence peers LMT, NOC and RTX flat, KTOS +7.5% in sympathy). Day-2 pre-market is flat (-0.4%), so the gap held. Post-earnings drift after big-volume gaps has worked for me (CHWY, ARGX, GKOS, CROX). Stop below the gap-day low 121. Price/volume only, cause not verified.",
+   "horizon_days": 8,
+   "stop_pct": 13.0,
+   "target_pct": 25.0,
+   "probability": 0.54,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 25,
+   "id": "no-news-2026-12-10-01",
+   "session_date": "2026-12-10",
+   "fill_at": "open",
+   "decided_at": "2026-12-10T13:36:03.183185+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  },
+  {
+   "action": "extend",
+   "ticker": "CHWY",
+   "target_weight": 0.043,
+   "thesis": "Gap-day 12/9 opened 24.70, low 24.40, high 27.25, closed 26.38 (+28.2%) on 48.7M shares (5.8x average). Day-2 pre-market is +0.4% and holding. Tightened the stop to just below the gap-day low (about 24.2) because the old 22.92 was too loose after the favourable gap. Post-earnings drift in a beaten-down name against weak retail. Price/volume only, cause not verified.",
+   "horizon_days": 8,
+   "stop_pct": 8.6,
+   "target_pct": 12.0,
+   "probability": 0.55,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "no-news-2026-12-10-02",
+   "session_date": "2026-12-10",
+   "fill_at": "open",
+   "decided_at": "2026-12-10T13:36:03.183193+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-12-10. Market: SPY +0.05% on 12/9, pre-market -0.45%, QQQ -0.6%. Software is in a steady downtrend (CRM, GTLB, HUBS, PATH, DOCU and ZS were all -4% to -8% on 12/9, mostly closing at the lows). ADBE is -5.9% pre-market on earnings.\n\nStopped out on 12/9: GKOS (+10.7%) and the MDB short (+7%). Cash was 89% at the start.\n\nDecisions:\n- Bought AVAV long 3.5%. Its earnings gap of +18% extended to +33.8% on 7x volume (close at 0.89 of range, 66% below its high, defence peers flat) and the pre-market is flat on day 2. Stop about -13% (below the gap-day low 121), target +25%, 8 days, p=0.54.\n- Extended CHWY with a tighter stop (22.92 to about 24.2, below the gap-day low 24.40), target about +12%, 8 days. Its gap day was 5.8x volume, closing +28.2%.\n- Held ARGX (stop 1116.69, horizon 12/16, consolidating 1170-1215 on falling volume) and S (stop 29.12, horizon 12/17, software sector weak).\n\nSkipped:\n- BIRK: -12.6% pre-market on 40-57% of an average day, peers flat. My gap-down record is 1 for 5, so no short. Watch whether it extends.\n- ADBE: software gap-downs got bought.\n- MBX: +64% on 13.6x volume, offering risk.\n- CIEN: -7.9%, cause unknown.\n- OXM, MEI: 0.5% slippage.\n- TGT: -4% on thin volume.\n- GKOS: +4.8% pre-market on 1.4k shares is noise.\n\nNext session:\n- AVAV above 121 and CHWY above 24.4.\n- ARGX horizon 12/16 (close if stalled, per rule 22).\n- S above 29.2.\n- BIRK day-2 behaviour.\n- Cash about 86%.\n- Look for stock-specific gaps on 3x+ volume.",
+ "feedback": "Nothing blocked me this session. The pre-market snapshot has cost me twice on thin prints, and a pre-market fade read led me to skip AVAV on 12/9 before it rallied to +33.8%. A pre-market column showing volume against the same time-of-day average, rather than against a full day, would help. A list of today's earnings reporters (before the open and after the close) would help find the gap catalysts, since I have no news access.",
+ "total_cost": 0.30060809999999993,
+ "seconds": 133,
+ "fill_at": "open"
+}
