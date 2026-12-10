@@ -1,0 +1,2672 @@
+{
+ "date": "2026-12-10",
+ "built_at": "2026-12-10T13:33:15.188868+00:00",
+ "previous_session": "2026-12-09",
+ "intraday": false,
+ "sources": {
+  "index moves": "ok",
+  "economic calendar": "ok",
+  "movers": "ok",
+  "most actives": "ok",
+  "Alpaca news": "ok",
+  "CNBC feed 1": "ok",
+  "CNBC feed 2": "ok",
+  "MarketWatch feed 3": "ok",
+  "screen": "ok"
+ },
+ "etfs": [
+  {
+   "symbol": "SPY",
+   "name": "S&P 500",
+   "close": 724.75,
+   "day_pct": 0.053840631730084354,
+   "week_pct": -1.909698725062936,
+   "pre_pct": -0.4536598827181826,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Nasdaq 100",
+   "close": 653.69,
+   "day_pct": 0.6094839394825691,
+   "week_pct": -1.8866508570227758,
+   "pre_pct": -0.607321513255521,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "IWM",
+   "name": "Russell 2000",
+   "close": 272.44,
+   "day_pct": 0.7209138970017293,
+   "week_pct": -1.6355561974221167,
+   "pre_pct": -0.5138746145940343,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "DIA",
+   "name": "Dow 30",
+   "close": 507.6,
+   "day_pct": 0.015762925598994393,
+   "week_pct": -0.977351202668697,
+   "pre_pct": -0.6836091410559519,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "XLK",
+   "name": "Technology",
+   "close": 160.87,
+   "day_pct": 0.8273268567847047,
+   "week_pct": -1.9503870299262482,
+   "pre_pct": -0.702430533971532,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "XLC",
+   "name": "Communication",
+   "close": 111.34,
+   "day_pct": -0.3847186185917395,
+   "week_pct": 0.6963914262458237
+  },
+  {
+   "symbol": "XLY",
+   "name": "Consumer discretionary",
+   "close": 116.71,
+   "day_pct": -0.4095912620530773,
+   "week_pct": -3.8315754779169486,
+   "pre_pct": -0.3512980892811157,
+   "pre_time": "2026-12-10T13:13:00Z"
+  },
+  {
+   "symbol": "XLP",
+   "name": "Consumer staples",
+   "close": 91.39,
+   "day_pct": -0.6414437921287264,
+   "week_pct": -0.3054434384204274,
+   "pre_pct": -0.45956888062151924,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials",
+   "close": 56.2,
+   "day_pct": -0.30157885400035056,
+   "week_pct": -1.7654256248907485,
+   "pre_pct": -0.3558718861210064,
+   "pre_time": "2026-12-10T13:14:00Z"
+  },
+  {
+   "symbol": "XLV",
+   "name": "Health care",
+   "close": 183.81,
+   "day_pct": -0.6969205834683967,
+   "week_pct": -0.016318537859005833,
+   "pre_pct": -0.4406724334911072,
+   "pre_time": "2026-12-10T13:07:00Z"
+  },
+  {
+   "symbol": "XLI",
+   "name": "Industrials",
+   "close": 168.58,
+   "day_pct": 1.0853270971997286,
+   "week_pct": -1.3459737827715257,
+   "pre_pct": -0.5694625696998523,
+   "pre_time": "2026-12-10T13:16:00Z"
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy",
+   "close": 62.82,
+   "day_pct": 0.25534631343759884,
+   "week_pct": -1.2884978001257097,
+   "pre_pct": -0.03183699458771949,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "XLB",
+   "name": "Materials",
+   "close": 51.78,
+   "day_pct": 1.271269313514578,
+   "week_pct": 0.4266873545383909,
+   "pre_pct": 0.30899961375048246,
+   "pre_time": "2026-12-10T13:05:00Z"
+  },
+  {
+   "symbol": "XLU",
+   "name": "Utilities",
+   "close": 43.72,
+   "day_pct": 0.0,
+   "week_pct": -1.752808988764043,
+   "pre_pct": -0.11436413540713009,
+   "pre_time": "2026-12-10T13:16:00Z"
+  },
+  {
+   "symbol": "XLRE",
+   "name": "Real estate",
+   "close": 44.2,
+   "day_pct": 0.2949852507374784,
+   "week_pct": 0.9362868234756849
+  },
+  {
+   "symbol": "TLT",
+   "name": "Long Treasuries",
+   "close": 81.07,
+   "day_pct": 0.8584224931575068,
+   "week_pct": 1.5914786967418548,
+   "pre_pct": 0.18502528678920882,
+   "pre_time": "2026-12-10T13:16:00Z"
+  },
+  {
+   "symbol": "GLD",
+   "name": "Gold",
+   "close": 352.71,
+   "day_pct": 2.3504831548707195,
+   "week_pct": 5.1578664917563355,
+   "pre_pct": -1.4062544299849655,
+   "pre_time": "2026-12-10T13:17:00Z"
+  },
+  {
+   "symbol": "USO",
+   "name": "Oil",
+   "close": 137.22,
+   "day_pct": 0.036451119049352165,
+   "week_pct": -5.664787570466112,
+   "pre_pct": 0.7479959189622409,
+   "pre_time": "2026-12-10T13:15:00Z"
+  },
+  {
+   "symbol": "UUP",
+   "name": "US dollar",
+   "close": 29.92,
+   "day_pct": -0.10016694490817546,
+   "week_pct": -0.1335113484646211,
+   "pre_pct": 0.3556149732620195,
+   "pre_time": "2026-12-10T13:16:00Z"
+  },
+  {
+   "symbol": "VIXY",
+   "name": "VIX short-term futures",
+   "close": 19.26,
+   "day_pct": -2.5796661608497584,
+   "week_pct": 5.5921052631579204,
+   "pre_pct": 0.36344755970922904,
+   "pre_time": "2026-12-10T13:16:00Z"
+  }
+ ],
+ "movers": {
+  "gainers": [
+   {
+    "symbol": "XHG",
+    "pct": 146.73,
+    "price": 7.92
+   },
+   {
+    "symbol": "MBX",
+    "pct": 64.07,
+    "price": 80.38
+   },
+   {
+    "symbol": "AVAV",
+    "pct": 33.84,
+    "price": 140.05
+   },
+   {
+    "symbol": "CHWY",
+    "pct": 28.25,
+    "price": 26.38
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "AGXI",
+    "pct": -56.67,
+    "price": 32.5
+   }
+  ],
+  "as_of": "2026-12-10T00:59:00.060032349Z"
+ },
+ "most_actives": [
+  {
+   "symbol": "NVDA",
+   "volume": 274007721
+  },
+  {
+   "symbol": "SPCX",
+   "volume": 119147846
+  },
+  {
+   "symbol": "NU",
+   "volume": 118188825
+  },
+  {
+   "symbol": "SNDK",
+   "volume": 117554072
+  },
+  {
+   "symbol": "INTC",
+   "volume": 83769180
+  },
+  {
+   "symbol": "ANT",
+   "volume": 74348706
+  },
+  {
+   "symbol": "SOFI",
+   "volume": 71189028
+  },
+  {
+   "symbol": "AAL",
+   "volume": 70868795
+  },
+  {
+   "symbol": "T",
+   "volume": 62884876
+  },
+  {
+   "symbol": "IREN",
+   "volume": 62683115
+  }
+ ],
+ "headlines": [
+  {
+   "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+   "sources": [
+    "CNBC",
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:24:39+00:00",
+   "url": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+   "line": "Bristol \u2060Myers Squibb \u200bsaid on Thursday it had agreed to buy privately held Halia Therapeutics for $1.8 billion in cash plus additional payments.",
+   "symbols": [
+    "BMY"
+   ]
+  },
+  {
+   "title": "House Judiciary Committee Questions SpaceX Over Data Center NDAs",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T13:01:52Z",
+   "url": "https://www.barchart.com/story/news/9222327/elon-musk-has-big-plans-for-spacex-in-2027-congress-wants-answers-first",
+   "line": "The ranking member of the House Judiciary Committee has requested information from SpaceX regarding the use of nondisclosure agreements with local officials in communities hosting its data centers.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "Analyst Identifies SpaceX as Key Client for Broadcom",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T11:31:49Z",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210126/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-as-analyst-says-spacex-is-mystery-client",
+   "line": "An analyst report suggests SpaceX is a significant customer for Broadcom's artificial intelligence chips.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "SpaceX Receives Approval for $50 Billion Supercomputer Campus in Arizona",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T11:31:49Z",
+   "url": "https://www.morningstar.com/news/dow-jones/202612102639/spacex-receives-key-approval-for-50-billion-supercomputer-campus-in-arizona",
+   "line": "Cochise County has granted special use authorization for SpaceX's proposed $50 billion supercomputing data-center campus.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T13:02:49Z",
+   "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26",
+   "line": "NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "WEKA Validates AI Inference Performance on Oracle Cloud Infrastructure",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T13:01:50Z",
+   "url": "https://www.ilganjeju.com/news/articleView.html?idxno=147351",
+   "line": "WEKA announced production-scale benchmarks for its NeuralMesh platform on Oracle Cloud Infrastructure (OCI), demonstrating significant performance gains for AI inference workloads.",
+   "symbols": [
+    "ORCL"
+   ]
+  },
+  {
+   "title": "Deutsche Bank and Other Major Banks Acquire Portions of GM3's $619 Million High-Yield Bond",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T13:01:44Z",
+   "url": "https://www.moomoo.com/news/post/1007235156/market-chatter-blackrock-other-banks-acquire-portions-of-gm3-s",
+   "line": "Deutsche Bank is among several major financial institutions that have acquired portions of a $619 million high-yield bond issued by Australian miner GM3.",
+   "symbols": [
+    "DB",
+    "BLK",
+    "HSBC"
+   ]
+  },
+  {
+   "title": "ENGIE Joins Net Zero Innovation Hub for Data Centers",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T13:01:43Z",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418865/0/en/airjoule-technologies-data4-and-the-net-zero-innovation-hub-deploy-first-of-a-kind-waste-heat-to-water-system-at-an-operating-commercial-data-center-in-france.html",
+   "line": "ENGIE is a backer of the Net Zero Innovation Hub for Data Centers, which recently facilitated the installation of atmospheric water generation technology at a Data4 campus.",
+   "symbols": [
+    "MSFT"
+   ]
+  },
+  {
+   "title": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:35:40Z",
+   "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction",
+   "line": "Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Hims & Hers Expands UK Healthcare Offerings with PMOS and Testosterone Care",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:32:25Z",
+   "url": "https://www.prnewswire.co.uk/news-releases/hers-uk-launches-polyendocrine-metabolic-ovarian-syndrome-pmos-care-bringing-personalised-support-to-a-long-overlooked-metabolic-condition-302962320.html",
+   "line": "Hims & Hers has launched new specialized care services in the UK, including support for Polyendocrine Metabolic Ovarian Syndrome (PMOS) and testosterone-related health.",
+   "symbols": [
+    "HIMS"
+   ]
+  },
+  {
+   "title": "Lockheed Martin Participates in Vietnam Defense Expo 2026",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:31:44Z",
+   "url": "https://www.barchart.com/story/news/9217743/vietnam-defense-expo-showcases-domestic-weapons-as-hanoi-seeks-to-reduce-reliance-on-russia",
+   "line": "Lockheed Martin is among the international defense companies showcasing products at the Vietnam Defense Expo in Hanoi, as the country seeks to modernize its military capabilities.",
+   "symbols": [
+    "LMT"
+   ]
+  },
+  {
+   "title": "Lockheed Martin, ONEX Shipyards, and Hanwha Ocean Sign Strategic Agreement for Greek Submarine Program",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:31:44Z",
+   "url": "https://www.euro2day.gr/news/enterprises/article/2384167/strathgikh-symfonia-onex-shipyards-lockheed-martin.html",
+   "line": "Lockheed Martin has entered into a tripartite strategic agreement with ONEX Shipyards & Technologies and Hanwha Ocean to explore collaboration on future submarine requirements for Greece.",
+   "symbols": [
+    "LMT"
+   ]
+  },
+  {
+   "title": "BlackRock Energy and Resources Income Trust Plc Net Asset Value Announcement",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:31:42Z",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70354643-blackrock-energy-and-resources-income-trust-plc-net-asset-value-s-008.htm",
+   "line": "BlackRock Energy and Resources Income Trust PLC released its unaudited net asset values as of December 9, 2026.",
+   "symbols": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T12:31:34Z",
+   "url": "https://www.sycb.gr/169127-neuralese-%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%B1-ai-%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%BF%CF%8D%CE%BD-%CF%83%CE%B5-%CE%BC%CF%85%CF%83%CF%84%CE%B9%CE%BA",
+   "line": "Microsoft President Brad Smith has urged U.S. lawmakers to implement more stringent safety regulations for artificial intelligence, citing risks related to autonomous AI agents.",
+   "symbols": [
+    "MSFT"
+   ]
+  },
+  {
+   "title": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-10T11:32:49Z",
+   "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
+   "line": "The International Brotherhood of Teamsters is mobilizing support for the Delivery Protection Act, a bill scheduled for a vote by the New York City Council on December 17, 2026, which aims to regulate Amazon's delivery su",
+   "symbols": [
+    "AMZN"
+   ]
+  }
+ ],
+ "news_mentions": [
+  {
+   "symbol": "SPCX",
+   "stories": 3
+  },
+  {
+   "symbol": "CB",
+   "stories": 2
+  },
+  {
+   "symbol": "NVDA",
+   "stories": 2
+  },
+  {
+   "symbol": "ORCL",
+   "stories": 2
+  },
+  {
+   "symbol": "DB",
+   "stories": 2
+  },
+  {
+   "symbol": "PIPR",
+   "stories": 2
+  },
+  {
+   "symbol": "HIMS",
+   "stories": 2
+  },
+  {
+   "symbol": "LMT",
+   "stories": 2
+  },
+  {
+   "symbol": "BLK",
+   "stories": 2
+  },
+  {
+   "symbol": "MSFT",
+   "stories": 2
+  }
+ ],
+ "screen": {
+  "day": "2026-12-10",
+  "measured": 3021,
+  "built_at": "2026-12-10T13:33:42.112475+00:00",
+  "rows": [
+   {
+    "ticker": "XHG",
+    "market_cap": 411352449.0,
+    "industry": "Specialty Insurers",
+    "shortable": false,
+    "vs_industry": 147.0666871198541,
+    "pre": -6.186868686868685,
+    "pre_volume": 181119.0,
+    "pre_volume_pct": 1957.503607113715,
+    "after_hours": -1.5151515151515138,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 146.7289719626168,
+    "sd": 10.105005846443674,
+    "z": 14.520424252327985,
+    "vol_x": 4697.590285921179,
+    "close": 7.92,
+    "avg_volume": 9252.55,
+    "gap": 26.16822429906542,
+    "range_pos": 0.635743519781719,
+    "r5": -3.0211480362537846,
+    "r20": -5.588235294117649,
+    "from_high": -25.21246458923513,
+    "from_low": 1118.2741116751267,
+    "streak": 1
+   },
+   {
+    "ticker": "MBX",
+    "market_cap": 3988887767.0,
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "shortable": true,
+    "vs_industry": 62.59348809023896,
+    "pre": -1.6096043791987924,
+    "pre_volume": 4464.0,
+    "pre_volume_pct": 0.7847648039314186,
+    "after_hours": -0.16173177407314832,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 64.07430087773014,
+    "sd": 4.4318117537724495,
+    "z": 14.457811937338894,
+    "vol_x": 13.635947712935355,
+    "close": 80.38,
+    "avg_volume": 568832.85,
+    "gap": 39.82445397019801,
+    "range_pos": 0.9394435351882161,
+    "r5": -19.318181818181813,
+    "r20": -9.378468368479464,
+    "from_high": -1.3621303227389858,
+    "from_low": 207.49808722264726,
+    "streak": 1
+   },
+   {
+    "ticker": "CHWY",
+    "market_cap": 10602840829.0,
+    "industry": "Catalog/Specialty Distribution",
+    "shortable": true,
+    "vs_industry": 27.52977872811967,
+    "pre": 0.16224412433660795,
+    "pre_volume": 32020.0,
+    "pre_volume_pct": 0.44327376363374843,
+    "after_hours": -0.4006823351023425,
+    "stories": 1,
+    "earnings": [
+     "2026-12-09 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": 28.245017015070495,
+    "sd": 2.6527017431885063,
+    "z": 10.647641442388629,
+    "vol_x": 6.742224539342069,
+    "close": 26.38,
+    "avg_volume": 7223527.0,
+    "gap": 20.077783179387442,
+    "range_pos": 0.694736842105263,
+    "r5": 5.921730175077222,
+    "r20": -10.7592190889371,
+    "from_high": -29.351901446170338,
+    "from_low": 51.609195402298845,
+    "streak": 3
+   },
+   {
+    "ticker": "AVAV",
+    "market_cap": 7114390073.0,
+    "industry": "Aerospace",
+    "shortable": true,
+    "vs_industry": 32.842729785518166,
+    "pre": -0.6886826133523871,
+    "pre_volume": 11462.0,
+    "pre_volume_pct": 0.9266046946893312,
+    "after_hours": -0.5388075687254634,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": 33.83983180428136,
+    "sd": 4.30838473490067,
+    "z": 7.854412706032749,
+    "vol_x": 6.983457090813728,
+    "close": 140.05,
+    "avg_volume": 1236989.2,
+    "gap": 18.233944954128447,
+    "range_pos": 0.8941176470588236,
+    "r5": 1.6613232293791746,
+    "r20": -17.580340264650275,
+    "from_high": -65.69503980404163,
+    "from_low": 66.20186316976206,
+    "streak": 2
+   },
+   {
+    "ticker": "DNTH",
+    "market_cap": 5523150793.0,
+    "industry": "Biotechnology: Pharmaceutical Preparations",
+    "shortable": true,
+    "vs_industry": 19.483547799510923,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.5199306759098743,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 20.964360587002105,
+    "sd": 3.2357534465057256,
+    "z": 6.4789734241468295,
+    "vol_x": 4.1207615114302865,
+    "close": 98.09,
+    "avg_volume": 1078794.05,
+    "gap": 16.87014428412874,
+    "range_pos": 0.8662033014769771,
+    "r5": -17.532797721956673,
+    "r20": -9.899999999999999,
+    "from_high": -16.784729586426295,
+    "from_low": 173.68861607142856,
+    "streak": 1
+   },
+   {
+    "ticker": "NAVN",
+    "market_cap": 8809686978.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": 19.286362813597368,
+    "pre": -0.4137115839243477,
+    "pre_volume": 9333.0,
+    "pre_volume_pct": 0.33092852576766824,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": 17.704347826086963,
+    "sd": 3.106085201952224,
+    "z": 5.699891237677414,
+    "vol_x": 4.4075552333378525,
+    "close": 33.84,
+    "avg_volume": 2820246.45,
+    "gap": 15.113043478260856,
+    "range_pos": 0.605072463768117,
+    "r5": -2.1109976166155953,
+    "r20": 10.237730061349692,
+    "from_high": -3.120526767821341,
+    "from_low": 317.5200493522517,
+    "streak": 1
+   },
+   {
+    "ticker": "YB",
+    "market_cap": 582453741.0,
+    "industry": "Specialty Insurers",
+    "shortable": false,
+    "vs_industry": 11.077151776955596,
+    "pre": -1.0333863275039823,
+    "pre_volume": 220.0,
+    "pre_volume_pct": 0.7115987359418818,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-16 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": 10.739436619718322,
+    "sd": 2.601216171152068,
+    "z": 4.128621349821099,
+    "vol_x": 1.7676436054767226,
+    "close": 12.58,
+    "avg_volume": 30916.3,
+    "gap": 0.2640845070422726,
+    "range_pos": 0.6818181818181815,
+    "r5": 1.1576135351736294,
+    "r20": 9.652509652509655,
+    "from_high": -44.47141911277864,
+    "from_low": 23.33333333333334,
+    "streak": 1
+   },
+   {
+    "ticker": "GTE",
+    "market_cap": 360540654.0,
+    "industry": "Oil & Gas Production",
+    "shortable": true,
+    "vs_industry": 9.935653801922994,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": -1.9646365422396839,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 10.532030401737224,
+    "sd": 2.6197728129094067,
+    "z": 4.020207534729245,
+    "vol_x": 1.8465687156464352,
+    "close": 10.18,
+    "avg_volume": 469656.5,
+    "gap": 4.234527687296397,
+    "range_pos": 0.8765432098765434,
+    "r5": -0.5399568034557101,
+    "r20": -3.862212943632559,
+    "from_high": -14.74036850921273,
+    "from_low": 172.92225201072387,
+    "streak": 2
+   },
+   {
+    "ticker": "BNED",
+    "market_cap": 514601628.0,
+    "industry": "Other Specialty Stores",
+    "shortable": true,
+    "vs_industry": 8.889301964571061,
+    "pre": 0.47201618341199403,
+    "pre_volume": 107.0,
+    "pre_volume_pct": 0.07697869416796463,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": 9.608277900960838,
+    "sd": 2.37234911201406,
+    "z": 4.050111280967273,
+    "vol_x": 5.42845118147907,
+    "close": 14.83,
+    "avg_volume": 138999.5,
+    "gap": 13.821138211382111,
+    "range_pos": 0.07894736842105288,
+    "r5": 6.619385342789608,
+    "r20": 2.655538694992421,
+    "from_high": -10.554885404101322,
+    "from_low": 104.24183996694669,
+    "streak": 3
+   },
+   {
+    "ticker": "VAC",
+    "market_cap": 4158842695.0,
+    "industry": "Real Estate",
+    "shortable": true,
+    "vs_industry": 8.864284746944161,
+    "pre": 1.8025857782197896,
+    "pre_volume": 590.0,
+    "pre_volume_pct": 0.1736982055503348,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 10.504624965656184,
+    "sd": 2.3738690546600183,
+    "z": 4.425107166309407,
+    "vol_x": 3.3927263434820194,
+    "close": 120.66,
+    "avg_volume": 339669.6,
+    "gap": 5.467533656928292,
+    "range_pos": 0.822281167108753,
+    "r5": -2.8039878938935447,
+    "r20": -5.159385042994868,
+    "from_high": -8.13156692553678,
+    "from_low": 130.35509736540664,
+    "streak": 1
+   },
+   {
+    "ticker": "MAMA",
+    "market_cap": 429004987.0,
+    "industry": "Specialty Foods",
+    "shortable": true,
+    "vs_industry": -22.48035332014704,
+    "pre": 0.11049723756906271,
+    "pre_volume": 1615.0,
+    "pre_volume_pct": 0.23326038951163075,
+    "after_hours": -0.7734806629834279,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -23.82154882154882,
+    "sd": 3.2048588225451433,
+    "z": -7.432947952019585,
+    "vol_x": 16.466752161774963,
+    "close": 9.05,
+    "avg_volume": 692359.3,
+    "gap": -22.09595959595959,
+    "range_pos": 0.8637873754152824,
+    "r5": 3.03555941023419,
+    "r20": -13.913043478260867,
+    "from_high": -56.904761904761905,
+    "from_low": 16.774193548387096,
+    "streak": -1
+   },
+   {
+    "ticker": "PLAB",
+    "market_cap": 1150444757.0,
+    "industry": "Semiconductors",
+    "shortable": true,
+    "vs_industry": -25.872520812892482,
+    "pre": 0.0,
+    "pre_volume": 25327.0,
+    "pre_volume_pct": 2.4362417582533857,
+    "after_hours": 0.7948717948718098,
+    "stories": 0,
+    "earnings": [
+     "2026-12-09 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -22.92490118577075,
+    "sd": 3.5208084194524827,
+    "z": -6.5112606125089245,
+    "vol_x": 7.61778563256074,
+    "close": 19.5,
+    "avg_volume": 1039593.05,
+    "gap": -14.841897233201573,
+    "range_pos": 0.22255192878338273,
+    "r5": -9.675116029989294,
+    "r20": -12.51728907330567,
+    "from_high": -65.17857142857143,
+    "from_low": 4.0000000000000036,
+    "streak": -1
+   },
+   {
+    "ticker": "BRC",
+    "market_cap": 3417677258.0,
+    "industry": "Miscellaneous manufacturing industries",
+    "shortable": true,
+    "vs_industry": -7.4451656880691335,
+    "pre": 1.585999453103626,
+    "pre_volume": 150.0,
+    "pre_volume_pct": 0.03369058454848721,
+    "after_hours": 1.4982225868197974,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -6.899185336048886,
+    "sd": 1.4910181868427035,
+    "z": -4.627163770992099,
+    "vol_x": 1.4625554420681977,
+    "close": 73.14,
+    "avg_volume": 445228.25,
+    "gap": -0.929226069246436,
+    "range_pos": 0.05664488017429198,
+    "r5": 4.329349269588323,
+    "r20": -1.7017017017016967,
+    "from_high": -26.333282973258797,
+    "from_low": 3.6417741249823,
+    "streak": -1
+   },
+   {
+    "ticker": "ORA",
+    "market_cap": 5075022401.0,
+    "industry": "Electric Utilities: Central",
+    "shortable": true,
+    "vs_industry": -10.123539951619943,
+    "pre": -0.040562003665234325,
+    "pre_volume": 100.0,
+    "pre_volume_pct": 0.01633791914216775,
+    "after_hours": 0.06108735491754391,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -9.667807085310676,
+    "sd": 2.313232080440886,
+    "z": -4.179350255019833,
+    "vol_x": 10.133948880774932,
+    "close": 81.85,
+    "avg_volume": 612073.05,
+    "gap": -7.5046904315197,
+    "range_pos": 0.34917355371900755,
+    "r5": 3.247493163172277,
+    "r20": -4.187374431637936,
+    "from_high": -44.087710909215104,
+    "from_low": 2.1082834331337397,
+    "streak": -1
+   },
+   {
+    "ticker": "NTRS",
+    "market_cap": 28680004580.0,
+    "industry": "Major Banks",
+    "shortable": true,
+    "vs_industry": -5.955704636933922,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.06949270326617185,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -6.486678088261366,
+    "sd": 1.4424284186251044,
+    "z": -4.497053721698263,
+    "vol_x": 1.8285954512932858,
+    "close": 158.29,
+    "avg_volume": 923649.35,
+    "gap": -0.7561883381579704,
+    "range_pos": 0.06721915285451112,
+    "r5": -0.7039361764533236,
+    "r20": -4.717140444694623,
+    "from_high": -19.149044846256004,
+    "from_low": 19.6990320629159,
+    "streak": -1
+   },
+   {
+    "ticker": "YEXT",
+    "market_cap": 774828145.0,
+    "industry": "EDP Services",
+    "shortable": true,
+    "vs_industry": -10.815576348239563,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -11.136363636363644,
+    "sd": 2.6684685354473103,
+    "z": -4.173316450402469,
+    "vol_x": 2.286037936915176,
+    "close": 7.82,
+    "avg_volume": 665884.4,
+    "gap": -2.386363636363642,
+    "range_pos": 0.18103448275862077,
+    "r5": 13.402061855670123,
+    "r20": 16.09498680738788,
+    "from_high": -18.286311389759668,
+    "from_low": 139.50995405819296,
+    "streak": -1
+   },
+   {
+    "ticker": "WLY",
+    "market_cap": 2478278464.0,
+    "industry": "Books",
+    "shortable": true,
+    "vs_industry": -9.154382452545384,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -8.608402100525137,
+    "sd": 2.5499673818656263,
+    "z": -3.3758871433982782,
+    "vol_x": 1.4857253230575986,
+    "close": 48.73,
+    "avg_volume": 418837.85,
+    "gap": -0.3563390847711845,
+    "range_pos": 0.09284332688587944,
+    "r5": 14.224507283633248,
+    "r20": 5.500593589236247,
+    "from_high": -15.178268369483671,
+    "from_low": 71.70542635658914,
+    "streak": -1
+   },
+   {
+    "ticker": "WLYB",
+    "market_cap": 2478278464.0,
+    "industry": "Books",
+    "shortable": false,
+    "vs_industry": -8.761810395261449,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [
+     "2026-12-08 time not given"
+    ],
+    "date": "2026-12-09",
+    "r1": -8.215830043241201,
+    "sd": 2.532808691447937,
+    "z": -3.243762575113574,
+    "vol_x": 1.062560322891989,
+    "close": 48.82,
+    "avg_volume": 1139.7,
+    "gap": -1.2408347433728095,
+    "range_pos": 0.0026881720430102186,
+    "r5": 11.884728649558273,
+    "r20": 4.663518299881941,
+    "from_high": -12.05188254368582,
+    "from_low": 67.42112482853224,
+    "streak": -1
+   },
+   {
+    "ticker": "OOMA",
+    "market_cap": 575460000.0,
+    "industry": "EDP Services",
+    "shortable": true,
+    "vs_industry": -8.48590579862185,
+    "pre": 2.6074360212457792,
+    "pre_volume": 2489.0,
+    "pre_volume_pct": 0.7698711587055834,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -8.80669308674593,
+    "sd": 2.6687371302324765,
+    "z": -3.2999477494356184,
+    "vol_x": 1.4406983464472798,
+    "close": 20.71,
+    "avg_volume": 323300.85,
+    "gap": -1.7613386173491952,
+    "range_pos": 0.04232804232804329,
+    "r5": 25.747508305647848,
+    "r20": 24.917491749174925,
+    "from_high": -20.924016800305456,
+    "from_low": 97.23809523809526,
+    "streak": -1
+   },
+   {
+    "ticker": "ANDG",
+    "market_cap": 5817290525.0,
+    "industry": "Business Services",
+    "shortable": true,
+    "vs_industry": -7.919391930534404,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": -2.0312500000000067,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -8.325872873769026,
+    "sd": 2.607378286668211,
+    "z": -3.193197134585363,
+    "vol_x": 1.521723223066186,
+    "close": 51.2,
+    "avg_volume": 541176.6,
+    "gap": -1.5040286481647347,
+    "range_pos": 0.2798013245033121,
+    "r5": 4.41203963357637,
+    "r20": -15.121580547112456,
+    "from_high": -25.157140768893427,
+    "from_low": 182.56070640176603,
+    "streak": -1
+   },
+   {
+    "ticker": "ARXS",
+    "market_cap": 22836874237.0,
+    "industry": "Military/Government/Technical",
+    "shortable": true,
+    "vs_industry": -2.7657189010429017,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": -0.2451442579671892,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -1.1556383970176998,
+    "sd": 3.1905350347206984,
+    "z": -0.36220833949214576,
+    "vol_x": 14.05490183757023,
+    "close": 53.03,
+    "avg_volume": 872067.35,
+    "gap": 1.5843429636533068,
+    "range_pos": 0.09273182957393593,
+    "r5": -2.7903605725674963,
+    "r20": 6.744926382809391,
+    "from_high": -13.772357723577233,
+    "from_low": 59.96983408748115,
+    "streak": -1
+   },
+   {
+    "ticker": "MOD",
+    "market_cap": 13360677260.0,
+    "industry": "Auto Parts:O.E.M.",
+    "shortable": true,
+    "vs_industry": 21.305199593555933,
+    "pre": 0.39442231075697,
+    "pre_volume": 11128.0,
+    "pre_volume_pct": 0.37564333731829885,
+    "after_hours": 0.07968127490038945,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 22.696387544605766,
+    "sd": 7.640097113408513,
+    "z": 2.9706935929876055,
+    "vol_x": 10.390291672131015,
+    "close": 251.0,
+    "avg_volume": 2962384.5,
+    "gap": 23.698489514591593,
+    "range_pos": 0.0,
+    "r5": 40.75271776524012,
+    "r20": 92.71785209609043,
+    "from_high": -22.351121423047182,
+    "from_low": 185.74681238615662,
+    "streak": 3
+   },
+   {
+    "ticker": "TCI",
+    "market_cap": 396144520.0,
+    "industry": "Real Estate Investment Trusts",
+    "shortable": true,
+    "vs_industry": 2.39359727235795,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": -1.4201441992571673,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": 2.761562640323323,
+    "sd": 1.7313945398331734,
+    "z": 1.5949932709094776,
+    "vol_x": 5.978038540208849,
+    "close": 45.77,
+    "avg_volume": 10217.9,
+    "gap": -0.08980691513246208,
+    "range_pos": 0.8279454858365529,
+    "r5": -2.7935399388913207,
+    "r20": -10.273972602739734,
+    "from_high": -23.269069572506286,
+    "from_low": 45.39390088945363,
+    "streak": 1
+   },
+   {
+    "ticker": "PLBC",
+    "market_cap": 415966579.0,
+    "industry": "Finance Companies",
+    "shortable": true,
+    "vs_industry": -0.6122711222839416,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -0.5323573448677399,
+    "sd": 0.8913428717358519,
+    "z": -0.5972531578459778,
+    "vol_x": 5.4653662654271775,
+    "close": 59.79,
+    "avg_volume": 83399.9,
+    "gap": -0.3493595075694578,
+    "range_pos": 0.5182481751824807,
+    "r5": -2.4188311688311703,
+    "r20": -4.306296266815246,
+    "from_high": -8.156682027649765,
+    "from_low": 37.622281044999426,
+    "streak": -1
+   },
+   {
+    "ticker": "FRAF",
+    "market_cap": 301590768.0,
+    "industry": "Major Banks",
+    "shortable": true,
+    "vs_industry": 0.35218918434293256,
+    "pre": 0.0,
+    "pre_volume": 100.0,
+    "pre_volume_pct": 0.20986292802855816,
+    "after_hours": 0.0,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-09",
+    "r1": -0.17878426698451078,
+    "sd": 1.4333558052198871,
+    "z": -0.12473125397994532,
+    "vol_x": 5.236814574560626,
+    "close": 67.0,
+    "avg_volume": 47650.15,
+    "gap": -0.49165673420739076,
+    "range_pos": 0.7695035460992894,
+    "r5": -0.9883463637704648,
+    "r20": -4.469114716766298,
+    "from_high": -9.072402795684331,
+    "from_low": 48.3778097663603,
+    "streak": -1
+   },
+   {
+    "ticker": "CIEN",
+    "market_cap": 37506936777.0,
+    "industry": "Telecommunications Equipment",
+    "shortable": true,
+    "vs_industry": -0.6698663622627388,
+    "pre": -7.848628192999052,
+    "pre_volume": 314782.0,
+    "pre_volume_pct": 11.279997847074258,
+    "after_hours": 1.4191106906338735,
+    "stories": 1,
+    "earnings": [
+     "2026-12-10 before open"
+    ],
+    "date": "2026-12-09",
+    "r1": 0.1933722605596433,
+    "sd": 6.209687239915585,
+    "z": 0.031140418685929185,
+    "vol_x": 1.012452747526348,
+    "close": 264.25,
+    "avg_volume": 2790621.1,
+    "gap": -0.9896109805111131,
+    "range_pos": 0.47879415213249205,
+    "r5": -10.931748336766745,
+    "r20": -2.0755207366427664,
+    "from_high": -58.54966980910103,
+    "from_low": 31.01140307387209,
+    "streak": 1
+   },
+   {
+    "ticker": "BIRK",
+    "market_cap": 5369904154.0,
+    "industry": "Shoe Manufacturing",
+    "shortable": true,
+    "vs_industry": -0.9817597727001859,
+    "pre": -12.923076923076927,
+    "pre_volume": 867196.0,
+    "pre_volume_pct": 56.54244115943574,
+    "after_hours": 2.153846153846173,
+    "stories": 0,
+    "earnings": [
+     "2026-12-10 before open"
+    ],
+    "date": "2026-12-09",
+    "r1": 1.1200995644057299,
+    "sd": 2.713603873754339,
+    "z": 0.41277195070334416,
+    "vol_x": 2.6169484271485555,
+    "close": 32.5,
+    "avg_volume": 1533708.1,
+    "gap": 0.7467330429371533,
+    "range_pos": 0.5172413793103439,
+    "r5": -5.442777287437483,
+    "r20": -16.99380165289256,
+    "from_high": -35.93534397792233,
+    "from_low": 8.586702305379212,
+    "streak": 1
+   },
+   {
+    "ticker": "UEC",
+    "market_cap": 2978463837.0,
+    "industry": "Other Metals and Minerals",
+    "shortable": true,
+    "vs_industry": -3.2402441986447483,
+    "pre": 1.6666666666666607,
+    "pre_volume": 128179.0,
+    "pre_volume_pct": 1.264136722551946,
+    "after_hours": 1.6633333333333278,
+    "stories": 1,
+    "earnings": [
+     "2026-12-10 before open"
+    ],
+    "date": "2026-12-09",
+    "r1": -0.4975124378109541,
+    "sd": 4.480858676745473,
+    "z": -0.11103060232471028,
+    "vol_x": 1.5636329505714839,
+    "close": 6.0,
+    "avg_volume": 10139646.9,
+    "gap": 0.8291873963515828,
+    "range_pos": 0.3856655290102396,
+    "r5": -5.633802816901401,
+    "r20": -20.86614173228346,
+    "from_high": -70.50147492625369,
+    "from_low": 16.245277535600124,
+    "streak": -1
+   }
+  ],
+  "industry_moves": {
+   "ANDG": -0.406,
+   "ARXS": 1.61,
+   "AVAV": 0.997,
+   "BIRK": 2.102,
+   "BNED": 0.719,
+   "BRC": 0.546,
+   "CHWY": 0.715,
+   "CIEN": 0.863,
+   "DNTH": 1.481,
+   "FRAF": -0.531,
+   "GTE": 0.596,
+   "MAMA": -1.341,
+   "MBX": 1.481,
+   "MOD": 1.391,
+   "NAVN": -1.582,
+   "NTRS": -0.531,
+   "OOMA": -0.321,
+   "ORA": 0.456,
+   "PLAB": 2.948,
+   "PLBC": 0.08,
+   "TCI": 0.368,
+   "UEC": 2.743,
+   "VAC": 1.64,
+   "WLY": 0.546,
+   "WLYB": 0.546,
+   "XHG": -0.338,
+   "YB": -0.338,
+   "YEXT": -0.321
+  },
+  "mentions": {
+   "CB": 2,
+   "INIO": 1,
+   "COR": 1,
+   "PCAR": 1,
+   "FR": 1,
+   "EOG": 1,
+   "PSA": 1,
+   "NVDA": 2,
+   "CTAS": 1,
+   "BG": 1,
+   "MCO": 1,
+   "FCX": 1,
+   "GLOB": 1,
+   "SRE": 1,
+   "UPS": 1,
+   "ENR": 1,
+   "PLTR": 1,
+   "CSX": 1,
+   "MRNA": 1,
+   "GOOG": 1,
+   "AEG": 1,
+   "ERIC": 1,
+   "KLAR": 1,
+   "AMP": 1,
+   "NKE": 1,
+   "SPCX": 3,
+   "ALV": 1,
+   "EQT": 1,
+   "MTX": 1,
+   "ORCL": 2,
+   "KSPI": 1,
+   "MC": 1,
+   "DB": 2,
+   "BDX": 1,
+   "GM": 1,
+   "FDX": 1,
+   "CEG": 1,
+   "UNH": 1,
+   "ARDT": 1,
+   "FIVE": 1,
+   "CRGY": 1,
+   "KBH": 1,
+   "CIEN": 1,
+   "FBIN": 1,
+   "MAA": 1,
+   "HOG": 1,
+   "BMI": 1,
+   "CUBE": 1,
+   "MTZ": 1,
+   "XPO": 1,
+   "PATH": 1,
+   "FNB": 1,
+   "WSFS": 1,
+   "PIPR": 2,
+   "NEO": 1,
+   "DGX": 1,
+   "QLYS": 1,
+   "VRSK": 1,
+   "FHB": 1,
+   "PRIM": 1,
+   "RDN": 1,
+   "SWX": 1,
+   "SOFI": 1,
+   "LRCX": 1,
+   "MBX": 1,
+   "CNP": 1,
+   "POWI": 1,
+   "AAMI": 1,
+   "BIIB": 1,
+   "MOD": 1,
+   "CLX": 1,
+   "HD": 1,
+   "UEC": 1,
+   "OUST": 1,
+   "COP": 1,
+   "CLDX": 1,
+   "KLAC": 1,
+   "CHWY": 1,
+   "TGLS": 1,
+   "WDFC": 1,
+   "WT": 1,
+   "HIMS": 2,
+   "JEF": 1,
+   "AYA": 1,
+   "SLAB": 1,
+   "SCCO": 1,
+   "DK": 1,
+   "ADT": 1,
+   "AA": 1,
+   "AIG": 1,
+   "EXR": 1,
+   "FLR": 1,
+   "ORI": 1,
+   "INTC": 1,
+   "NIQ": 1,
+   "GWRE": 1,
+   "VRNS": 1,
+   "NET": 1,
+   "MU": 1,
+   "BR": 1,
+   "AMAT": 1,
+   "WAL": 1,
+   "CASY": 1,
+   "DT": 1,
+   "BAX": 1,
+   "SMCI": 1,
+   "EXPE": 1,
+   "JBL": 1,
+   "CRWV": 1,
+   "IT": 1,
+   "AMD": 1,
+   "SLF": 1,
+   "BEN": 1,
+   "BEPC": 1,
+   "PANW": 1,
+   "HPQ": 1,
+   "LMT": 2,
+   "BLK": 2,
+   "OWL": 1,
+   "LHX": 1,
+   "TRU": 1,
+   "SAIL": 1,
+   "NTRS": 1,
+   "KIM": 1,
+   "GS": 1,
+   "MSFT": 2,
+   "WDAY": 1,
+   "C": 1,
+   "BCE": 1,
+   "CFG": 1,
+   "CARR": 1,
+   "CRWD": 1,
+   "COHR": 1,
+   "RTX": 1,
+   "APO": 1,
+   "BMY": 1,
+   "AMZN": 2,
+   "GE": 1,
+   "BA": 1,
+   "PFE": 1,
+   "META": 1,
+   "JPM": 2,
+   "CMI": 1,
+   "TD": 1,
+   "ABNB": 1,
+   "MS": 1,
+   "APH": 1,
+   "GEV": 1,
+   "VLO": 1,
+   "NFLX": 1,
+   "MA": 1,
+   "SNOW": 1,
+   "ANT": 1,
+   "BAC": 1,
+   "CSCO": 1,
+   "JCI": 1,
+   "SKHY": 1,
+   "RELX": 1,
+   "HSBC": 1,
+   "FN": 1,
+   "BCS": 1,
+   "TSM": 2,
+   "LTM": 1,
+   "CHT": 1,
+   "UMC": 1,
+   "E": 1,
+   "AIR": 1,
+   "OR": 1,
+   "AAL": 1,
+   "BBY": 1,
+   "IMOS": 1,
+   "AZN": 1,
+   "CMPS": 1,
+   "BHP": 1,
+   "IMCR": 1,
+   "ATS": 1,
+   "PAR": 1,
+   "SF": 2,
+   "MUX": 1,
+   "ATR": 1
+  },
+  "earnings": {
+   "SNPS": [
+    "2026-12-08 time not given"
+   ],
+   "AZO": [
+    "2026-12-08 time not given"
+   ],
+   "SUNB": [
+    "2026-12-08 time not given"
+   ],
+   "CASY": [
+    "2026-12-08 time not given"
+   ],
+   "SAIL": [
+    "2026-12-08 time not given"
+   ],
+   "GME": [
+    "2026-12-08 time not given"
+   ],
+   "LULU": [
+    "2026-12-08 time not given"
+   ],
+   "NAVN": [
+    "2026-12-08 time not given"
+   ],
+   "CNM": [
+    "2026-12-08 time not given"
+   ],
+   "AVAV": [
+    "2026-12-08 time not given"
+   ],
+   "OLLI": [
+    "2026-12-08 time not given"
+   ],
+   "BRZE": [
+    "2026-12-08 time not given"
+   ],
+   "ASO": [
+    "2026-12-08 time not given"
+   ],
+   "KFY": [
+    "2026-12-08 time not given"
+   ],
+   "THO": [
+    "2026-12-08 time not given"
+   ],
+   "BRC": [
+    "2026-12-08 time not given"
+   ],
+   "UNFI": [
+    "2026-12-08 time not given"
+   ],
+   "WLY": [
+    "2026-12-08 time not given"
+   ],
+   "WLYB": [
+    "2026-12-08 time not given"
+   ],
+   "GIII": [
+    "2026-12-08 time not given"
+   ],
+   "YEXT": [
+    "2026-12-08 time not given"
+   ],
+   "WOOF": [
+    "2026-12-08 time not given"
+   ],
+   "BNED": [
+    "2026-12-08 time not given"
+   ],
+   "MAMA": [
+    "2026-12-08 time not given"
+   ],
+   "GENC": [
+    "2026-12-08 time not given"
+   ],
+   "DBI": [
+    "2026-12-08 time not given"
+   ],
+   "GLOO": [
+    "2026-12-08 time not given"
+   ],
+   "ESOA": [
+    "2026-12-08 time not given"
+   ],
+   "DOYU": [
+    "2026-12-08 time not given"
+   ],
+   "CBAT": [
+    "2026-12-08 time not given",
+    "2026-12-14 time not given"
+   ],
+   "NTRB": [
+    "2026-12-08 time not given"
+   ],
+   "ANTA": [
+    "2026-12-08 time not given"
+   ],
+   "YQ": [
+    "2026-12-08 time not given"
+   ],
+   "MIND": [
+    "2026-12-08 time not given"
+   ],
+   "AURE": [
+    "2026-12-08 time not given"
+   ],
+   "FRGT": [
+    "2026-12-08 time not given"
+   ],
+   "AVGO": [
+    "2026-12-09 time not given"
+   ],
+   "ADBE": [
+    "2026-12-09 time not given"
+   ],
+   "CHWY": [
+    "2026-12-09 time not given"
+   ],
+   "CPB": [
+    "2026-12-09 time not given"
+   ],
+   "MTN": [
+    "2026-12-09 time not given"
+   ],
+   "PLAB": [
+    "2026-12-09 time not given"
+   ],
+   "VRSA": [
+    "2026-12-09 time not given"
+   ],
+   "DAKT": [
+    "2026-12-09 time not given"
+   ],
+   "BBTX": [
+    "2026-12-09 time not given"
+   ],
+   "FEIM": [
+    "2026-12-09 time not given"
+   ],
+   "CGNT": [
+    "2026-12-09 time not given"
+   ],
+   "MEI": [
+    "2026-12-09 time not given"
+   ],
+   "OXM": [
+    "2026-12-09 time not given"
+   ],
+   "JILL": [
+    "2026-12-09 time not given"
+   ],
+   "JACK": [
+    "2026-12-09 time not given"
+   ],
+   "PPIH": [
+    "2026-12-09 time not given"
+   ],
+   "ASYS": [
+    "2026-12-09 time not given"
+   ],
+   "USAU": [
+    "2026-12-09 time not given"
+   ],
+   "SIF": [
+    "2026-12-09 time not given"
+   ],
+   "KEQU": [
+    "2026-12-09 time not given"
+   ],
+   "HNNA": [
+    "2026-12-09 time not given"
+   ],
+   "SPWH": [
+    "2026-12-09 time not given"
+   ],
+   "CULP": [
+    "2026-12-09 time not given"
+   ],
+   "DLHC": [
+    "2026-12-09 time not given"
+   ],
+   "SKIL": [
+    "2026-12-09 time not given"
+   ],
+   "ALZN": [
+    "2026-12-09 time not given"
+   ],
+   "COST": [
+    "2026-12-10 after close"
+   ],
+   "CIEN": [
+    "2026-12-10 before open"
+   ],
+   "BIRK": [
+    "2026-12-10 before open"
+   ],
+   "PL": [
+    "2026-12-10 after close"
+   ],
+   "FIZZ": [
+    "2026-12-10 time not given"
+   ],
+   "UEC": [
+    "2026-12-10 before open"
+   ],
+   "RH": [
+    "2026-12-10 after close"
+   ],
+   "HUBG": [
+    "2026-12-10 time not given"
+   ],
+   "VZLA": [
+    "2026-12-10 time not given"
+   ],
+   "MITK": [
+    "2026-12-10 after close"
+   ],
+   "NX": [
+    "2026-12-10 time not given"
+   ],
+   "QUIT": [
+    "2026-12-10 time not given"
+   ],
+   "SFIX": [
+    "2026-12-10 after close"
+   ],
+   "IMPP": [
+    "2026-12-10 before open"
+   ],
+   "LOVE": [
+    "2026-12-10 before open"
+   ],
+   "LEE": [
+    "2026-12-10 before open"
+   ],
+   "HUCK": [
+    "2026-12-10 time not given"
+   ],
+   "HOFT": [
+    "2026-12-10 before open"
+   ],
+   "DLTH": [
+    "2026-12-10 before open"
+   ],
+   "VRA": [
+    "2026-12-10 before open"
+   ],
+   "ICG": [
+    "2026-12-10 time not given"
+   ],
+   "LAKE": [
+    "2026-12-10 after close"
+   ],
+   "MAYS": [
+    "2026-12-10 time not given"
+   ],
+   "RENT": [
+    "2026-12-10 before open"
+   ],
+   "COE": [
+    "2026-12-10 before open"
+   ],
+   "LITB": [
+    "2026-12-10 before open"
+   ],
+   "RFL": [
+    "2026-12-10 time not given"
+   ],
+   "CMTL": [
+    "2026-12-10 after close"
+   ],
+   "BCTX": [
+    "2026-12-10 time not given"
+   ],
+   "LIVE": [
+    "2026-12-10 before open"
+   ],
+   "SHPH": [
+    "2026-12-10 time not given"
+   ],
+   "BZAI": [
+    "2026-12-10 time not given"
+   ],
+   "PRT": [
+    "2026-12-10 time not given"
+   ],
+   "DTSS": [
+    "2026-12-10 time not given"
+   ],
+   "MTR": [
+    "2026-12-10 time not given"
+   ],
+   "SEGG": [
+    "2026-12-10 time not given"
+   ],
+   "CIIT": [
+    "2026-12-10 time not given"
+   ],
+   "ITP": [
+    "2026-12-10 time not given"
+   ],
+   "JOUT": [
+    "2026-12-11 before open"
+   ],
+   "MSB": [
+    "2026-12-11 time not given"
+   ],
+   "AREC": [
+    "2026-12-11 time not given"
+   ],
+   "AXR": [
+    "2026-12-11 time not given"
+   ],
+   "SIDU": [
+    "2026-12-11 time not given"
+   ],
+   "PFX": [
+    "2026-12-11 time not given"
+   ],
+   "PVL": [
+    "2026-12-11 time not given"
+   ],
+   "TOUR": [
+    "2026-12-11 time not given"
+   ],
+   "EDSA": [
+    "2026-12-11 time not given"
+   ],
+   "AAME": [
+    "2026-12-11 time not given"
+   ],
+   "CELU": [
+    "2026-12-11 time not given"
+   ],
+   "SCLX": [
+    "2026-12-11 time not given"
+   ],
+   "ENLV": [
+    "2026-12-11 time not given"
+   ],
+   "ORCL": [
+    "2026-12-14 after close"
+   ],
+   "ABVX": [
+    "2026-12-14 after close"
+   ],
+   "KMTS": [
+    "2026-12-14 after close"
+   ],
+   "CURR": [
+    "2026-12-14 time not given"
+   ],
+   "HTT": [
+    "2026-12-14 time not given"
+   ],
+   "PLAY": [
+    "2026-12-14 after close"
+   ],
+   "AIV": [
+    "2026-12-14 time not given"
+   ],
+   "ELVA": [
+    "2026-12-14 after close"
+   ],
+   "GDEV": [
+    "2026-12-14 time not given"
+   ],
+   "LOT": [
+    "2026-12-14 time not given"
+   ],
+   "CSBR": [
+    "2026-12-14 after close"
+   ],
+   "ZDGE": [
+    "2026-12-14 before open"
+   ],
+   "HYFT": [
+    "2026-12-14 after close"
+   ],
+   "ARKR": [
+    "2026-12-14 after close"
+   ],
+   "GDC": [
+    "2026-12-14 time not given"
+   ],
+   "IPST": [
+    "2026-12-14 time not given"
+   ],
+   "BHP": [
+    "2026-12-15 time not given"
+   ],
+   "HEI": [
+    "2026-12-15 after close"
+   ],
+   "HEI.A": [
+    "2026-12-15 after close"
+   ],
+   "NDSN": [
+    "2026-12-15 after close"
+   ],
+   "WOR": [
+    "2026-12-15 after close"
+   ],
+   "DRVN": [
+    "2026-12-15 time not given"
+   ],
+   "VNCE": [
+    "2026-12-15 before open"
+   ],
+   "OGI": [
+    "2026-12-15 before open"
+   ],
+   "CSPI": [
+    "2026-12-15 time not given"
+   ],
+   "HERE": [
+    "2026-12-15 time not given"
+   ],
+   "ZENA": [
+    "2026-12-15 time not given"
+   ],
+   "DAVA": [
+    "2026-12-15 time not given"
+   ],
+   "GNSS": [
+    "2026-12-15 after close"
+   ],
+   "AVXL": [
+    "2026-12-15 time not given"
+   ],
+   "EVTL": [
+    "2026-12-15 time not given"
+   ],
+   "YRD": [
+    "2026-12-15 time not given"
+   ],
+   "NMTC": [
+    "2026-12-15 time not given"
+   ],
+   "JBL": [
+    "2026-12-16 before open"
+   ],
+   "LEN": [
+    "2026-12-16 after close"
+   ],
+   "LEN.B": [
+    "2026-12-16 after close"
+   ],
+   "TTC": [
+    "2026-12-16 before open"
+   ],
+   "KEN": [
+    "2026-12-16 time not given"
+   ],
+   "ABM": [
+    "2026-12-16 before open"
+   ],
+   "EPAC": [
+    "2026-12-16 time not given"
+   ],
+   "MLKN": [
+    "2026-12-16 after close"
+   ],
+   "NWCL": [
+    "2026-12-16 time not given"
+   ],
+   "YB": [
+    "2026-12-16 time not given"
+   ],
+   "EH": [
+    "2026-12-16 time not given"
+   ],
+   "CAAS": [
+    "2026-12-16 time not given"
+   ],
+   "OPXS": [
+    "2026-12-16 time not given"
+   ],
+   "AACG": [
+    "2026-12-16 time not given"
+   ],
+   "SJ": [
+    "2026-12-16 time not given"
+   ],
+   "YI": [
+    "2026-12-16 time not given"
+   ],
+   "JOB": [
+    "2026-12-16 time not given"
+   ],
+   "BRLS": [
+    "2026-12-16 time not given"
+   ],
+   "OPHI": [
+    "2026-12-16 time not given"
+   ],
+   "REBN": [
+    "2026-12-16 time not given"
+   ],
+   "ALAR": [
+    "2026-12-16 time not given"
+   ],
+   "EOCN": [
+    "2026-12-16 time not given"
+   ],
+   "EDVA": [
+    "2026-12-16 time not given"
+   ],
+   "BRTX": [
+    "2026-12-16 time not given"
+   ],
+   "AEXA": [
+    "2026-12-16 time not given"
+   ],
+   "MU": [
+    "2026-12-17 after close"
+   ],
+   "ACN": [
+    "2026-12-17 before open"
+   ],
+   "CTAS": [
+    "2026-12-17 before open"
+   ],
+   "NKE": [
+    "2026-12-17 after close"
+   ],
+   "GIS": [
+    "2026-12-17 before open"
+   ],
+   "KEP": [
+    "2026-12-17 time not given"
+   ],
+   "FDS": [
+    "2026-12-17 before open"
+   ],
+   "KMX": [
+    "2026-12-17 before open"
+   ],
+   "BB": [
+    "2026-12-17 before open"
+   ],
+   "AVO": [
+    "2026-12-17 after close"
+   ],
+   "FCEL": [
+    "2026-12-17 before open"
+   ],
+   "SCHL": [
+    "2026-12-17 after close"
+   ],
+   "IA": [
+    "2026-12-17 before open"
+   ],
+   "ARQQ": [
+    "2026-12-17 before open"
+   ],
+   "FWDI": [
+    "2026-12-17 after close"
+   ],
+   "UXIN": [
+    "2026-12-17 time not given"
+   ],
+   "OCC": [
+    "2026-12-17 time not given"
+   ],
+   "LFS": [
+    "2026-12-17 time not given"
+   ],
+   "SDA": [
+    "2026-12-17 time not given"
+   ],
+   "BLIN": [
+    "2026-12-17 time not given"
+   ],
+   "PMCB": [
+    "2026-12-17 time not given"
+   ]
+  },
+  "premarket_movers": [
+   {
+    "ticker": "FEIM",
+    "pct": 25.37043134672374,
+    "z": 5.372865631637041,
+    "volume": 11338.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 5.301434328353673
+   },
+   {
+    "ticker": "MATW",
+    "pct": 10.551274451689373,
+    "z": 4.564982636399111,
+    "volume": 28651.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 4.334912255511539
+   },
+   {
+    "ticker": "HQH",
+    "pct": 9.296724470134876,
+    "z": 3.9388358967591985,
+    "volume": 100.0,
+    "time": "2026-12-10T11:00:00Z",
+    "volume_pct": 0.06274698783084917
+   },
+   {
+    "ticker": "SFNC",
+    "pct": 2.590147282884714,
+    "z": 2.04890436144874,
+    "volume": 1278.0,
+    "time": "2026-12-10T09:00:00Z",
+    "volume_pct": 0.0713819210371849
+   },
+   {
+    "ticker": "ED",
+    "pct": 2.027083859029344,
+    "z": 1.6522264525333297,
+    "volume": 100.0,
+    "time": "2026-12-10T12:00:00Z",
+    "volume_pct": 0.0031874285268956412
+   },
+   {
+    "ticker": "GLUE",
+    "pct": 6.7287784679089135,
+    "z": 1.6488638677936347,
+    "volume": 20761.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 1.4688621182716655
+   },
+   {
+    "ticker": "TCOM",
+    "pct": 2.9195347733206756,
+    "z": 1.58439433470591,
+    "volume": 10041.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 0.33839960443543105
+   },
+   {
+    "ticker": "MOG.B",
+    "pct": 3.2385374347069007,
+    "z": 1.4536857430523697,
+    "volume": 42.0,
+    "time": "2026-12-10T09:00:00Z",
+    "volume_pct": 37.92325056433409
+   },
+   {
+    "ticker": "QCRH",
+    "pct": 1.890525390195652,
+    "z": 1.439179434485774,
+    "volume": 138.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 0.13479840312732294
+   },
+   {
+    "ticker": "MQY",
+    "pct": 1.2987012987013102,
+    "z": 1.2445126450100605,
+    "volume": 700.0,
+    "time": "2026-12-10T12:00:00Z",
+    "volume_pct": 0.06379519336938277
+   },
+   {
+    "ticker": "TLWR",
+    "pct": -8.987701040681184,
+    "z": -6.045987140013143,
+    "volume": 2197.0,
+    "time": "2026-12-10T12:00:00Z",
+    "volume_pct": 5.865016524557253
+   },
+   {
+    "ticker": "DAKT",
+    "pct": -13.86379928315411,
+    "z": -5.498712231299797,
+    "volume": 1170.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 0.20762977304468652
+   },
+   {
+    "ticker": "OXM",
+    "pct": -18.215271389144426,
+    "z": -5.4698730331709235,
+    "volume": 30775.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 4.974634214863302
+   },
+   {
+    "ticker": "BIRK",
+    "pct": -13.538461538461533,
+    "z": -4.989107536808875,
+    "volume": 923254.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 60.19750433605977
+   },
+   {
+    "ticker": "MEI",
+    "pct": -30.8102261553589,
+    "z": -4.79368872949999,
+    "volume": 38774.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 6.881288544084995
+   },
+   {
+    "ticker": "ADBE",
+    "pct": -6.0307544449783705,
+    "z": -2.6702174306670767,
+    "volume": 352939.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 9.11599626706463
+   },
+   {
+    "ticker": "MSCI",
+    "pct": -4.416203815503506,
+    "z": -2.415293759599464,
+    "volume": 866.0,
+    "time": "2026-12-10T12:00:00Z",
+    "volume_pct": 0.16711436334444857
+   },
+   {
+    "ticker": "SYM",
+    "pct": -7.305422871593148,
+    "z": -1.9879504259599068,
+    "volume": 47871.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 2.1928920951281183
+   },
+   {
+    "ticker": "SARO",
+    "pct": -4.861580013504396,
+    "z": -1.9051978300890873,
+    "volume": 156900.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 3.964408505639712
+   },
+   {
+    "ticker": "TGT",
+    "pct": -3.3300343482563832,
+    "z": -1.6514255768417063,
+    "volume": 61321.0,
+    "time": "2026-12-10T13:00:00Z",
+    "volume_pct": 1.3131465962395859
+   }
+  ]
+ },
+ "economy": [
+  {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "event": "MBA 30-Year Mortgage Rate",
+   "actual": "7.35%",
+   "consensus": "",
+   "previous": "7.28%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "event": "MBA Mortgage Applications",
+   "actual": "-0.8%",
+   "consensus": "",
+   "previous": "-3.6%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "event": "MBA Purchase Index",
+   "actual": "149.0",
+   "consensus": "",
+   "previous": "155.0"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "event": "Mortgage Market Index",
+   "actual": "202.8",
+   "consensus": "",
+   "previous": "204.4"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "07:00",
+   "event": "Mortgage Refinance Index",
+   "actual": "505.4",
+   "consensus": "",
+   "previous": "468.5"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:00",
+   "event": "Existing Home Sales",
+   "actual": "3.49M",
+   "consensus": "3.65M",
+   "previous": "3.72M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:00",
+   "event": "Existing Home Sales",
+   "actual": "-6.2%",
+   "consensus": "-2.7%",
+   "previous": "-6.3%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:00",
+   "event": "Wholesale Inventories",
+   "actual": "1.0%",
+   "consensus": "0.9%",
+   "previous": "0.7%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:00",
+   "event": "Wholesale Trade Sales",
+   "actual": "1.1%",
+   "consensus": "0.8%",
+   "previous": "2.8%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Crude Oil Inventories",
+   "actual": "2.360M",
+   "consensus": "1.500M",
+   "previous": "3.288M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "EIA Refinery Crude Runs",
+   "actual": "0.037M",
+   "consensus": "",
+   "previous": "0.059M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Crude Oil Imports",
+   "actual": "0.920M",
+   "consensus": "",
+   "previous": "-0.999M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Cushing Crude Oil Inventories",
+   "actual": "-0.530M",
+   "consensus": "",
+   "previous": "-0.590M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Distillate Fuel Production",
+   "actual": "-0.059M",
+   "consensus": "",
+   "previous": "0.308M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "EIA Weekly Distillates Stocks",
+   "actual": "5.890M",
+   "consensus": "1.900M",
+   "previous": "1.193M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Gasoline Production",
+   "actual": "-0.286M",
+   "consensus": "",
+   "previous": "-0.034M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Heating Oil Stockpiles",
+   "actual": "-0.938M",
+   "consensus": "",
+   "previous": "0.212M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "EIA Weekly Refinery Utilization Rates",
+   "actual": "-0.1%",
+   "consensus": "",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:30",
+   "event": "Gasoline Inventories",
+   "actual": "4.420M",
+   "consensus": "1.700M",
+   "previous": "1.138M"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:00",
+   "event": "Atlanta Fed GDPNow",
+   "actual": "1.5%",
+   "consensus": "1.6%",
+   "previous": "1.6%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:00",
+   "event": "Thomson Reuters IPSOS PCSI",
+   "actual": "47.89",
+   "consensus": "",
+   "previous": "49.20"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Interest Rate Projection - 1st Yr",
+   "actual": "4.6%",
+   "consensus": "",
+   "previous": "4.1%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Interest Rate Projection - 2nd Yr",
+   "actual": "4.1%",
+   "consensus": "",
+   "previous": "3.9%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Interest Rate Projection - 3rd Yr",
+   "actual": "3.6%",
+   "consensus": "",
+   "previous": "3.6%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Interest Rate Projection - Current",
+   "actual": "4.1%",
+   "consensus": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Interest Rate Projection - Longer",
+   "actual": "3.4%",
+   "consensus": "3.4%",
+   "previous": "3.2%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "FOMC Economic Projections",
+   "actual": "",
+   "consensus": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "FOMC Statement",
+   "actual": "",
+   "consensus": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "Fed Interest Rate Decision",
+   "actual": "4.25%",
+   "consensus": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:30",
+   "event": "FOMC Press Conference",
+   "actual": "",
+   "consensus": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Continuing Jobless Claims",
+   "actual": "",
+   "consensus": "1,720K",
+   "previous": "1,730K"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Core CPI",
+   "actual": "",
+   "consensus": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Core CPI",
+   "actual": "",
+   "consensus": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Core CPI Index",
+   "actual": "",
+   "consensus": "",
+   "previous": "339.90"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI",
+   "actual": "",
+   "consensus": "-0.1%",
+   "previous": "0.4%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI",
+   "actual": "",
+   "consensus": "3.7%",
+   "previous": "3.7%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI Index, n.s.a.",
+   "actual": "",
+   "consensus": "335.89",
+   "previous": "337.51"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI Index, s.a",
+   "actual": "",
+   "consensus": "",
+   "previous": "337.48"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI, n.s.a",
+   "actual": "",
+   "consensus": "",
+   "previous": "0.17%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Initial Jobless Claims",
+   "actual": "",
+   "consensus": "192K",
+   "previous": "181K"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Jobless Claims 4-Week Avg.",
+   "actual": "",
+   "consensus": "",
+   "previous": "194.00K"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "Real Earnings",
+   "actual": "",
+   "consensus": "",
+   "previous": "0.0%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "10:30",
+   "event": "Natural Gas Storage",
+   "actual": "",
+   "consensus": "-27B",
+   "previous": "-24B"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:00",
+   "event": "Cleveland CPI",
+   "actual": "",
+   "consensus": "",
+   "previous": "0.3%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:30",
+   "event": "4-Week Bill Auction",
+   "actual": "",
+   "consensus": "",
+   "previous": "4.100%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:30",
+   "event": "8-Week Bill Auction",
+   "actual": "",
+   "consensus": "",
+   "previous": "4.160%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:00",
+   "event": "WASDE Report",
+   "actual": "",
+   "consensus": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:00",
+   "event": "30-Year Bond Auction",
+   "actual": "",
+   "consensus": "",
+   "previous": "5.441%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:00",
+   "event": "Federal Budget Balance",
+   "actual": "",
+   "consensus": "-264.7B",
+   "previous": "-404.0B"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:30",
+   "event": "Fed's Balance Sheet",
+   "actual": "",
+   "consensus": "",
+   "previous": "6,738B"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "16:30",
+   "event": "Reserve Balances with Federal Reserve Banks",
+   "actual": "",
+   "consensus": "",
+   "previous": "2.911T"
+  }
+ ],
+ "summary": "Broad U.S. equity ETFs edged higher in the previous session (2026-12-09): QQQ +0.61%, IWM +0.72%, SPY +0.05%, DIA +0.02%. Over five days, all four remain lower, with SPY down 1.91%. Materials (+1.27%) and industrials (+1.09%) led sectors, while consumer discretionary (-0.41%), staples (-0.64%) and health care (-0.70%) lagged. Gold rose 2.35%, long Treasuries gained 0.86%, and the VIX short-term futures ETF fell 2.58%.\n\nThe Fed held its rate at 4.25%, in line with consensus and up from 4.00%. EIA data showed larger crude (+2.36M barrels vs. 1.50M expected) and distillate (+5.89M vs. 1.90M) builds. Existing home sales came in at 3.49M versus 3.65M expected.\n\nPre-market (around 13:17 UTC), broad ETFs were down 0.45% to 0.68%. Individual pre-market moves are on thin volume and may not reflect real prices, such as FEIM at +25.4% on 11,338 shares. CPI, jobless claims and a 30-year bond auction are due today. The most-cited headlines involved SpaceX, and Bristol Myers agreed to buy Halia Therapeutics for $1.8 billion in cash.",
+ "usage": {
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 7089,
+   "output_tokens": 1493,
+   "output_tokens_details": {
+    "thinking_tokens": 1027
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  },
+  "cost": 0.0014554000000000001
+ }
+}
