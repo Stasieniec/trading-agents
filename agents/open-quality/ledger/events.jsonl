@@ -54,3 +54,4 @@
 {"cash": 93133.85352285967, "date": "2026-12-09", "equity": 97243.0725385822, "gross": 4109.219015722531, "invested": 4109.219015722531, "prices": {"VRTX": 541.07}, "qty": {"VRTX": 7.594616252467391}, "type": "mark"}
 {"cash": 93133.85352285967, "date": "2026-12-10", "equity": 97117.83731657901, "gross": 3983.9837937193442, "invested": 3983.9837937193442, "prices": {"VRTX": 524.58}, "qty": {"VRTX": 7.594616252467391}, "type": "mark"}
 {"at": "open", "date": "2026-12-11", "order_id": "open-quality-2026-12-11-01", "price": 525.2042700000001, "qty": 7.594616252467391, "reason": "close", "ref_price": 525.73, "side": "sell", "slippage_bp": 10, "ticker": "VRTX", "type": "fill"}
+{"cash": 97122.57840766695, "date": "2026-12-11", "equity": 97122.57840766695, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
