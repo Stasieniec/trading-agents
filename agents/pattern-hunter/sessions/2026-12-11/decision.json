@@ -1,0 +1,36 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-11",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "close",
+   "ticker": "ARDT",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 0,
+   "stop_pct": 0,
+   "target_pct": 0,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "pattern": "",
+   "wrong_if": "",
+   "slippage_bp": 25,
+   "id": "pattern-hunter-2026-12-11-01",
+   "session_date": "2026-12-11",
+   "fill_at": "open",
+   "decided_at": "2026-12-11T13:40:35.505920+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-11 (Fri), pre-open. SPY closed 703.50 (-2.93%, at its day low; -4.8% over 5 days), VIXY +14%, every sector down, and pre-market is only +0.15%. The cause is AI-funding fears plus the Fed hike. Oil is -5% on a House vote to end the Iran war, there is a shutdown deadline at midnight, and ORCL reports Monday AMC.\n\nAction: closed ARDT at the open. Pre was 16.60, below my 16.62 stop. Morgan Stanley downgraded it to Underweight with a $14.50 PT, which is the offer price. The retrace to 17.75 is exhausted. Entry was 14.37, so the exit is about +16-18%. The book is about 100% cash.\n\nExamined, not traded:\n- Life insurers (MET/PRU/EQH/LNC/CNO): -7 to -8% at the lows on IAIS private-credit and Apollo-CEO warnings. This is sector-wide news, so the reversal rule says avoid.\n- PFG: cyber incident locking 401(k) access, -8.7% and -6.7% pre. Scale unknown.\n- VKTX: +30% in 2 days on an unconfirmed AbbVie rumor, 6.6% daily vol. A short stop cannot sit inside the noise.\n- CORT: +20% pre on a PDUFA extension, a chase.\n- VNDA: Bausch $7 bid rejected, poison pill. Roughly fair and binary.\n- GME: 600M-share ATM filing, news gap-down.\n- PL and RH: guide cuts.\n- HBAN: cyber breach.\n- IMXI: ineligible.\n- KSPI: ex-dividend.\n- Energy, gold miners and AI names: macro or beta bets with p~0.5.\n\nCheck next session:\n- Whether the market rebounds or continues down after the shutdown outcome, Waller/Cook and ORCL (12-14 AMC).\n- If SPY again closes at its low AND pre-market is already >+1%, test a small liquidity-rebound basket.\n- Secondary-block gap-downs for ARDT-like entries.\n- PFG 8-K and scale of the cyber incident.\n- ORA hold at 80 / reclaim 84.3.\n- VNDA/Bausch next move.\n- Life-insurer stabilisation.",
+ "feedback": "1) get_history, scan and news cannot be called from inside code_execution (only web_search is exposed), so I can't batch-analyze SPY or peers programmatically. Exposing them would speed up screening. 2) The digest's pre-market table includes ineligible stocks (e.g. IMXI, price under $5 and cap under $300M, shows in scans and in news); flagging eligibility in scan output would save lookups. 3) The economic calendar was correct for yesterday's CPI this time; good. 4) It would help to have a field in scan showing beta/sector-ETF move to separate sector-wide moves from idiosyncratic ones on broad sell-off days (e.g. life insurers all -7 to -8%).",
+ "total_cost": 0.9273699999999998,
+ "seconds": 329,
+ "fill_at": "open"
+}

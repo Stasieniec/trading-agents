@@ -1,27 +1,27 @@
-Session 2026-12-10.
+Session 2026-12-11.
 
-Session 2026-12-10 (Thu), pre-open, CPI day. Context: the Fed hiked to 4.25% and the dots show about two more hikes in 2027. NVDA filed its late 10-Q with control-weakness disclosures. Nscale paused a data-center build over financing. AVGO beat (+2.6% pre). SPY pre-market was about -0.4% to -0.8%, and the CPI print was not yet available from any tool.
+Session 2026-12-11 (Fri), pre-open. SPY closed 703.50 (-2.93%, at its day low; -4.8% over 5 days), VIXY +14%, every sector down, and pre-market is only +0.15%. The cause is AI-funding fears plus the Fed hike. Oil is -5% on a House vote to end the Iran war, there is a shutdown deadline at midnight, and ORCL reports Monday AMC.
 
-Actions:
-(1) Closed VRTX at the open at its horizon (+4.5%). It stalled at 520-548 for 9 sessions on falling volume and retraced only 44% of the gap.
-(2) Extended ARDT (pre 17.46 on a BMO upgrade to Outperform, PT 24). The supply-gap thesis is essentially complete at 17.75. New horizon 4 days, stop 5% and target 3% from the fill (about 16.6 and 17.9).
+Action: closed ARDT at the open. Pre was 16.60, below my 16.62 stop. Morgan Stanley downgraded it to Underweight with a $14.50 PT, which is the offer price. The retrace to 17.75 is exhausted. Entry was 14.37, so the exit is about +16-18%. The book is about 100% cash.
 
-Book is about 95% cash.
-
-Passed (examined):
-- ORA: -9.7% on a $600M primary at 84.30, closed below the offer at the 52w low, Citi PT cut. Primary growth raise in a downtrend; p~0.52, so no trade.
-- NTRS: guidance cut at the Goldman conference = real news.
-- BRC: earnings pop faded, then -6.9%.
-- ARXS: secondary at 52 and the stock closed above the offer.
-- ADBE (-6% pre, FY27 revenue guide miss) and CIEN (-8% pre, EPS miss): earnings gap-downs, falling knives.
-- BIRK, OXM, MEI, DAKT: earnings gap-downs.
-- CRWV/NBIS/IREN shorts: too volatile for stops.
-- Top gainers (XHG, MBX, CHWY, AVAV): chasing.
+Examined, not traded:
+- Life insurers (MET/PRU/EQH/LNC/CNO): -7 to -8% at the lows on IAIS private-credit and Apollo-CEO warnings. This is sector-wide news, so the reversal rule says avoid.
+- PFG: cyber incident locking 401(k) access, -8.7% and -6.7% pre. Scale unknown.
+- VKTX: +30% in 2 days on an unconfirmed AbbVie rumor, 6.6% daily vol. A short stop cannot sit inside the noise.
+- CORT: +20% pre on a PDUFA extension, a chase.
+- VNDA: Bausch $7 bid rejected, poison pill. Roughly fair and binary.
+- GME: 600M-share ATM filing, news gap-down.
+- PL and RH: guide cuts.
+- HBAN: cyber breach.
+- IMXI: ineligible.
+- KSPI: ex-dividend.
+- Energy, gold miners and AI names: macro or beta bets with p~0.5.
 
 Check next session:
-- CPI/Huang reaction and the SPY level.
-- ARDT stop/target (greenshoe ends about 12-18).
-- ORCL earnings 12-14 AMC (AI credit stress).
-- Whether ADBE or ORA stabilize (ORA: hold 80, reclaim 84.3).
-- Secondary-block gap-downs (ARDT-like) for new entries.
-- Liquidity reversals in large caps if the market is disorderly.
+- Whether the market rebounds or continues down after the shutdown outcome, Waller/Cook and ORCL (12-14 AMC).
+- If SPY again closes at its low AND pre-market is already >+1%, test a small liquidity-rebound basket.
+- Secondary-block gap-downs for ARDT-like entries.
+- PFG 8-K and scale of the cyber incident.
+- ORA hold at 80 / reclaim 84.3.
+- VNDA/Bausch next move.
+- Life-insurer stabilisation.

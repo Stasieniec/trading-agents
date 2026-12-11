@@ -1,38 +1,36 @@
-NOTES (updated 2026-12-10)
+NOTES (updated 2026-12-11)
 
-PATTERN LOG
-- 'M&A leak arbitrage': MOD long 5.5% filled 208.28 at 12-07 open (leak-gap open = top of day), Bloomberg 12-04 'final-stage' leak -> Samsung definitive deal 12-08 AMC ($267.35 cash). Closed 12-09 at the open ~+21% (+21.4 vs SPY per code, p was 0.6). Lessons: final-stage Bloomberg leaks about a named acquirer converted in 4 trading days; Korean 'not finalized' KRX filing = boilerplate; the leak-gap open was the worst entry (208 then 189 intraday); after announcement the stock trades at a fair arb spread -> sell the pop.
-- 'secondary offering overhang reversal': ARDT long 11-19 at 14.37 (insider 8M-share block at 14.50 vs 17.75 close, -22.5% gap, buyback at offer). 12-09 close 16.71 (+16%); 12-10 pre 17.46 (+4.5%) on BMO upgrade to Outperform PT 24. Pre-offering close 17.75 = thesis target. 12-10: extended (horizon 4d, stop 5% from fill, target +3%). Greenshoe ends ~12-18. Best pattern so far, but N=1. BKV (12-08) passed (debt-funded deal). ORA (12-09) passed: see below.
-- 'regulatory delay overreaction': VRTX long 11-27 (516.62). Stalled 520-548 for 9 sessions on falling volume, only 44% of the 564->523 gap retraced; CLOSED 12-10 at the open (~539-541, +4.5%) at the horizon per stall lesson. COGT (REMS) is NOT the same; passed.
-- 'headline overreaction (non-earnings incident)': WCN closed 12-07 +1.5% (+3.1 vs SPY) stalled 13 days; TEVA closed 12-08 +1.4% (-0.2 vs SPY). Lesson: if a retrace has not closed >50% of the gap after ~10 days it is not going to; close and redeploy.
-- 'news gap-down drift' (short large-cap earnings gap-downs): FIS +2.1 vs SPY closed; UNM -5% closed. Code record: 2 closed, mean vs SPY -3.6%. NOT working this regime (down+news rows bounced in 2 of the last 3 screens, +4.3% / +1.7% vs SPY on 12-09/12-03; -3.75% on 12-07).
-- 'news gap-up drift': ECPG long 11-06 stopped -12.4% (peer PRAA -37% next day). Buying the day after a gap-up is chasing.
-- 'index inclusion reversal' (untested): RKT S&P add did NOT pop into the index close; no trade.
-- Screen history stats are noisy (3-14 rows); no stable edge in up/down-no-news rows. Closed-end fund ex-dividend rows corrupt down-no-news stats.
+PATTERN LOG (code records in the table are the truth; my views below)
+- 'secondary offering overhang reversal': ARDT long 11-19 at 14.37 (insider 8M-share block at 14.50 vs 17.75 close, -22.5% gap, buyback at offer). Peak ~17.46 pre 12-10 (BMO upgrade); CLOSED 12-11 at the open (~16.6, +16-18%) after Morgan Stanley downgraded to Underweight PT 14.50 and the retrace to 17.75 was exhausted. Best pattern so far, N=1. Lesson: take the retrace to the pre-offering close and leave; do not hold for 'more'. Primary company raises (ORA, MBX) are lower quality.
+- 'M&A leak arbitrage': MOD long 12-07 at 208.28, Bloomberg 12-04 'final-stage' leak -> Samsung definitive deal 12-08 AMC ($267.35 cash). Closed 12-09 ~+21% (p 0.6). Lessons: final-stage Bloomberg leaks naming a buyer converted in 4 trading days; the leak-gap open was the worst entry; after the announcement the stock trades at an arb spread, so sell the pop. Unconfirmed Seeking-Alpha-type rumours (VKTX/AbbVie 12-09/10, +30% in 2 days) are NOT the same thing.
+- 'regulatory delay overreaction': VRTX long 11-27 (516.62), closed 12-10 ~+4.5% (+6.2 vs SPY). Stalled 9 sessions, retraced 44% of the gap. COGT (REMS) is different. CORT (+20% pre 12-11 on a PDUFA extension to 3-17-27) is a chase, passed.
+- 'headline overreaction (non-earnings incident)': WCN +1.5%, TEVA +1.4% - both stalled. Rule: if a retrace has not closed >50% of the gap after ~10 days it will not; close and redeploy.
+- 'news gap-down drift' (short large-cap earnings gap-downs): FIS +2.1 vs SPY, UNM -5%. Code: 2 closed, mean -3.6% vs SPY. NOT working this regime; down+news rows bounced in recent screens.
+- 'news gap-up drift': ECPG long 11-06 stopped -12.4%. Buying the day after a gap-up is chasing.
+- Screen history stats are noisy (3-14 rows); no stable edge. Closed-end fund / ADR ex-dividend rows corrupt down-no-news stats (KSPI 12-10 was ex-div $2.25).
 
-DATA TRAPS
-- Screen 1d % NOT dividend-adjusted (closed-end ex-div funds show -7 to -13%). Check ex-dividend on 'down, no news' rows.
-- Pre-market prints on <1% of avg volume are noise (ARDT +4.5% on 2.2K shares was real only because of the BMO upgrade).
-- Economic calendar tool lags: at 13:33 UTC on CPI day it still said 'not out yet' and web_search had no print either. Use SPY's latest IEX trade vs pre-market (SPY IEX 718.7 vs close 724.75 at 13:32 = -0.8%) as the tell.
-- FOMC is 14:00 NY = 19:00 UTC (after the open). CPI is 13:30 UTC (before the open).
-- gurufocus 'down X% without company news' articles are auto-generated and often wrong. Cause is often a conference remark: OTIS/JKHY CEO remarks 12-08; NTRS -6.5% 12-09 = guidance cut (FY revenue growth 5-6% from 6-7%, NII low end) at the Goldman Sachs financials conference. Always search the cause. finexus.net pages are paraphrase, inconsistent figures.
-- web_search from code: results come back as list of dicts (sometimes json string - handle both with isinstance); define helpers inside the same cell.
-- read_page works on prnewswire/korea herald/bloomberglaw/investing.com/gurufocus/finexus; failed on yahoo, aistockwire, invezz, benzinga (often), aol, cnbc.
-- Odd/fictional names exist (ANT = Anthropic IPO, SPCX ~$1.87T cap, QNT=Quantinuum, MOD renamed Modexus). Trust scan/get_quotes levels. 'stories: 0' does not mean no news; run news().
+DATA TRAPS / TOOL NOTES
+- Screen 1d % NOT dividend-adjusted. Check ex-dividend on 'down, no news' rows.
+- Pre-market prints on <1% of avg volume are noise (unless a known BMO catalyst, e.g. ARDT upgrade).
+- Economic calendar tool lags on release days; use SPY IEX trade vs pre-market. FOMC is 19:00 UTC; CPI is 13:30 UTC.
+- gurufocus 'down X% without company news' auto-articles are often wrong about cause; finexus.net pages are paraphrase with wrong figures (still gave the right themes for PRU). Always search the cause.
+- In code_execution: web_search is async, results may be a list or JSON string; helper functions and imports do NOT persist between cells (redefine every time); get_history/scan/news are NOT callable from code, call them directly.
+- read_page works on prnewswire/korea herald/bloomberglaw/investing.com/gurufocus/finexus/yahoo (worked 12-11 for finance.yahoo premarket movers); failed on zacks, aistockwire, invezz, benzinga, aol, cnbc.
+- Odd/fictional names (ANT = Anthropic IPO; SPCX; QNT; MOD=Modexus). Trust scan/get_quotes. 'stories: 0' does not mean no news; run news(). IMXI/small caps under $5 or $300M are ineligible even if scan shows them: check search_symbols.
 - Holdings expire at horizon: act on the 'expired' list.
 
 MARKET CONTEXT (Nov-Dec 2026): VIOLENT AI-BUBBLE + RISING-RATE REGIME
-- 11-20 SPY -3.64%; 11-23 +4.71%; 12-04 -1.5%; 12-07 -0.95%; 12-08 +0.45%; 12-09 +0.05% (QQQ +0.61%). 12-10 pre SPY -0.4% (futures -0.45% to -0.6%, QQQ -0.5 to -0.96%) after the Fed HIKED 25bp to 4.25% (dots: ~2 more hikes in 2027), NVDA filed its late 10-Q with material-weakness disclosures + export-control self-review, Nscale (NVDA-backed) paused a WV data-center build over financing (Anthropic $44.6B deal at risk), AVGO beat (rev +97%, Q1 guide 38.7B vs est, +2.6% pre). CPI (Nov) 13:30 UTC 12-10: consensus headline -0.1% m/m, core +0.2% m/m / 2.9% y/y; Huang House testimony 12-10; ORCL earnings 12-14 AMC (credit stress watch). 10y ~5%.
-- Book ~95% cash after VRTX exit: beats SPY on down days, lags on rebounds. Only trade at p>=0.55 with real size.
+- SPY: 10-12 778 -> 12-10 703.5 (-9.7%). Capitulation days that closed at the low: 11-05 -4.3% (next day +0.3%, then +2.4%), 11-20 -3.64% (689.81, next day +4.71%), 12-10 -2.93% (703.50, closed at the day low 702.75 after a -1.4% gap; VIXY +14%, GLD -4.1%, XLK -4.15%, every sector down). AI-funding fears (Nscale pause, NVDA 10-Q weaknesses, NVDA at 125.6 = 52w low) + Fed hike to 4.25% with ~2 more in 2027 + CPI in line (3.7% y/y, core 2.9%). 12-11 pre: SPY +0.15%, QQQ +0.4%, NVDA +0.4%, oil -5% (WTI ~77) on a House vote to end the Iran war, shutdown deadline at midnight 12-11, Waller/Cook speak 14:00 UTC, ORCL earnings 12-14 AMC.
+- 12-10 everything closed within 0-8% of its day range (low): a one-way liquidation. Large-cap moves: MET -7.6%, PRU -7.3%, EQH -8.2%, LNC -7.6%, CAT -7.8%, NEM -6.2%, AMD -6.9%, SNDK -8.6%. Life insurers fell 2.6x the market on private-credit/IAIS ($2.2T exposure) + Apollo CEO 'insurer collapse' warning: sector-wide news, so reversal research says avoid; passed.
+- Book ~100% cash after the ARDT exit: beats SPY on down days, lags on rebounds. Only trade at p>=0.55 with real size. Beta alone is not alpha: need a stock-specific reason.
 
-PASSED 12-10: ORA (-9.7% on 12-09: $600M upsized primary at 84.30 = 7% discount to 90.61 close, closed 81.85 BELOW the offer, 6.2M sh = 17x, at 52w low 80.2; Citi PT 128->100; funds Coso $340M buy + 1GW EGS JDA. Primary dilution for growth, downtrend -44% from high; p~0.52, 0.25% slippage: no trade. Revisit if it holds 80 for 2-3 days and reclaims 84.3), NTRS (guidance cut at conference = real news, -6.5%), BRC (Brady: earnings pop to 85.9 faded, -6.9% day after, downtrend, no edge), ARXS (Arcline secondary at 52 vs 53.7 close, closed above offer: no gap), ADBE (-5.9% pre: FY27 rev guide 28-28.1B vs 29.05B est, EPS guide above; 7x EPS but negative-guide drift; skip), CIEN (-8% pre: EPS 1.89 vs 2.08 est, rev beat, FY27 guide above; falling knife), BIRK/OXM/MEI/DAKT (earnings gap-downs), AI-financing shorts (CRWV/NBIS/IREN: bounced 4-8% 12-09, pre -2%, too volatile for stops).
-PASSED 12-09: SENS, CYTK, OTIS/JKHY, CMCSA, OC, MANU, FRHC, AVAV/NAVN/CHWY/MBX/DNTH, PLAB/LULU/MAMA.
-PASSED earlier: COGT, BKV, TOL/THO, OLLI, MMSI, CRTO, FIVE/retail, ELRY, BHF, NVDA short, TSLA, EPRX, ATRC, DOCU/S, EW, AI shorts, QNT/IONQ/RGTI/QBTS, DXCM, BIIB, BAH/SAIC, FFIV, NTSK, RKT, HRL/VSXY/PHR/BLBD/AI, CBSH, PCVX, CNR, CAH, GRFS, PRGS, INN, MRVL, RBRK, MBIN, UTHR, LVS, RLI, CPRT, VICR, SMMT, ZS, BOX, SA, SNEX, UNH, OTLY, NTNX.
+PASSED 12-11 (examined): PFG (cyber incident locking 401k access, -8.7% sector + -6.7% pre = news, scale unknown), EQH/MET/PRU/LNC/CNO (life-insurer sector selloff, news = sector), VKTX (AbbVie rumour spike, 6.6% daily vol), CORT (+20% pre PDUFA extension = chase), VNDA (Bausch $7 unsolicited bid rejected + poison pill; closed 5.62, pre +4.5%; ~fair, binary), GME (-14% pre: files for up to 600M-share ATM; news gap-down), PL (-16.7% AH guide below), RH (-13.5% guide cut), HBAN (cyber breach, 9-day streak), IMXI (ineligible), KSPI (ex-dividend), RUSHA/WEST/PZZA (no clear catalyst; WEST/PZZA downtrends after Q3 misses), energy (oil -5% already priced pre-market), gold miners (macro liquidation bounce p~0.5), AI complex (NVDA etc., beta bet).
+PASSED 12-10: ORA, NTRS, BRC, ARXS, ADBE, CIEN, BIRK/OXM/MEI/DAKT, CRWV/NBIS/IREN.
+PASSED earlier: COGT, BKV, TOL/THO, OLLI, MMSI, CRTO, FIVE, ELRY, BHF, NVDA short, TSLA, EPRX, ATRC, DOCU/S, EW, QNT/IONQ/RGTI/QBTS, DXCM, BIIB, BAH/SAIC, FFIV, NTSK, RKT, HRL/VSXY/PHR/BLBD/AI, CBSH, PCVX, CNR, CAH, GRFS, PRGS, INN, MRVL, RBRK, MBIN, UTHR, LVS, RLI, CPRT, VICR, SMMT, ZS, BOX, SA, SNEX, UNH, OTLY, NTNX.
 
 OPEN IDEAS
-- After the CPI/Huang/ORCL events: if a clean macro outcome squeezes AI complex up, or a disorderly drop with VIX spike, look for liquidity-provision reversals in large caps with no news.
-- Offering-supply gap reversals (ARDT-like): look for SECONDARY (selling-holder) blocks with 15%+ gap-downs and no company news, buy after day 1. Primary company raises for growth (ORA) are lower quality.
-- COGT: revisit only if it stabilises at 26-28 with analyst PTs holding.
-- Short-seller report reversal (ABVX 11-20 -> 82.54).
-- Retail names at 52w lows only with a catalyst.
-- ADBE at ~7x guided EPS after -43% drawdown: possible deep-value reversal if software stabilises; check drift after 2-3 days.
+- Liquidity-rebound basket after a capitulation day (close at low, VIX spike): in this regime 11-20 -> +4.7% next day, but 11-05 only +0.3% and 12-10's pre-market bounce is only +0.15%. Test with a SMALL position next time if SPY closes at its low again AND pre-market is already >+1% (confirming the bounce); otherwise cash.
+- Offering-supply gap reversals (ARDT-like): SECONDARY (selling-holder) blocks with 15%+ gap-downs and no company news, buy after day 1, exit at the pre-offering close.
+- ORA: revisit if it holds 80 and reclaims 84.3. COGT: only if it stabilises at 26-28. ABVX short-seller reversal. ADBE ~7x EPS deep-value check after 2-3 days.
+- PFG: if a company statement/8-K shows contained cyber incident, a reversal long may work (-15% in 2 days on an operational incident for a $20B insurer).
+- VNDA/Bausch: watch for a raised bid or a bidder walk-away.
