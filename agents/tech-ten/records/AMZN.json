@@ -16,11 +16,16 @@
      "date": "2026-12-04",
      "thesis": "Rebound candidate holding above the 11-20 capitulation close (246.82) and range-bound 244-263; premarket -0.7% is better than QQQ -1.5%. AWS/Anthropic stake benefits relative to OpenAI weakness, but capex/ANT sector selling is a risk. Extended 5 days with a stop below the capitulation low zone; close if it closes under 246.8 with SPY near highs.",
      "horizon_end": "2026-12-11"
+    },
+    {
+     "date": "2026-12-11",
+     "thesis": "Horizon extended 5 days. Support zone 244-250 held on the 12-10 breakdown (close 249.89, above the 246.82 capitulation close); premarket +0.5% is in line with QQQ +0.5%. Dated catalyst: Anthropic (ANT, ~14.6% owned) underwriter coverage initiations Monday 12-14 after quiet period, with Evercore and Rosenblatt already Buy. Risks: AI financing fault line (Nscale/Anthropic pause), ORCL 12-14. Stop 5.5% below the fill, close on a close under 244.4. No edge claimed beyond range support: probability about even.",
+     "horizon_end": "2026-12-18"
     }
    ],
    "order_id": "tech-ten-2026-11-23-02",
    "at": "open",
-   "horizon_end": "2026-12-11",
+   "horizon_end": "2026-12-18",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [
