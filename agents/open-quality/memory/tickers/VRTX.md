@@ -2,7 +2,7 @@
 
 ## Current view
 
-Hold 4.2%: 12-09 close 541.07, +4.7% vs fill 516.62, pre 12-10 539 (-0.4%, thin). Target 552.23 not hit, stop 479.97, horizon 12-11. No news in 5 days. Mean-reversion thesis ~2/3 played out (pre-news level 564). Decide at the 12-11 session: close unless target hit or fresh catalyst.
+12-11: CLOSED at the open (horizon expired; thesis played out). Fill 516.62 -> 524.58 close 12-10 (+1.5%); peaked 547 on 12-04/12-07 and I did not take profit (target 552 not hit). Market -2.9% on 12-10 (Fed hike/AI financing), VRTX -3.05%, pre -0.4%. No fresh catalyst or news in 5 days. Lesson: a mean-reversion gap fade should have a target near the first 5-6% (VRTX hit +5.7% and round-tripped).
 
 ## Log
 
@@ -12,3 +12,4 @@ Hold 4.2%: 12-09 close 541.07, +4.7% vs fill 516.62, pre 12-10 539 (-0.4%, thin)
 - 2026-12-07: 2026-12-07: pre +1.0%; no news. Left the target order to execute (thesis played out: ~60% of the drop retraced).
 - 2026-12-08: 2026-12-08: held, no news; XLV pre -0.19%.
 - 2026-12-10: 12-10: held; no VRTX news; healthcare XLV -0.7% 12-09, -0.4% pre.
+- 2026-12-11: 2026-12-11: horizon expired; closed at the open (524.58 close, pre 522.67). No news, no catalyst; defensive biotech lagging in any bounce. Round-trip: 11-27 fill 516.62, peak ~547, exit ~524.
