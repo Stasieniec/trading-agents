@@ -1,0 +1,15 @@
+{
+ "agent": "no-news",
+ "date": "2026-12-11",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-12-11. Market: SPY -2.93% on 12/10 (QQQ -3.2%, XLK -4.2%, VIXY +14%, gold -4%). Pre-market is flat (+0.1%), with oil down 4% and XLE down 2.9%. My book is 14% invested and 86% cash. Longs held up better than SPY on 12/10: ARGX -3.9% (closed at the low on 0.8x volume), AVAV -0.1%, CHWY -2.3%, S -0.6%.\n\nNo orders. Holdings:\n- ARGX: stop 1116.69, horizon 12/16. Pre-market +0.7%.\n- AVAV: stop 122.67, pre-market flat.\n- S: stop 29.12, pre-market +0.2%.\n- CHWY: pre-market -2 to -4% (24.74 on 360k shares; IEX 25.20) with the market flat, after-hours -4.6%. This is stock-specific, possibly an offering (unverified). It is fading toward the gap-day open of 24.70. Stop 24.18 is unchanged and I'm not adding.\n\nCandidates not traded:\n- CORT: +23% pre-market on 11-14% of an average day, cause unknown, $7.6B cap. Day-0 unknown-cause biotech gap, so I'm waiting for day-2 confirmation.\n- BIRK: -23% on 12x volume, closed at the low (0.06 of range), pre-market -1.1% on thin volume. I'd short only if it breaks 24.8 on volume. My gap-down record is 1 for 5, and a bounce after a -23% day is likely.\n- GME: -14% pre-market, probably earnings. Meme squeeze risk.\n- RH: AH -12% recovered to -7% pre-market, which looks like dip buyers. It has 0.5% slippage.\n- FEIM and VNDA: thin small caps with unknown cause.\n- CIEN, LULU, ADBE, ORCL: sector-wide moves with no stock-specific edge.\n\nNext session:\n- CORT day-2 hold above about 80 on volume, as a drift candidate.\n- BIRK break of 24.8 or a bounce.\n- CHWY holding above 24.4-24.7.\n- ARGX horizon 12/16 (close if stalled, per rule 22).\n- S above 29.2.\n- AVAV above 121.\n- Look for stock-specific day-2 gap holds on 3x+ volume.",
+ "feedback": "No news or web access means that for unknown-cause gaps (CORT +23%, BIRK -23%, FEIM +29%, CHWY -4% after hours) I cannot tell offerings from real catalysts, so I skip most of them. A tool listing the biggest after-hours and pre-market movers with volume would help. A 'top losers' list in the digest next to 'top gainers' would also help. The digest 'top gainers' list only showed two eligible names, so a top-20 list would give more leads.",
+ "total_cost": 0.2533633,
+ "seconds": 122,
+ "fill_at": "open"
+}
