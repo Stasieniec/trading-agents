@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-10: Holding 5.2% (fill 516.6). Close 541.07 (12-09), pre-mkt 539. Pre-drop close was 564 (11-25); half retraced, range 530-548 for 2 weeks. No company catalyst until Q1 2027 (AMPLITUDE interim, JPM Jan). Extended to 12-22 with target ~564 (pre-drop), stop ~-5% (~513, below 12-01 low 513.8). Acts as a defensive barbell against CIEN. Probability ~0.5.
+12-11: Holding 5.1% (cost 516.62, close 524.58, pre-mkt ~-0.4%). Broke below the 530-548 range on 12-10 (-3.0% with XLV -2.3%). No catalyst until Q1 2027; stop 506.82 (3.4% below), target 557.5, horizon 12-22. Neutral edge; if it closes <510 or horizon arrives with no news, close.
 
 ## Log
 
@@ -14,3 +14,4 @@
 - 2026-12-07: 12-07: held; target ~hit pre-mkt; no extend (thesis played out).
 - 2026-12-09: 2026-12-09: Held. No news, pre-market +0.5%.
 - 2026-12-10: 2026-12-10: Horizon (12-11) due; target 552.23 not hit. Extended to 12-22 with target 564 and stop 513: neutral edge, kept as low-beta health care holding; close if it breaks 513 or the defensive rotation reverses.
+- 2026-12-11: 2026-12-11: Held (no news). Pre-mkt 524-ish. Retrace thesis stale; kept as low-cost neutral hold with stop.
