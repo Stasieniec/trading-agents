@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 5.0% (avg 260.41, close 259.43 12-08 +1.6%, premarket 12-09 258.7 -0.3%). Stop ~239.6, target ~281.8, horizon ends 12-11 (extend/close then). Stifel initiated Buy PT 325 on 12-09 (sell-side chorus, low info). Rule: close if it closes under 246.8 with SPY near highs.
+Held 4.8% (avg 260.41, close 249.89 12-10 -3.0%, premarket 251 +0.5%, in line with QQQ). 12-11 horizon EXTENDED 5 days: stop ~5.5% below the fill (~237, under 11-25 low zone 244 and above 11-25 intraday low 235.96), target +7% (~268, 12-01/02 resistance). Thesis: range support 244-250 held (capitulation close 246.82); ANT (14.6% owned) underwriter coverage initiations Monday 12-14 (end of quiet period; Evercore/Rosenblatt already initiated Buy 12-10). Risk: AI financing fault line (Nscale/Anthropic campus pause 12-10), ORCL 12-14 AMC. Close rule: a close under 244.4 (11-25 close).
 
 ## Log
 
@@ -14,3 +14,4 @@ Held 5.0% (avg 260.41, close 259.43 12-08 +1.6%, premarket 12-09 258.7 -0.3%). S
 - 2026-12-01: 2026-12-01: Held through $13B convert headline; premarket 256.25 (-0.96%). Not a thesis breaker; stop 234.
 - 2026-12-04: 2026-12-04: horizon expired; extended 5d, stop ~240, target +10%, p=0.48. Lagging META/AAPL on relative strength; kept because tiny cost and no stop touched.
 - 2026-12-09: 2026-12-09: held. Stifel init Buy PT 325; delivery robots (RIVR) immaterial. No change.
+- 2026-12-11: 2026-12-11: extended 5 days, prob 0.50. 12-10 AMZN -3.0% in line with SPY -2.93%, closed 249.89 above the 246.82 trigger. Premarket 251.

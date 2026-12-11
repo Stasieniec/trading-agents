@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.5% (avg 591.78, close 660.62 on 12-08, premarket 12-09 ~655.8 -0.7%). Stop ~623.6, target ~712.7, horizon ~12-15, ex-div 12-14. EU General Court 12-09 upheld EDPB ban on contract/legitimate-interest bases for behavioural ads: old decision, Meta already on consent model, low incremental. Trail stop; no add (news pop + sell-side chorus can mean-revert).
+Held 4.4% (avg 591.78, close 649.34 12-10 -0.3% on QQQ -3.2%, premarket ~661 +1.9%). Intraday 12-10 range 642.8-673.4: spiked +3.4% then faded to close near the low-mid (close in range 0.21), so the pop is sold into. Stop 623.63, target 712.72, horizon 12-15, ex-div 12-14. WhatsApp bars third-party AI assistants from 12-14 (Muse moat). Best relative strength of the book; no add after a pop; keep stop.
 
 ## Log
 
@@ -16,3 +16,4 @@ Held 4.5% (avg 591.78, close 660.62 on 12-08, premarket 12-09 ~655.8 -0.7%). Sto
 - 2026-12-04: 2026-12-04: horizon expired; extended 5d, stop ~601 (> cost 591.78), target +9%, p=0.52. Premarket flat vs QQQ -1.5%.
 - 2026-12-08: 2026-12-08: META +4.0% on 12-07 (650.6), premarket +2.4% (666). Extended horizon, raised stop to ~629, target ~+8%. No size change.
 - 2026-12-09: 2026-12-09: held. Premarket -0.7% in line with QQQ -0.45%. EU court loss on behavioural ads is legacy; Instagram parental alerts immaterial. FOMC after the open.
+- 2026-12-11: 2026-12-11: held, no order. Relative strength on 12-10 (-0.3% vs SPY -2.9%) and premarket +1.9% after futures reversed from -1.2% to +0.1%.
