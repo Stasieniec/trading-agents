@@ -16,11 +16,16 @@
      "date": "2026-12-10",
      "thesis": "Gap-day 12/9 opened 24.70, low 24.40, high 27.25, closed 26.38 (+28.2%) on 48.7M shares (5.8x average). Day-2 pre-market is +0.4% and holding. Tightened the stop to just below the gap-day low (about 24.2) because the old 22.92 was too loose after the favourable gap. Post-earnings drift in a beaten-down name against weak retail. Price/volume only, cause not verified.",
      "horizon_end": "2026-12-22"
+    },
+    {
+     "date": "2026-12-14",
+     "thesis": "Gap-day 12/9 opened 24.70, closed 26.38 on 5.8x volume; held above the gap-day open through the 12/10 dip and rose 3.6% on 12/11 to 26.72, pre-market +0.5%. Trailing the stop to about 25.1 (above the gap-day open 24.70, about 2 sd) to lock in profit. Post-earnings drift in a beaten-down name against a weak retail group. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-24"
     }
    ],
    "order_id": "no-news-2026-12-09-02",
    "at": "open",
-   "horizon_end": "2026-12-22",
+   "horizon_end": "2026-12-24",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [],

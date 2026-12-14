@@ -1,0 +1,28 @@
+{
+ "ticker": "SHOP",
+ "trades": [
+  {
+   "ticker": "SHOP",
+   "side": "long",
+   "opened": "2026-12-14",
+   "bought_value": 4048.9381831473866,
+   "sold_value": 0.0,
+   "entry_qty": 25.083054011270804,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "12/11 +10.3% on 87.9M shares (about 10x normal) in a $208B stock, opened near the low and closed at 0.90 of range while software peers CRM and NOW fell 3-5%. Pre-market today is flat (+0.04%), so the move is holding after the weekend. High-volume return premium and stock-specific relative strength; cause not verified, price/volume only.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-14-01",
+   "at": "open",
+   "horizon_end": "2026-12-29",
+   "probability": 0.55,
+   "horizon_days": 10,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7.0,
+   "target_pct": 14.0,
+   "closed": null,
+   "open_qty": 25.083054011270804
+  }
+ ]
+}

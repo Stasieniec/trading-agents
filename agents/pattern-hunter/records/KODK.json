@@ -1,0 +1,46 @@
+{
+ "ticker": "KODK",
+ "trades": [
+  {
+   "ticker": "KODK",
+   "side": "short",
+   "opened": "2026-12-14",
+   "bought_value": 0.0,
+   "sold_value": 5038.917209630226,
+   "entry_qty": 546.8939958572806,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Retail attention spike on a tiny-revenue narrative: Kodak's microfilm restart (PR 12-08) ships product only in 2027, yet a weekend NYT story pushed pre-market +11.7% to ~9.19 on 16% of average volume. Earlier pops (12-09 +7.5%, 12-11 gap to 8.39) faded back to 8.2 intraday. Expect the attention premium to fade over days toward 8.2-8.5.",
+   "extensions": [],
+   "order_id": "pattern-hunter-2026-12-14-01",
+   "at": "open",
+   "horizon_end": "2026-12-22",
+   "probability": 0.57,
+   "horizon_days": 6,
+   "sources": [
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://wng.org/sift/kodak-to-restart-making-microfilm-amid-data-storage-concerns-1796920121"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://en.sedaily.com/world/2026/12/13/kodak-revives-microfilm-as-hacking-fears-mount-shares-jump"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://petapixel.com/2026/12/09/kodak-to-manufacture-microfilm-once-more-amid-data-loss-and-cyberattack-threats/"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 14,
+   "target_pct": 12,
+   "pattern": "narrative attention spike fade",
+   "wrong_if": "KODK holds above ~9.5 for several sessions on rising volume or on any real microfilm orders or revenue guidance, meaning the pop is a squeeze or has fundamentals.",
+   "closed": null,
+   "open_qty": -546.8939958572806
+  }
+ ]
+}
