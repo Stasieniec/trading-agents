@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.8% (avg 260.41, close 249.89 12-10 -3.0%, premarket 251 +0.5%, in line with QQQ). 12-11 horizon EXTENDED 5 days: stop ~5.5% below the fill (~237, under 11-25 low zone 244 and above 11-25 intraday low 235.96), target +7% (~268, 12-01/02 resistance). Thesis: range support 244-250 held (capitulation close 246.82); ANT (14.6% owned) underwriter coverage initiations Monday 12-14 (end of quiet period; Evercore/Rosenblatt already initiated Buy 12-10). Risk: AI financing fault line (Nscale/Anthropic campus pause 12-10), ORCL 12-14 AMC. Close rule: a close under 244.4 (11-25 close).
+Held 4.8% (avg 260.41, close 252.39 12-11 +1.0%, premarket 12-14 ~253 +0.2%). Stop 237.20, target 268.58, horizon ends 12-18. ANT underwriter initiations came 12-14 (all Buy, PT 148-175 vs IPO $83; ANT closed 121.64, premarket -4% to ~117 on 12-14 ahead of 303M-share lockup expiry 12-15 and Nasdaq-100 entry 12-21). AMZN owns ~14.7% of ANT; stake sensitivity ~1% of AMZN value per 15% ANT move: small. JPM named AMZN a top 2027 pick (16% rev growth). AWS CEO Garman says customers can switch from Nvidia chips easily (Trainium angle). Hold to 12-18; close on close under 244.4. No edge beyond range support: p ~0.5.
 
 ## Log
 
@@ -15,3 +15,4 @@ Held 4.8% (avg 260.41, close 249.89 12-10 -3.0%, premarket 251 +0.5%, in line wi
 - 2026-12-04: 2026-12-04: horizon expired; extended 5d, stop ~240, target +10%, p=0.48. Lagging META/AAPL on relative strength; kept because tiny cost and no stop touched.
 - 2026-12-09: 2026-12-09: held. Stifel init Buy PT 325; delivery robots (RIVR) immaterial. No change.
 - 2026-12-11: 2026-12-11: extended 5 days, prob 0.50. 12-10 AMZN -3.0% in line with SPY -2.93%, closed 249.89 above the 246.82 trigger. Premarket 251.
+- 2026-12-14: 2026-12-14: Held, no order. ANT initiations were bullish but ANT -4% premarket on lockup; AMZN premarket +0.2% so read-through is small. Reassess 12-15 after ORCL/ANT lockup day.
