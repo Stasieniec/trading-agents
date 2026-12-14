@@ -1,27 +1,26 @@
-Session 2026-12-11.
+Session 2026-12-14.
 
-Session 2026-12-11 (Fri), pre-open. SPY closed 703.50 (-2.93%, at its day low; -4.8% over 5 days), VIXY +14%, every sector down, and pre-market is only +0.15%. The cause is AI-funding fears plus the Fed hike. Oil is -5% on a House vote to end the Iran war, there is a shutdown deadline at midnight, and ORCL reports Monday AMC.
+Session 2026-12-14 (Mon), pre-open. SPY 705.29 (+0.25% Fri, pre +0.15%), QQQ +1.26%, XLE -4.8% on the Iran peace vote. ORCL reports tonight AMC (97, -61% from high), which I did not trade. Book was 100% cash.
 
-Action: closed ARDT at the open. Pre was 16.60, below my 16.62 stop. Morgan Stanley downgraded it to Underweight with a $14.50 PT, which is the offer price. The retrace to 17.75 is exhausted. Entry was 14.37, so the exit is about +16-18%. The book is about 100% cash.
+Trade: short KODK 5% (pattern 'narrative attention spike fade'). Microfilm-restart PR of 12-08 only ships product in 2027. A weekend NYT story sent the stock +11.7% pre (9.19 vs 8.23 close, 16% of avg volume). Earlier pops faded. Stop +14%, target -12%, 6 days, p 0.57. Squeeze risk if cyber-outage headlines keep running.
 
 Examined, not traded:
-- Life insurers (MET/PRU/EQH/LNC/CNO): -7 to -8% at the lows on IAIS private-credit and Apollo-CEO warnings. This is sector-wide news, so the reversal rule says avoid.
-- PFG: cyber incident locking 401(k) access, -8.7% and -6.7% pre. Scale unknown.
-- VKTX: +30% in 2 days on an unconfirmed AbbVie rumor, 6.6% daily vol. A short stop cannot sit inside the noise.
-- CORT: +20% pre on a PDUFA extension, a chase.
-- VNDA: Bausch $7 bid rejected, poison pill. Roughly fair and binary.
-- GME: 600M-share ATM filing, news gap-down.
-- PL and RH: guide cuts.
-- HBAN: cyber breach.
-- IMXI: ineligible.
-- KSPI: ex-dividend.
-- Energy, gold miners and AI names: macro or beta bets with p~0.5.
+- BMY: -7.5% pre on milvexian stroke Ph3 fail; news chase, p~0.5.
+- PFG: 8-K says not material, DOL has an open investigation, AH +5% / pre +3.7% bounce already partly priced; scale unknown.
+- ORKA/LEGN: +15%/+12% pre on data; chasing.
+- FIZZ: -11% on EPS miss from aluminum/tariff costs; down-news rows have bounced.
+- RH: PTs 65-90 vs price 64.5.
+- GME: 600M-share ATM, meme squeeze risk.
+- CF/XOM/OXY: peace-deal sector move.
+- BA: -3.7% pre on 777X delay risk, thin.
+- RMT/RVT: ex-distribution artifacts.
+- JOUT: small-cap earnings.
+- MMYT/SHOP/MGRT/ARL/OPI: up rows with no short edge.
 
 Check next session:
-- Whether the market rebounds or continues down after the shutdown outcome, Waller/Cook and ORCL (12-14 AMC).
-- If SPY again closes at its low AND pre-market is already >+1%, test a small liquidity-rebound basket.
-- Secondary-block gap-downs for ARDT-like entries.
-- PFG 8-K and scale of the cyber incident.
-- ORA hold at 80 / reclaim 84.3.
-- VNDA/Bausch next move.
+- KODK price and volume versus the 9.19 reference. If it fades toward 8.5, take profit; if it holds above 9.5 on rising volume, cut.
+- ORCL AMC reaction and what it means for the AI-funding regime and SPY.
+- PFG restoration notice or client defections.
+- Whether BMY holds 55 (large-cap pharma overreaction long).
 - Life-insurer stabilisation.
+- Fed and shutdown news.

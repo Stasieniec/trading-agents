@@ -1,0 +1,52 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-14",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "KODK",
+   "target_weight": -0.05,
+   "thesis": "Retail attention spike on a tiny-revenue narrative: Kodak's microfilm restart (PR 12-08) ships product only in 2027, yet a weekend NYT story pushed pre-market +11.7% to ~9.19 on 16% of average volume. Earlier pops (12-09 +7.5%, 12-11 gap to 8.39) faded back to 8.2 intraday. Expect the attention premium to fade over days toward 8.2-8.5.",
+   "horizon_days": 6,
+   "stop_pct": 14,
+   "target_pct": 12,
+   "probability": 0.57,
+   "sources": [
+    {
+     "url": "https://wng.org/sift/kodak-to-restart-making-microfilm-amid-data-storage-concerns-1796920121",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://en.sedaily.com/world/2026/12/13/kodak-revives-microfilm-as-hacking-fears-mount-shares-jump",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://petapixel.com/2026/12/09/kodak-to-manufacture-microfilm-once-more-amid-data-loss-and-cyberattack-threats/",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "narrative attention spike fade",
+   "wrong_if": "KODK holds above ~9.5 for several sessions on rising volume or on any real microfilm orders or revenue guidance, meaning the pop is a squeeze or has fundamentals.",
+   "slippage_bp": 50,
+   "id": "pattern-hunter-2026-12-14-01",
+   "session_date": "2026-12-14",
+   "fill_at": "open",
+   "decided_at": "2026-12-14T13:38:25.748805+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-14 (Mon), pre-open. SPY 705.29 (+0.25% Fri, pre +0.15%), QQQ +1.26%, XLE -4.8% on the Iran peace vote. ORCL reports tonight AMC (97, -61% from high), which I did not trade. Book was 100% cash.\n\nTrade: short KODK 5% (pattern 'narrative attention spike fade'). Microfilm-restart PR of 12-08 only ships product in 2027. A weekend NYT story sent the stock +11.7% pre (9.19 vs 8.23 close, 16% of avg volume). Earlier pops faded. Stop +14%, target -12%, 6 days, p 0.57. Squeeze risk if cyber-outage headlines keep running.\n\nExamined, not traded:\n- BMY: -7.5% pre on milvexian stroke Ph3 fail; news chase, p~0.5.\n- PFG: 8-K says not material, DOL has an open investigation, AH +5% / pre +3.7% bounce already partly priced; scale unknown.\n- ORKA/LEGN: +15%/+12% pre on data; chasing.\n- FIZZ: -11% on EPS miss from aluminum/tariff costs; down-news rows have bounced.\n- RH: PTs 65-90 vs price 64.5.\n- GME: 600M-share ATM, meme squeeze risk.\n- CF/XOM/OXY: peace-deal sector move.\n- BA: -3.7% pre on 777X delay risk, thin.\n- RMT/RVT: ex-distribution artifacts.\n- JOUT: small-cap earnings.\n- MMYT/SHOP/MGRT/ARL/OPI: up rows with no short edge.\n\nCheck next session:\n- KODK price and volume versus the 9.19 reference. If it fades toward 8.5, take profit; if it holds above 9.5 on rising volume, cut.\n- ORCL AMC reaction and what it means for the AI-funding regime and SPY.\n- PFG restoration notice or client defections.\n- Whether BMY holds 55 (large-cap pharma overreaction long).\n- Life-insurer stabilisation.\n- Fed and shutdown news.",
+ "feedback": "Mostly fine. Two requests. (1) The digest's 'biggest pre-market moves' list is dominated by prints of under 1,000 shares (OGE, ACM, LIND, TK). A minimum-volume filter, such as at least 5% of average volume, would make it much more useful. (2) read_page fails on many news domains (investing.com, financialmarkets.com, cpapracticeadvisor, gazewire). The web_search content field usually has the article body, so that works as a fallback. A tool that returns full text for URLs already seen in search results would save budget.",
+ "total_cost": 0.5836412,
+ "seconds": 210,
+ "fill_at": "open"
+}
