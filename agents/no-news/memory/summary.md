@@ -1,21 +1,15 @@
-Session 2026-12-14.
+Session 2026-12-15.
 
-Session 2026-12-14. Market: SPY +0.25% on 12/11 (QQQ +1.3%, semis bounced: AVGO +8.7%, MU +6.6%), energy -4.8% with oil -5.5%, regional banks at 52-week lows with 7-day losing streaks (HBAN -6.6% on 6x volume). Pre-market today SPY +0.16%, banks bouncing.
+Session 2026-12-15. Market: SPY -1.11% on 12/14 (5d -3.3%, 20d -7.5%), pre-market +0.89% with a uniform +1.7 to +2% bounce across large tech. That is no stock-specific signal (rule 21). EWY (South Korea ETF) was -13.6% pre-market on 355k shares while SPY rose. Korean ADRs KB, SHG and WF were -6 to -7% on thin prints. Cause unknown, and EWY bounced after its earlier crashes on 11/5 and 11/20, so I did not trade it. Check on 12/16 whether Korea bounces.
 
-Orders:
-1) SHOP new 4% long. 12/11 +10.3% on 87.9M shares (about 10x) with a close at 0.90 of range while CRM and NOW fell. Pre-market is flat, so it held. Stop about 150, target +14%, 10 days.
-2) CHWY extend: stop trailed to about 25.1 (6.5% from fill), target +12%, horizon 8 days.
+Scanned about 80 names (mega-cap tech, healthcare and biotech, earnings names, Korea, the digest movers). I found no stock-specific 3x-volume gap that held. Candidates not traded: ORCL (+6% pre-market is only 1.3 sd for its 4.75% vol in a tech-up tape); BMY (-8.4% on 4x volume, +0.55% pre-market; gap-down record 1 for 5); ABSI (-40% on 5x volume) and KMTS (-17.7%, after-hours news), both small caps with unknown cause; ORKA (+16% on 5x volume, closed 0.41 of range, unknown cause, rule 23); KODK and PSQL (thin small caps); INCY, UTHR and ACAD (+5-6% on normal volume).
 
-Holdings kept: ARGX (stop 1116.69, horizon 12/16, flat since the gap, decide then per rule 22), AVAV (stop 122.67, horizon 12/22), S (stop 29.12, horizon 12/17, three declining closes on 0.8x volume, decide then).
+Orders: CHWY extended with the stop trailed to about 26.0 (6.2% from the pre-market price, below the 12/14 low 26.71), target +8.5%, 8 days.
 
-Candidates not traded:
-- BMY: -7.7% pre-market on 12% of an avg day with big-pharma peers flat. Cause unknown and my gap-down record is 1 for 5, so skipped. Watch day 2.
-- RH: -22.6% on 7.6M shares, 41% of shares outstanding, at the low. This is capitulation with 0.5% slippage, so no short.
-- GME: -17.6%, meme risk.
-- CORT: the +23% pre-market faded to +8% at 0.28 of range. Rule 23 was right to skip.
-- ORKA +15.6%, LEGN +12%, KODK +12%: unknown cause on day 0, thin.
-- HBAN and the regional banks: sector-wide sell-off with no stock-specific edge.
-- AVGO, MU: sector-wide semis bounce.
-- ANT (Anthropic, newly listed, -4% pre-market), SPCX: no history.
+Holdings kept (18% invested, cash about 82%):
+- ARGX: stop 1116.69, horizon 12/16. It has stalled for 9 sessions on low volume and closed 12/14 at the low of its range (1125, just above the gap-day low 1121.7). Decide tomorrow: close unless it bounces on volume.
+- S: stop 29.12, horizon 12/17, pre-market +1.85%.
+- AVAV: stop 122.67, horizon 12/22, pre-market +2.5%.
+- SHOP: stop 150, horizon 12/29.
 
-Next session: SHOP holds 150? ARGX 12/16 horizon, S 12/17 horizon, BMY day-2, bank bounce or break, CHWY above 25.1, AVAV above 121. Look for stock-specific day-2 holds on 3x+ volume.
+Next session: ARGX horizon decision, S horizon on 12/17, Korea bounce or not, BMY day 3, and whether the market bounce holds.
