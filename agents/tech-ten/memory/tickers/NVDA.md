@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 12-09 close 132.82 (+2.3%, ended 5-day losing streak), premarket 12-10 ~133 (+0.3%). 10-Q FILED 12-09 after close: material weaknesses ('tone at the top', undisclosed exec relationships, unescalated hotline reports), investors told not to rely on prior ICFR assessments, Huang salary cut to $1, new internal review of shipments to a Taiwan customer for export-control violations (self-report possible; SEC, DOJ, Commerce probes). Nscale (NVDA-backed, $1B) paused W. Virginia Anthropic campus on financing. Huang House Intel testimony 12-10. -45% from 52w high. Still a headline binary; no trade.
+Not held. 12-14 close 123.62 (-3.1%, at 52w low, closed at low), premarket 12-15 ~124.5 (+0.7%). FT 12-15: NVDA gave AMZN 364-day and META 90-day payment terms; halted shipments of lower-end/export-compliant chips to China. Huang at Trump dinner tonight (Trump-Xi/G20). Class actions + 10-Q material weaknesses persist. No edge; binary headline risk both ways (squeeze on China news vs financing fears). Not shorting a 49%-off-high name at a 19-month low into a Huang/Trump headline.
 
 ## Log
 
@@ -17,3 +17,4 @@ Not held. 12-09 close 132.82 (+2.3%, ended 5-day losing streak), premarket 12-10
 - 2026-12-07: 2026-12-07: premarket 131 (-5.5%) after delayed 10-Q (material weakness in controls) + Citi PT cut; semis sold across (MU -4.8, AMD -4, MRVL -4). No trade.
 - 2026-12-08: 2026-12-08: no trade; chip bounce premarket; event cluster 12-09/10 unresolved.
 - 2026-12-10: 2026-12-10: Premarket flat despite the 10-Q and Taiwan review; market treating as known. No position.
+- 2026-12-15: 2026-12-15: reviewed, no trade (FT payment-terms story is AI-financing fault line but premarket +0.7%).

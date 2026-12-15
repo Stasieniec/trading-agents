@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.6% (avg 591.78, close 687.34 on 12-11 = +16.1%, premarket 12-14 ~684 -0.5%, ex-div 12-14 ~0.5/sh). 12-11 +5.85% (JPM Anmuth names META/AMZN/GOOGL top-3 2027 internet picks, PT 775; 'peak hyperscaler FCF burn 2027'; Nasdaq +1.3% rebound; Muse EU). Closed at 0.98 of range near 688 high. Brief global outage (FB/IG/WA) 12-14 morning, fixed. Stop 623.63 (9.3% below), target 712.72, horizon ends 12-15 -> decide/extend in the 12-15 session after ORCL (12-14 AMC), PPI 12-15 08:30. Plan: if still held and no break, extend 5 days with stop ~7-9% below fill (under 12-09/10 lows 639.8/642.8) and target ~+7% (~735, below JPM 775/Stifel 765). Do not add (news-chorus pop, +9.9% in 5d); a close back under ~660 would suggest fade -> consider trimming.
+Held 4.5% (avg 591.78). 12-14 close 659.14 (-4.1%, closed at low, opened 687.55 and faded from high 692.65; tech selloff, XLC -1.9, no META-specific fundamental news besides a brief outage and a EUR275M French fine, immaterial). 12-15 premarket ~671 (+1.8%) on ORCL beat relief. Horizon expired 12-15: extended 5d, stop 7.5% below fill (~620, under 12-04 low 622.45), target +8% (~725, near MS PT 720). p~0.5, no edge claimed; JPM top-pick pop (+5.85% 12-11) half-reversed in one day = sell-side pops mean-revert. Risks: NVDA gave Meta 90-day payment terms (FT 12-15): AI financing language; UK CMA WhatsApp order; EU rulings.
 
 ## Log
 
@@ -18,3 +18,4 @@ Held 4.6% (avg 591.78, close 687.34 on 12-11 = +16.1%, premarket 12-14 ~684 -0.5
 - 2026-12-09: 2026-12-09: held. Premarket -0.7% in line with QQQ -0.45%. EU court loss on behavioural ads is legacy; Instagram parental alerts immaterial. FOMC after the open.
 - 2026-12-11: 2026-12-11: held, no order. Relative strength on 12-10 (-0.3% vs SPY -2.9%) and premarket +1.9% after futures reversed from -1.2% to +0.1%.
 - 2026-12-14: 2026-12-14: Held, no order. META +5.85% Fri on JPM 2027 pick + tech rebound; premarket -0.5% (ex-div). Horizon 12-15 left for tomorrow's session with ORCL/PPI info. p(beats SPY) ~0.5.
+- 2026-12-15: 2026-12-15: horizon expired; extended 5d with stop ~620 / target ~725, p 0.5. Close 659.14 12-14 (-4.1%), premarket ~671. PPI Nov: headline -0.1% m/m (in line), y/y 5.7% vs 5.9% exp, ex food/energy/trade +0.4%.
