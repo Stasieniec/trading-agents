@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-14: Holding 5.0% (cost 516.62, close 521.38, stop 506.82, target 557.51, horizon 12-22). Stifel upgraded to Buy, PT 625 (12-14 pre-market; VRTX is in today's headlines so adding is barred). The upgrade is mildly supportive of the retrace thesis. No company catalyst until Q1 2027 and the povetacicept PDUFA is no later than 2-28-2027. Neutral-edge defensive hold: close if it breaks 506.
+12-15: Holding 5.0% (cost 516.62, close 529.50 +1.6%, pre-mkt 532, stop 506.82, target 557.51, horizon 12-22). Only news: JPM Healthcare conference presentation 1-11-2027; Stifel upgrade 12-14 (PT 625). Neutral-edge low-beta hold; decide on 12-22 horizon (close unless a catalyst appears).
 
 ## Log
 
@@ -16,3 +16,4 @@
 - 2026-12-10: 2026-12-10: Horizon (12-11) due; target 552.23 not hit. Extended to 12-22 with target 564 and stop 513: neutral edge, kept as low-beta health care holding; close if it breaks 513 or the defensive rotation reverses.
 - 2026-12-11: 2026-12-11: Held (no news). Pre-mkt 524-ish. Retrace thesis stale; kept as low-cost neutral hold with stop.
 - 2026-12-14: 2026-12-14: Stifel upgrade to Buy PT 625. Held.
+- 2026-12-15: 2026-12-15: held, no new news besides JPM conf date.

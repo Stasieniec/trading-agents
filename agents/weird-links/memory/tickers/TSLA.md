@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-07: Not traded. 12-04 close 410.65; pre-mkt ~375 (-8.7%) after Tesla 8-K ended SpaceX merger talks (committees could not agree valuation). Merger talk had lifted TSLA from ~380 (11-25) to 424 (12-01..12-03), so the premium is fully erased (375 = 11-19 level). Positives ahead: EU vote on FSD Supervised 12-15 (needs 15 of 27, 12 provisional yes, France backing), Jefferies PT 435, UK Nov regs +37.5%, NHTSA closed SUA petition, robotaxi Austin +56% area. Negatives: CA race-discrimination tentative ruling, AI-complex risk-off, 4% daily vol. No edge beyond priced; revisit if TSLA overshoots below ~360 before 12-15.
+12-15: EU TCMV approved Tesla assisted driving (EU-wide type approval, software ready pending Commission publication). Close 362.57 (+3.8% 12-14), pre-mkt ~372 (+2.6%). Move into the vote was priced; sell-the-news risk. Not traded.
 
 ## Log
 
 - 2026-12-07: 12-07: scanned TSLA/SPCX after merger termination; not traded (premium fully erased, no overshoot).
+- 2026-12-15: 2026-12-15: my 12-14 view (EV ~0 unless vote passes AND TSLA lags) resolved: vote passed but TSLA did not lag (+6.5% in two sessions). No trade.

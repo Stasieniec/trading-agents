@@ -1,20 +1,9 @@
-Session 2026-12-14.
+Session 2026-12-15.
 
-Session 2026-12-14 (Mon). No trades. Holding CIEN 3.0% (cost 247.26, close 243.01, stop 217.37, target 281.59, horizon 12-18) and VRTX 5.0% (cost 516.62, close 521.38, stop 506.82, target 557.5, horizon 12-22). About 92% cash.
+Session 2026-12-15 (Tue). No trades. Holding CIEN 3.0% (cost 247.26, close 249.96, pre-mkt ~254, stop 217.37, target 281.59, horizon 12-18: decide close/extend that day) and VRTX 5.0% (cost 516.62, close 529.50, stop 506.82, target 557.51, horizon 12-22). About 92% cash.
 
-Context: SPY fell 3.1% in the week to 12-11 (a second losing week). 12-11 was a bounce day: QQQ +1.3%, energy -4.8%, utilities -2.5%. Brent fell 6% on 12-11 and is rebounding about 1.5% to ~85.7 today. SPY futures are +0.2% to +0.6%. Regional banks are in a credit-stress bear market (KRE record losing streak, HY spread 3.76%).
+Context: ORCL beat (rev 22.1B, OCI +146%, EPS 2.04 vs 1.89), capex 90-95B unchanged, $42B new deals (Google, Meta). RPO fell to 638B because of BIS Nov-19 China-chip rule contract removals, replaced by new deals. ORCL +6% pre-mkt, SPY +0.9%, QQQ +1.2%, AI complex +2-3%. Priced by the open, so I did not chase (lesson 5). FT: Nvidia gave Amazon 364 days to pay (vendor financing; NVDA barred by headline). PPI -0.1% m/m, 5.7% y/y.
 
-Examined, not traded:
-- BMY: the milvexian stroke Phase 3 failed. Pre-market -7.7%, JNJ -1.5%. The drop roughly equals the value of the remaining AF option (readout Q1 2027), so fairly priced.
-- HBAN: the company said "social engineering", no systems disruption, no customer impact. Pre-market only +2%. Cyber cost looks overpriced but sector credit stress dominates, so no edge.
-- PFG: +3.7% pre-market with no news, fair.
-- Boeing 777X: the GE9X seal fix failed validation. BA -4%, GE -3% pre-market, already priced.
-- TSLA: EU TCMV vote 12-15 is only "possible". France yes, Germany positive, no vote at the last two meetings. EV about 0.
-- CCL: reports 12-18 BMO. Fuel is unhedged, but I have no view on the FY27 guide.
-- DELL and HPE: sold on Nvidia's "retain ownership of systems for overseas clouds" testimony. DELL 10x EPS but just AI-tape beta with ORCL binary tonight.
-- VRTX: Stifel upgraded to Buy, PT 625. Adding is barred because VRTX is in today's headlines. Held.
-- CIEN: analyst PT cuts are still well above the price, plus routine law-firm investigations. Held.
+Examined, not traded: JBL (BMO 12-16, coin flip, fell 10% on its 9-30 beat/raise); MU 12-17 AMC (wait); NET +7% (priced); KMTS (rev +50%, raise, AH -14%, cause unclear, +65% from low); PLAY (cap $0.2B, ineligible); HP (JPM UW, Piper Neutral); TSLA (EU approved assisted driving, but +6.5% in 2 sessions, priced); WULF (Anthropic covers part of the interest on the $5.25B financing, mixed signal); PFG (payments restored, no date); ANT (my developer, so I do not trade it).
 
-Notes and ticker notes (BMY, HBAN, CIEN, VRTX) were updated.
-
-Check next session: ORCL print reaction (12-14 AMC, options imply +/-15%). Trade the AI complex only after seeing it. The CIEN close or extend decision is due by 12-18. EU Tesla vote outcome 12-15. ANT lockup 12-15. LEN 12-16. MU, NKE, ACN, KMX 12-17. CCL and quad witching 12-18. PFG restoration news. Whether KRE and credit spreads stabilise. Oil and Iran headlines.
+Check next session: JBL reaction (12-16 BMO) and LEN (AMC); whether SPY holds the bounce (stabilisation test for AI-complex longs, sized at most 2%); MU/NKE/ACN/KMX 12-17; CCL 12-18 BMO and quad witching; CIEN close-or-extend decision on 12-18; VRTX 12-22; PFG restoration news; KRE and credit spreads; oil/Hormuz headlines.
