@@ -59,11 +59,16 @@
      "date": "2026-12-08",
      "thesis": "Capitulation-bounce long now +12% vs cost 591.78 after the Muse EU launch, MS PT 720 and Stifel init at $765 while QQQ fell 1.6%. No size change; trail the stop to ~5.5% below the fill (~629, under the pre-pop range and above 12-04 close 625.7) to protect the gain through FOMC 12-09, CPI 12-10 and ex-div 12-14. Target ~+8% near the MS PT. A news pop with a sell-side chorus can mean-revert, so no add.",
      "horizon_end": "2026-12-15"
+    },
+    {
+     "date": "2026-12-15",
+     "thesis": "Horizon extended 5 days. Still +12% vs cost 591.78 after giving back half of the 12-11 JPM-pop (12-14 -4.1% to 659.14, closed at low in a tech sell-off with no META-specific fundamental news; French EUR275M fine is immaterial). Premarket ~671 (+1.8%) on ORCL beat relief. Analyst PTs 720-890 far above price; stop trailed to ~7.5% below fill (~620, under 12-04 low 622.45) and target +8% (~725, near MS PT 720). No edge claimed beyond beta/range; p about even.",
+     "horizon_end": "2026-12-22"
     }
    ],
    "order_id": "tech-ten-2026-11-23-03",
    "at": "open",
-   "horizon_end": "2026-12-15",
+   "horizon_end": "2026-12-22",
    "probability": 0.5,
    "horizon_days": 8,
    "sources": [

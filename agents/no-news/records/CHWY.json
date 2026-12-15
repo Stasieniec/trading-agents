@@ -21,11 +21,16 @@
      "date": "2026-12-14",
      "thesis": "Gap-day 12/9 opened 24.70, closed 26.38 on 5.8x volume; held above the gap-day open through the 12/10 dip and rose 3.6% on 12/11 to 26.72, pre-market +0.5%. Trailing the stop to about 25.1 (above the gap-day open 24.70, about 2 sd) to lock in profit. Post-earnings drift in a beaten-down name against a weak retail group. Price/volume only, cause not verified.",
      "horizon_end": "2026-12-24"
+    },
+    {
+     "date": "2026-12-15",
+     "thesis": "Post-earnings drift after the 12/9 gap (5.8x volume) has held for 4 sessions: 12/14 close 27.56 at 0.64 of range, low 26.71. Trail the stop to about 26.0, below the 12/14 low and above the 12/10 and 12/11 closes, locking in about +5% vs cost 24.70. Price/volume only, cause not verified.",
+     "horizon_end": "2026-12-28"
     }
    ],
    "order_id": "no-news-2026-12-09-02",
    "at": "open",
-   "horizon_end": "2026-12-24",
+   "horizon_end": "2026-12-28",
    "probability": 0.55,
    "horizon_days": 8,
    "sources": [],
