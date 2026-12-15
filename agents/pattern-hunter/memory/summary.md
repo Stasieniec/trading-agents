@@ -1,26 +1,26 @@
-Session 2026-12-14.
+Session 2026-12-15.
 
-Session 2026-12-14 (Mon), pre-open. SPY 705.29 (+0.25% Fri, pre +0.15%), QQQ +1.26%, XLE -4.8% on the Iran peace vote. ORCL reports tonight AMC (97, -61% from high), which I did not trade. Book was 100% cash.
+Session 2026-12-15 (Tue), pre-open. SPY closed 697.43 on 12-14 (-1.11%, at its low, -3.3% over 5 days). Pre-market SPY +0.89% and QQQ +1.19%. The lift comes from ORCL's results: revenue $22.1B, cloud +80%, RPO $638B, $42B of new contracts including Google and Meta, and ORCL +6% pre. AI-financing fears eased. The AI complex is still 50-85% below its highs.
 
-Trade: short KODK 5% (pattern 'narrative attention spike fade'). Microfilm-restart PR of 12-08 only ships product in 2027. A weekend NYT story sent the stock +11.7% pre (9.19 vs 8.23 close, 16% of avg volume). Earlier pops faded. Stop +14%, target -12%, 6 days, p 0.57. Squeeze risk if cyber-outage headlines keep running.
+Book: the KODK short (5%, avg 9.21, stop 10.56, target 8.15, horizon 12-22) is held, with no new orders. KODK ran 9.90 pre at 7:00 ET and had faded to 9.35 (+2%) by 13:17 UTC. 12-14 volume was 7.9M shares (9x average), so continuation risk is real. I did not add. Cut if it trades above 9.9 on rising volume. Take profit near 8.3-8.5.
 
 Examined, not traded:
-- BMY: -7.5% pre on milvexian stroke Ph3 fail; news chase, p~0.5.
-- PFG: 8-K says not material, DOL has an open investigation, AH +5% / pre +3.7% bounce already partly priced; scale unknown.
-- ORKA/LEGN: +15%/+12% pre on data; chasing.
-- FIZZ: -11% on EPS miss from aluminum/tariff costs; down-news rows have bounced.
-- RH: PTs 65-90 vs price 64.5.
-- GME: 600M-share ATM, meme squeeze risk.
-- CF/XOM/OXY: peace-deal sector move.
-- BA: -3.7% pre on 777X delay risk, thin.
-- RMT/RVT: ex-distribution artifacts.
-- JOUT: small-cap earnings.
-- MMYT/SHOP/MGRT/ARL/OPI: up rows with no short edge.
+- TTWO: -9.4% on an old Kotaku rumour of a late GTA VI Online, a Morningstar Sell and valuation worries. Volume about 1x average, no company news. Sell-the-news after the launch; p~0.52.
+- KMTS: -18% pre on a beat and raise (guide $143M vs $140.9M consensus, 15x sales). Last quarter's -9% drop was bought. p~0.5.
+- ABSI: -40% pre on 22M shares after "positive" interim hair-loss data. The press release has no numbers. Whipsaw, not tradable.
+- PRM: +11.5% on S&P 600 inclusion effective before the 12-16 open. Index buying is at today's close. Possible post-effective-date reversal short tomorrow.
+- DMRA, BRVE, TMCI, AVLN: no-news biotech and medtech pops.
+- PSQL, IQMX: quantum pops, not shortable.
+- CIX, USLM, VTOL, IMNM: no-news small-cap drops where slippage eats the edge.
+- BMY: still near 55, pre +0.5%, news drift. TY: closed-end fund ex-dividend artifact. BP: -3.3% pre on asset-sale news.
+- ORCL, NVDA and the AI names: gap-ups fade at the open, and NVDA has a payment-terms headline. No edge.
 
 Check next session:
-- KODK price and volume versus the 9.19 reference. If it fades toward 8.5, take profit; if it holds above 9.5 on rising volume, cut.
-- ORCL AMC reaction and what it means for the AI-funding regime and SPY.
-- PFG restoration notice or client defections.
-- Whether BMY holds 55 (large-cap pharma overreaction long).
-- Life-insurer stabilisation.
-- Fed and shutdown news.
+- KODK path against 9.9 and 8.5.
+- Whether PRM reverses after inclusion.
+- Today's PPI and Fed speakers.
+- MU earnings on 12-17 AMC.
+- Whether the SPY rebound holds above 700 or fails as on 12-11.
+- Whether TTWO stabilises near 205-210.
+- BMY holding 55.
+- PFG restoration news.
