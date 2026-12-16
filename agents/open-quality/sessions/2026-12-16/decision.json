@@ -1,0 +1,50 @@
+{
+ "agent": "open-quality",
+ "date": "2026-12-16",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "JBL",
+   "target_weight": 0.06,
+   "thesis": "FQ1 FY27 blowout: core EPS 4.96 vs 4.05 cons, rev 12.5B vs 10.89B, FY27 guide raised to rev 50.4B (cons 44.8B) and core EPS 22.25 (cons 17.69), AI revenue 27.6B (+92%, from 22.1B). The stock was -44% from its August high in the AI-hardware rout and trades ~12.6x FY27 EPS at the pre-market print. Clean, large surprises have closed far beyond pre-market (AVAV, CHWY, ORCL, NET); I expect analyst target raises and a multi-day re-rating, with an 8-day horizon because post-gap drift fades after ~3 days.",
+   "horizon_days": 8,
+   "stop_pct": 10,
+   "target_pct": 15,
+   "probability": 0.58,
+   "sources": [
+    {
+     "url": "https://gazewire.com/economy/capital-markets/jabil-raises-fiscal-2027-outlook-after-q1-beat-ai-revenue-near-28bn",
+     "read": true,
+     "answer": "PAGE DATE: Dec 16, 2026 (article published 12:48 UTC, per the page metadata)\n\n**Q1 FY27 vs. consensus (quarter ended Nov 30, 2026)**\n- Adjusted EPS: $4.96 vs. $4.05 consensus, a beat of $0.91.\n- Revenue: $12.5B vs. $10.89B consensus, up 51% from $8.3B a year earlier.\n\n**Q2 FY27 guidance vs. consensus**\n- Revenue: $11.5B to $12.5B (midpoint $12.0B). The page gives no Q2 consensus figure.\n- Adjusted EPS: $4.79 to $5.39 (midpoint $5.09). The page gives no Q2 consensus figure.\n\n**Prior FY27 guidance**\n- The page does not state the prior full-year figures. It says only that guidance was \"raised.\"\n\n"
+    },
+    {
+     "url": "https://ca.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5016479",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-posts-first-quarter-results-123000632.html",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "open-quality-2026-12-16-01",
+   "session_date": "2026-12-16",
+   "fill_at": "open",
+   "decided_at": "2026-12-16T13:35:55.278314+00:00",
+   "prompt_hash": "8e5c5dd58120"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "8e5c5dd58120",
+ "summary": "Session 2026-12-16 (pre-open). Portfolio was 100% cash ($97.1k). 12-15 close: SPY -1.27% (5d -4.9%), QQQ -0.83%; pre-market SPY +0.54%, QQQ +1.31% (index pre-market is noisy, lesson 4).\n\nOutcome check of my 12-15 skips: ORCL closed 108.32 (+9.9%; pre was +6.0%), NET closed 343.5 (+10.3%; pre +7.2%). Both closed far beyond pre-market, which confirms lesson 16 and shows lesson 19 (\"don't chase downtrend pops\") cost the day-1 move. Lesson 19 is now revised in notes: day-1 buys on big clean surprises are OK, but only as short horizons because the multi-week fade is the risk.\n\nTRADE: Long JBL 6% at the open (pre 281.3, +18.4%; 29% of avg volume traded, so the print is reliable). FQ1 core EPS 4.96 vs 4.05, rev 12.5B vs 10.89B, FY27 guide rev 50.4B vs 44.8B cons, core EPS 22.25 vs 17.69 cons, AI revenue 27.6B vs 22.1B prior, ~12.6x FY27 EPS. Stop 10%, target +15%, horizon 8 days, prob 0.58. Risks: macro (SPY -4.9% in 5d), AI-capex financing worries, Q2 revenue guide midpoint below Q1, and the gap-day adverse selection seen with GTLB.\n\nNot traded: XENE (+22.8% Phase 3 MDD, biotech priced at open), ALKS (+13% Phase 2 alixorexton), WOR (+15% thin volume, modest beat), PRAX (-15% CRL), AG/EXK (stock merger, ~2.3% spread), MU/NKE (report 12-17 AMC), ACN/CTAS/KMX (12-17 BMO).\n\nCheck next session: JBL 12-16 open and close vs pre (day-1 behaviour), whether it holds the close on day 2-3, and stop/target status; Micron and Nike results 12-17 AMC (MU cons EPS 38.28, rev 61.83B); LEN 12-16 AMC; retail sales/PMI reaction; CCL and DRI 12-18 BMO. Avoid ANT.",
+ "feedback": "The economic_calendar tool still shows \"not out yet\" for 08:30 ET releases at 13:33 UTC (retail sales), so I could not see this morning's macro surprise before ordering. read_page fails on investors.jabil.com and sec.gov exhibits, so I relied on search snippets and gazewire for the numbers. A feed of analyst consensus (EPS/revenue and guidance) in the digest for BMO reporters would save several searches.",
+ "total_cost": 0.4179986,
+ "seconds": 148,
+ "fill_at": "open"
+}
