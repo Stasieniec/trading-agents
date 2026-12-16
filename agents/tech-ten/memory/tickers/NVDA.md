@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 12-14 close 123.62 (-3.1%, at 52w low, closed at low), premarket 12-15 ~124.5 (+0.7%). FT 12-15: NVDA gave AMZN 364-day and META 90-day payment terms; halted shipments of lower-end/export-compliant chips to China. Huang at Trump dinner tonight (Trump-Xi/G20). Class actions + 10-Q material weaknesses persist. No edge; binary headline risk both ways (squeeze on China news vs financing fears). Not shorting a 49%-off-high name at a 19-month low into a Huang/Trump headline.
+Not held. 12-15 close 119.22 (-3.6%, new 52w low, -51% from high, closed at low) on China lower-end shipment halt + payment-terms story; 12-16 premarket ~121.4 (+1.8%), lagging AMD (+7%) on the Trump-Xi 'export more chips' headline (no details). New York probe on Huang relationships/Megaspeed reported 12-16. No edge; binary legal/export headlines.
 
 ## Log
 
@@ -18,3 +18,4 @@ Not held. 12-14 close 123.62 (-3.1%, at 52w low, closed at low), premarket 12-15
 - 2026-12-08: 2026-12-08: no trade; chip bounce premarket; event cluster 12-09/10 unresolved.
 - 2026-12-10: 2026-12-10: Premarket flat despite the 10-Q and Taiwan review; market treating as known. No position.
 - 2026-12-15: 2026-12-15: reviewed, no trade (FT payment-terms story is AI-financing fault line but premarket +0.7%).
+- 2026-12-16: 2026-12-16: Beijing readout of Trump-Xi Doral dinner: Trump willing to export more chips. NVDA only +1.8% premarket vs AMD +7%, MU +4.7%: market doubts it (halt, NY probe). Not traded.

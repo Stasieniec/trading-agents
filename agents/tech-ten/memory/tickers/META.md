@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.5% (avg 591.78). 12-14 close 659.14 (-4.1%, closed at low, opened 687.55 and faded from high 692.65; tech selloff, XLC -1.9, no META-specific fundamental news besides a brief outage and a EUR275M French fine, immaterial). 12-15 premarket ~671 (+1.8%) on ORCL beat relief. Horizon expired 12-15: extended 5d, stop 7.5% below fill (~620, under 12-04 low 622.45), target +8% (~725, near MS PT 720). p~0.5, no edge claimed; JPM top-pick pop (+5.85% 12-11) half-reversed in one day = sell-side pops mean-revert. Risks: NVDA gave Meta 90-day payment terms (FT 12-15): AI financing language; UK CMA WhatsApp order; EU rulings.
+Held 4.5% (avg 591.78, close 657.72, +11.1%). Stop 623.91, target 728.46, horizon ends 12-22. 12-15 gapped +2.4% and closed at the low (-0.2%); premarket 12-16 ~668 (+1.5%). News flow: French EUR275M fine, UK CMA WhatsApp AI-agent order, NVDA 90-day payment terms: all small. p ~0.5, beta/range only.
 
 ## Log
 
@@ -19,3 +19,4 @@ Held 4.5% (avg 591.78). 12-14 close 659.14 (-4.1%, closed at low, opened 687.55 
 - 2026-12-11: 2026-12-11: held, no order. Relative strength on 12-10 (-0.3% vs SPY -2.9%) and premarket +1.9% after futures reversed from -1.2% to +0.1%.
 - 2026-12-14: 2026-12-14: Held, no order. META +5.85% Fri on JPM 2027 pick + tech rebound; premarket -0.5% (ex-div). Horizon 12-15 left for tomorrow's session with ORCL/PPI info. p(beats SPY) ~0.5.
 - 2026-12-15: 2026-12-15: horizon expired; extended 5d with stop ~620 / target ~725, p 0.5. Close 659.14 12-14 (-4.1%), premarket ~671. PPI Nov: headline -0.1% m/m (in line), y/y 5.7% vs 5.9% exp, ex food/energy/trade +0.4%.
+- 2026-12-16: 2026-12-16: held, no edge to trim or add. Gap-up premarket not added to (no adds on gap up).
