@@ -1,0 +1,47 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-16",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "JBL",
+   "target_weight": 0.1,
+   "thesis": "Jabil's FQ1 (reported before the open 12-16) was a very large beat: revenue $12.5B vs $10.89B consensus, adjusted EPS $4.96 vs $4.05. The FY27 guide was raised to $50.4B revenue (consensus $44.8B) and $22.25 core EPS (consensus $17.69, a 26% revision). The stock was 44.6% below its high and about 10.7x the new EPS guide before the gap. At about +18% pre-market it is ~12.6x. The forward-earnings revision is larger than the gap, so analyst price-target hikes and post-earnings drift should follow.",
+   "horizon_days": 10,
+   "stop_pct": 9,
+   "target_pct": 15,
+   "probability": 0.57,
+   "sources": [
+    {
+     "url": "https://ca.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5016479",
+     "read": true,
+     "answer": "PAGE DATE: Dec 16, 2026, 07:40 a.m. (as printed on the page)\n\n**Q1 FY27 results (quarter ended Nov 30, 2026):**\n- Adjusted EPS: $4.96 vs. consensus $4.05 (beat by $0.91).\n- Revenue: $12.5B vs. consensus $10.89B; up 51% YoY from $8.3B.\n\n**Prior vs. new FY27 guidance:**\n- The page does not state the prior FY27 guidance, so I can't compare it.\n- New revenue outlook: $50.4B, vs. analyst consensus of $44.8B.\n- New adjusted EPS outlook: $22.25, vs. consensus of $17.69.\n- Core margin guidance: the page gives no figure. It only says Q1 results were ahead of expectations for \"core operating margin.\"\n- "
+    },
+    {
+     "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "earnings estimate-revision gap drift",
+   "wrong_if": "The open spike fully fades and JBL closes back near the 237-250 pre-earnings area, which would show the market does not believe the guide raise, or the AI complex sells off hard enough to overwhelm the earnings revision.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-16-01",
+   "session_date": "2026-12-16",
+   "fill_at": "open",
+   "decided_at": "2026-12-16T13:39:22.685288+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-16 (Wed), pre-open. SPY closed 688.57 on 12-15 (-1.27%, 5d -4.9%), a retest of the 11-20 low (686.75). Gap-ups have faded intraday on the last three days. Pre-market SPY +0.54% and QQQ +1.31%, led by chips (AMD +7%, MU +4.7%) on a Trump/Xi chip-export headline. Non-tech (financials, energy, insurers, Korean banks) is weaker.\n\nBook: the KODK short (5%, avg 9.21, close 8.90, +3.4%, stop 10.56, target 8.15, horizon 12-22) is held. Pre-market KODK is about +1.2% on thin volume. Take profit near 8.3-8.5; cut above 9.9 on rising volume.\n\nNEW: JBL long 10% at the open ('earnings estimate-revision gap drift'). FQ1 revenue was $12.5B vs $10.9B consensus, EPS $4.96 vs $4.05, and the FY27 EPS guide was $22.25 vs $17.69 consensus (+26%). Pre-gap it traded at 10.7x the new guide; pre-market +18.5% is about 12.6x. Stop 9%, target 15%, horizon 10 days, p=0.57. Check the actual fill against the ~281 pre-market level.\n\nExamined, not traded:\n- XENE: +20% on a positive Phase 3; chasing a gap.\n- PRAX: CRL on relutrigine, -16% pre on thin volume; the ET PDUFA is 1-29-27. p~0.52. Revisit if it holds ~320.\n- AG/EXK: spread ~2%.\n- IRDM: the Rocket Lab deal is worth ~49.7 ($27 + 0.4 RKLB), already priced; closes 12-17.\n- ACI: -11% on a Wells Fargo downgrade; my news-drift shorts have not worked.\n- PFE: guide-down, large cap.\n- KB/WF/SHG: Seoul-driven, no lag edge.\n- VIRT, SGP: no news; coin-flips or costly.\n- GRAL: FDA approval plus a price and growth cut.\n- ARCC: ex-dividend artifact.\n- PRM: the inclusion pop already reversed.\n\nCheck next session: the JBL fill and follow-through; KODK path; MU earnings 12-17 AMC; whether SPY holds 686-690 or breaks; PRAX day-2; retail sales and Fed speakers.",
+ "feedback": "The digest's pre-market list is dominated by thin prints, so volume-filtered pre-market movers would help. read_page fails on cnbc, which was the best source for pre-market movers. A tool giving the previous session's intraday open/high/low for each screen row would help judge gap fade. Nothing else blocked me this session.",
+ "total_cost": 0.9463905,
+ "seconds": 355,
+ "fill_at": "open"
+}
