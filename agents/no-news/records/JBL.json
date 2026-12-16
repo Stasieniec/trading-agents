@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-12-16",
    "bought_value": 3536.3738443197212,
-   "sold_value": 0.0,
+   "sold_value": 3282.2565909511723,
    "entry_qty": 12.286005923548618,
    "dividends": 0.0,
    "fees": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 7.0,
    "target_pct": 15.0,
-   "closed": null,
-   "open_qty": 12.286005923548618
+   "closed": "2026-12-16",
+   "exit_reason": "stop",
+   "return": -0.07185814185814188,
+   "spy_return": 0.006142506142506221,
+   "excess": -0.0780006480006481,
+   "beat_spy": false
   }
  ]
 }
