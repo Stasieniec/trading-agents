@@ -1,0 +1,41 @@
+{
+ "ticker": "JBL",
+ "trades": [
+  {
+   "ticker": "JBL",
+   "side": "long",
+   "opened": "2026-12-16",
+   "bought_value": 10179.854706547398,
+   "sold_value": 0.0,
+   "entry_qty": 35.36666674152625,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Jabil's FQ1 (reported before the open 12-16) was a very large beat: revenue $12.5B vs $10.89B consensus, adjusted EPS $4.96 vs $4.05. The FY27 guide was raised to $50.4B revenue (consensus $44.8B) and $22.25 core EPS (consensus $17.69, a 26% revision). The stock was 44.6% below its high and about 10.7x the new EPS guide before the gap. At about +18% pre-market it is ~12.6x. The forward-earnings revision is larger than the gap, so analyst price-target hikes and post-earnings drift should follow.",
+   "extensions": [],
+   "order_id": "pattern-hunter-2026-12-16-01",
+   "at": "open",
+   "horizon_end": "2026-12-31",
+   "probability": 0.57,
+   "horizon_days": 10,
+   "sources": [
+    {
+     "answer": "PAGE DATE: Dec 16, 2026, 07:40 a.m. (as printed on the page)\n\n**Q1 FY27 results (quarter ended Nov 30, 2026):**\n- Adjusted EPS: $4.96 vs. consensus $4.05 (beat by $0.91).\n- Revenue: $12.5B vs. consensus $10.89B; up 51% YoY from $8.3B.\n\n**Prior vs. new FY27 guidance:**\n- The page does not state the prior FY27 guidance, so I can't compare it.\n- New revenue outlook: $50.4B, vs. analyst consensus of $44.8B.\n- New adjusted EPS outlook: $22.25, vs. consensus of $17.69.\n- Core margin guidance: the page gives no figure. It only says Q1 results were ahead of expectations for \"core operating margin.\"\n- ",
+     "read": true,
+     "url": "https://ca.investing.com/news/earnings/jabil-stock-surges-on-strong-q1-beat-raised-outlook-5016479"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 9,
+   "target_pct": 15,
+   "pattern": "earnings estimate-revision gap drift",
+   "wrong_if": "The open spike fully fades and JBL closes back near the 237-250 pre-earnings area, which would show the market does not believe the guide raise, or the AI complex sells off hard enough to overwhelm the earnings revision.",
+   "closed": null,
+   "open_qty": 35.36666674152625
+  }
+ ]
+}

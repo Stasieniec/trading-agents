@@ -1,0 +1,28 @@
+{
+ "ticker": "JBL",
+ "trades": [
+  {
+   "ticker": "JBL",
+   "side": "long",
+   "opened": "2026-12-16",
+   "bought_value": 3536.3738443197212,
+   "sold_value": 0.0,
+   "entry_qty": 12.286005923548618,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Day-0 earnings gap: pre-market +18.5% (281.56 vs 237.56) on 391k shares, 35% of an average day by 8:17 ET, in a $24B stock 44.6% below its 52w high. EMS/AI-infra peers (FLEX, CLS, SANM, TTMI, CRDO) are +5 to +7% pre-market, so about +12% is stock-specific. Beaten-down name against a weak group is my preferred gap-drift setup. Price/volume only, cause not verified. Stop 7% below the fill, which is above the pre-gap close, so a failed gap exits.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-16-01",
+   "at": "open",
+   "horizon_end": "2026-12-29",
+   "probability": 0.55,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 7.0,
+   "target_pct": 15.0,
+   "closed": null,
+   "open_qty": 12.286005923548618
+  }
+ ]
+}
