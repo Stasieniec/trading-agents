@@ -1,0 +1,15 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-17",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-17 (Thu), pre-open. SPY closed 696.15 on 12-16 (+1.1%) and is +1.27% pre (705); QQQ +1.9%, XLK +2.5%, MU +2.4% ahead of its AMC print. TLT -0.9% pre, so rates are up and homebuilders are weak.\n\nBook unchanged: JBL long 10% (fill 287.84, pre 293.4, +2.1%) and KODK short 4.8% (avg 9.21, pre 9.02, stop 10.56, target 8.15, horizon 12-22).\n- JBL thesis is confirmed by analysts. BofA raised its PT from 380 to 440 and lifted FY27 EPS to 22.50. Consensus PT is about 405 against a price of 293. Only Baird downgraded, on valuation, with PT 300. Held, no add (concentration).\n- KODK held. Cover at 8.3-8.5 or at the 12-22 horizon.\n\nExamined, not traded:\n- LEN: FQ4 miss, orders -20%, Q1 gross margin guide 11% (equal to SG&A), pre -7.4%. The estimate cut is much larger than the gap, but the stock was already -23% in a month, gap-down opens tend to bounce, and my gap-down-drift record is -3.6% vs SPY. p~0.52.\n- KMX: EPS 0.76 vs 0.42, comps +13.5%, pre +7%. The last beat (9-29) gapped up and faded -7% the next day. p~0.5.\n- MRNA: +22% pre on Merck's interim 'expansion' bar. News plus momentum, so no short.\n- ACN: beat but FY EPS cut, pre +3.9% and fading.\n- MLKN: guide cut, small cap, 1% round trip.\n- AXSM: CCO exit only erased a prior run-up.\n- GHC: no clear reason for the drop.\n- CLDT/XHR: hotel REIT sector slide.\n- GIS: beat and reaffirm, flat pre.\n- SSNC/MIAX: S&P index-inclusion pops, thin.\n- ALKS/XENE/WOR: day-after gaps.\n- COIN/MSTR: crypto bounce.\n\nCheck next session: the JBL path and whether it holds 275-280; KODK path versus 8.15; the MU AMC reaction and whether the chip rally extends or fades; whether SPY holds 696-705; the LEN bounce; Fed/CPI risks; the S&P rebalance effective 12-18 close (SSNC); the KODK horizon on 12-22.",
+ "feedback": "read_page failed on most URLs this session (gurufocus, yahoo finance, investing.com, sec.gov exhibits for KMX and LEN). Web_search snippets were enough, but a reliable page reader would save budget. A pre-market feed of options-implied earnings moves, or the consensus EPS estimate for the next fiscal year, would help judge estimate-revision trades such as JBL and LEN. The screen only lists the last session's moves, so earnings gaps that happen today (LEN -7%, KMX +7%, ACN +4%) are visible only through the pre-market list and need manual lookup. A line in the digest for today's BMO/AMC earnings reporters with pre-market move and surprise would be useful.",
+ "total_cost": 0.9179712999999999,
+ "seconds": 342,
+ "fill_at": "open"
+}
