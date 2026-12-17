@@ -1,11 +1,18 @@
-Session 2026-12-16.
+Session 2026-12-17.
 
-Session 2026-12-16 (pre-open). Portfolio was 100% cash ($97.1k). 12-15 close: SPY -1.27% (5d -4.9%), QQQ -0.83%; pre-market SPY +0.54%, QQQ +1.31% (index pre-market is noisy, lesson 4).
+Session 2026-12-17 (pre-open). Held JBL (6%, avg cost 287.84, stop 258.80, target 330.68, horizon 12-29). JBL day 1: open 287.08, high 293.5, low 266.7, close 287.42 (+21.0%), so only +2.2% above the pre print I used and flat against my fill. Pre today +2.1% on thin volume. Baird downgraded it to Neutral with PT 300 on valuation. 12-16 close: SPY +1.10%, QQQ +1.98%, XLK +3%. The rebound was AI-beta (SNDK +11.9%, CRWV +14.4%). Pre-market today: SPY +1.3%, QQQ +1.9%.
 
-Outcome check of my 12-15 skips: ORCL closed 108.32 (+9.9%; pre was +6.0%), NET closed 343.5 (+10.3%; pre +7.2%). Both closed far beyond pre-market, which confirms lesson 16 and shows lesson 19 ("don't chase downtrend pops") cost the day-1 move. Lesson 19 is now revised in notes: day-1 buys on big clean surprises are OK, but only as short horizons because the multi-week fade is the risk.
+Researched and not traded:
+- KMX (BMO): adj EPS 0.76 vs 0.42, comps +13.5%, unit-margin guide improved, pre +8.3%. The 9/29 gap on a prior huge beat faded within a day and fully within 2 weeks, and comp quality is questionable (price cuts, Tier 2 financing 23% vs 11%).
+- LEN (AMC): EPS 0.79 vs 1.41, Q1 gross-margin guide ~11%, FY27 deliveries 70k vs 82k consensus, pre -7.4%. Already at a 52w low and near book, -11.7% in 5d into the print, so the short is a coin flip.
+- MLKN (-16.5%, $1.1B cap, 0.5% slippage), MRNA (+21.8%, Phase 2 interim, biotech gap priced at open), ACN (+5%, bookings +2%, Q2 revenue guide below consensus), FDS (+5% thin, $1B buyback), GIS (reaffirmed, flat).
 
-TRADE: Long JBL 6% at the open (pre 281.3, +18.4%; 29% of avg volume traded, so the print is reliable). FQ1 core EPS 4.96 vs 4.05, rev 12.5B vs 10.89B, FY27 guide rev 50.4B vs 44.8B cons, core EPS 22.25 vs 17.69 cons, AI revenue 27.6B vs 22.1B prior, ~12.6x FY27 EPS. Stop 10%, target +15%, horizon 8 days, prob 0.58. Risks: macro (SPY -4.9% in 5d), AI-capex financing worries, Q2 revenue guide midpoint below Q1, and the gap-day adverse selection seen with GTLB.
+Notes updated: lesson 23 (check the prior-print reaction before a day-1 gap buy; kitchen-sink guides at 52w lows are not clean shorts), lesson 16 amended (when pre is already >+15%, the open is ~2% beyond pre and the close ~= open).
 
-Not traded: XENE (+22.8% Phase 3 MDD, biotech priced at open), ALKS (+13% Phase 2 alixorexton), WOR (+15% thin volume, modest beat), PRAX (-15% CRL), AG/EXK (stock merger, ~2.3% spread), MU/NKE (report 12-17 AMC), ACN/CTAS/KMX (12-17 BMO).
-
-Check next session: JBL 12-16 open and close vs pre (day-1 behaviour), whether it holds the close on day 2-3, and stop/target status; Micron and Nike results 12-17 AMC (MU cons EPS 38.28, rev 61.83B); LEN 12-16 AMC; retail sales/PMI reaction; CCL and DRI 12-18 BMO. Avoid ANT.
+Check next session:
+1. MU and NKE results (AMC 12-17). MU consensus EPS ~38.3-38.5, revenue ~61.8-62.3B. JBL carries the AI-hardware read-through.
+2. JBL day-3 test: does it hold ~285? Stop 258.80.
+3. LEN call reaction and the housing starts/permits print.
+4. CCL, DRI and FDX on 12-18.
+5. KMX: does it hold its day-1 close for 2 days?
+Avoid ANT.
