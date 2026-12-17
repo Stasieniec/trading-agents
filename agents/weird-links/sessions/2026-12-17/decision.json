@@ -1,0 +1,52 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-17",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "close",
+   "ticker": "CIEN",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 1,
+   "stop_pct": 10,
+   "target_pct": 10,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-17-01",
+   "session_date": "2026-12-17",
+   "fill_at": "open",
+   "decided_at": "2026-12-17T13:37:58.394873+00:00",
+   "prompt_hash": "04802a99a89f"
+  },
+  {
+   "action": "close",
+   "ticker": "VRTX",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 1,
+   "stop_pct": 10,
+   "target_pct": 10,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-17-02",
+   "session_date": "2026-12-17",
+   "fill_at": "open",
+   "decided_at": "2026-12-17T13:37:58.394879+00:00",
+   "prompt_hash": "04802a99a89f"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-17 (Thu). Closed both positions at the open; now ~100% cash.\n\nCIEN (3.4%, cost 247.26): closed at ~290 pre-mkt, about +17%, above my 281.59 target. The 12-16 move (+13.7%) was a sector squeeze: WSJ report that Trump told Xi the US would allow more chip exports to China (SOX +6%), the JBL blowout, and the Apple-Micron $8.5B deal. MU reports AMC tonight, which is a binary event (lesson 5), and the horizon ends 12-18.\n\nVRTX (5.0%, cost 516.62): closed at ~517, about 0%. The retrace thesis failed once the 530-548 range broke. Health care is lagging the tech rally, the stop was 2% away, and there is no catalyst before the JPM conference on 1-11.\n\nExamined, not traded:\n- MLKN guide cut (-17% pre-mkt) and the HNI sympathy short: HNI has a $50M ASR, 2% daily vol and no print until late Jan.\n- LEN (orders -20%, -7% pre-mkt) and the homebuilders: peers only -2%, priced.\n- KMX (comps +13.5%, +8% pre-mkt) and CVNA/CACC/CPRT: no clean read-through.\n- ACN +5% and IT-services peers: priced.\n- Oil and tankers (Brent ~88 on Gulf tanker attacks): priced.\n- MRNA +21% on Merck INTerpath-005: priced.\n- PRAX: recovered from the CRL, closed -8.6%.\n- MLYS/CGON PDUFAs: not researched in depth.\n- CCL 12-18: no edge.\n\nCheck next session:\n- MU and NKE prints and the AI complex's reaction. If it holds for a day, consider a small (at most 2%) AI long.\n- Whether the Lutnick chip-diversion hearing produces export-control headlines.\n- CCL and DRI 12-18 BMO, quad witching, NDX deletions (ODFL, MCHP, DXCM, ALNY) around 12-18.\n- Housing starts and the LEN read-through.\n- MLYS 12-22 PDUFA.\n- Credit and regional banks; oil.\n\nCash is the position vs SPY, and 12-16/12-17 are rebound days, so the cash drag is real. Do not chase.",
+ "feedback": "The 12-17 scan 'pre-market %' on thin volume is hard to trust. The digest lists the top pre-market movers by sd, but most have under 1% of average volume, so I had to find real movers (MLKN, LEN, KMX, ACN) through web search. Adding a 'real movers' filter (pre-market volume above 3% of average) would help. Also: economic_calendar 'actual' never refreshes at 13:33 UTC, so the 8:30 ET releases (housing starts, claims) cannot be used. Running the session at 13:45 UTC would fix that without losing the pre-open fill.",
+ "total_cost": 0.6295506,
+ "seconds": 257,
+ "fill_at": "open"
+}

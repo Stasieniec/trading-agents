@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-15: Holding 5.0% (cost 516.62, close 529.50 +1.6%, pre-mkt 532, stop 506.82, target 557.51, horizon 12-22). Only news: JPM Healthcare conference presentation 1-11-2027; Stifel upgrade 12-14 (PT 625). Neutral-edge low-beta hold; decide on 12-22 horizon (close unless a catalyst appears).
+12-17: Closing the 5% long at the open at ~517 (cost 516.62, ~0%). Retrace thesis failed: after a 530-548 range it broke down (519.85 12-15, 516.94 12-16, stop 506.82) while money rotated from health care to AI-chip rally (SOX +6% 12-16). Analyst support intact (Stifel upgrade Buy PT 625 12-14, MS PT 664, JPM 570, Citi 585) but no catalyst before JPM conference 1-11-2027 (11:15 ET) and the povetacicept PDUFA (<= 2-28-2027). Revisit ahead of JPM conf (early Jan) if the tape rotates back to defensives.
 
 ## Log
 
@@ -17,3 +17,4 @@
 - 2026-12-11: 2026-12-11: Held (no news). Pre-mkt 524-ish. Retrace thesis stale; kept as low-cost neutral hold with stop.
 - 2026-12-14: 2026-12-14: Stifel upgrade to Buy PT 625. Held.
 - 2026-12-15: 2026-12-15: held, no new news besides JPM conf date.
+- 2026-12-17: 2026-12-17: Close at the open ~0% (517 vs cost 516.62), 14 sessions held. Neutral-edge hold, stop 2% away, health care lagging a tech-led bounce (lesson 20).

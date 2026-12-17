@@ -1,9 +1,28 @@
-Session 2026-12-16.
+Session 2026-12-17.
 
-Session 2026-12-16 (Wed). No trades. Holding CIEN 3.0% (cost 247.26, close 245.79, pre-mkt ~+5% on the JBL AI-hardware rally, stop 217.37, target 281.59, horizon 12-18: decide close/extend that day, consider raising the stop to ~235 if extending) and VRTX 5.0% (cost 516.62, close 519.85, pre-mkt -0.5%, stop 506.82 only 2.5% below, target 557.51, horizon 12-22; neutral-edge hold, lesson 20, close or extend by 12-22). About 92% cash.
+Session 2026-12-17 (Thu). Closed both positions at the open; now ~100% cash.
 
-Context: 12-15 SPY closed -1.27% (5d -4.9%) after a +0.9% pre-mkt ORCL bounce, but QQQ only -0.83%: tech held while financials, industrials, energy and materials fell (rates/credit stress). 12-16 pre-mkt SPY +0.5%, QQQ +1.3%, XLK +1.9%. JBL blowout (rev 12.5B vs 10.9B, FY27 EPS guide 22.25 vs 17.69, AI revenue 27.6B +92%) lifted JBL +18% pre-mkt, FLEX/CLS/SANM/TTMI/CRDO +5-7%, CIEN +5%. UNH 2027 guide in line (EPS >23.50, revenue light), -3.4% pre-mkt, summit commentary unseen.
+CIEN (3.4%, cost 247.26): closed at ~290 pre-mkt, about +17%, above my 281.59 target. The 12-16 move (+13.7%) was a sector squeeze: WSJ report that Trump told Xi the US would allow more chip exports to China (SOX +6%), the JBL blowout, and the Apple-Micron $8.5B deal. MU reports AMC tonight, which is a binary event (lesson 5), and the horizon ends 12-18.
 
-Examined, not traded (all priced or no edge): JBL and the EMS/optical peers, UNH, ALKS (orexin Ph2) and XENE (MDD Ph3), PRAX CRL (FDA says the single-arm EMBOLD study is not adequate; possible short read-through to rare-disease PDUFAs, no name researched), IRDM/RKLB (deal closes ~12-17, delisting risk), AG/EXK (silver M&A, 2% spread), CCL (12-18 print), Nasdaq-100 recon (flows hit the 12-18 close, I only get opens), STM/AMZN (barred by headline).
+VRTX (5.0%, cost 516.62): closed at ~517, about 0%. The retrace thesis failed once the 530-548 range broke. Health care is lagging the tech rally, the stop was 2% away, and there is no catalyst before the JPM conference on 1-11.
 
-Check next session: whether JBL and the AI complex hold after the open (stabilisation test; AI longs at most 2%); LEN reaction (12-16 AMC); retail sales; MU/NKE/ACN/KMX/CORT 12-17; CCL 12-18 BMO and quad witching; CIEN close/extend 12-18; VRTX 12-22; UNH summit follow-through; KRE/credit; oil near 4-month lows.
+Examined, not traded:
+- MLKN guide cut (-17% pre-mkt) and the HNI sympathy short: HNI has a $50M ASR, 2% daily vol and no print until late Jan.
+- LEN (orders -20%, -7% pre-mkt) and the homebuilders: peers only -2%, priced.
+- KMX (comps +13.5%, +8% pre-mkt) and CVNA/CACC/CPRT: no clean read-through.
+- ACN +5% and IT-services peers: priced.
+- Oil and tankers (Brent ~88 on Gulf tanker attacks): priced.
+- MRNA +21% on Merck INTerpath-005: priced.
+- PRAX: recovered from the CRL, closed -8.6%.
+- MLYS/CGON PDUFAs: not researched in depth.
+- CCL 12-18: no edge.
+
+Check next session:
+- MU and NKE prints and the AI complex's reaction. If it holds for a day, consider a small (at most 2%) AI long.
+- Whether the Lutnick chip-diversion hearing produces export-control headlines.
+- CCL and DRI 12-18 BMO, quad witching, NDX deletions (ODFL, MCHP, DXCM, ALNY) around 12-18.
+- Housing starts and the LEN read-through.
+- MLYS 12-22 PDUFA.
+- Credit and regional banks; oil.
+
+Cash is the position vs SPY, and 12-16/12-17 are rebound days, so the cash drag is real. Do not chase.

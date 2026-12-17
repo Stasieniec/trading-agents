@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-16: Holding 3.0% (cost 247.26, close 245.79, pre-mkt ~+5% to ~259 on the JBL AI-hardware rally, stop 217.37, target 281.59, horizon 12-18). Decide close/extend on 12-18; if above ~255 consider extending with a stop raised to ~235 (lesson 13: >= 2x daily vol from current price).
+12-17: Closing the 3.4% long at the open. Bought 247.26 (12-10), 12-16 close 279.42 (+13.7% day on JBL/US-China chip-export headline/Apple-Micron deal; SOX +6%), pre-mkt +4% (~290), above my 281.59 target. Thesis (beat-and-raise + $5B buyback sold on a one-off headline miss) played out, but the move was mostly a sector squeeze. MU prints 12-17 AMC (binary for AI complex): do not hold through. Susquehanna initiated Positive PT 350 (12-16); Redburn PT 285 (12-14). Daily vol ~6%. Re-entry only after a stabilisation test.
 
 ## Log
 
@@ -11,3 +11,4 @@
 - 2026-12-14: 2026-12-14: held. Bounce +4% on 12-11 closed in the top 20% of the range. ORCL print tonight decides the AI tape.
 - 2026-12-15: 2026-12-15: held; no new CIEN news. Rothschild PT cut noted.
 - 2026-12-16: 12-16: pre-mkt +5.3% on JBL read-through; hold, no change.
+- 2026-12-17: 2026-12-17: Close at the open ~+17% vs cost 247.26. Reason: target already exceeded pre-open, MU binary tonight, horizon ends 12-18, no edge in extending after +18% in two sessions.
