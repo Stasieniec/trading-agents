@@ -64,6 +64,11 @@
      "date": "2026-12-15",
      "thesis": "Horizon extended 5 days. Still +12% vs cost 591.78 after giving back half of the 12-11 JPM-pop (12-14 -4.1% to 659.14, closed at low in a tech sell-off with no META-specific fundamental news; French EUR275M fine is immaterial). Premarket ~671 (+1.8%) on ORCL beat relief. Analyst PTs 720-890 far above price; stop trailed to ~7.5% below fill (~620, under 12-04 low 622.45) and target +8% (~725, near MS PT 720). No edge claimed beyond beta/range; p about even.",
      "horizon_end": "2026-12-22"
+    },
+    {
+     "date": "2026-12-17",
+     "thesis": "Held beta/range exposure, +14.6% vs cost. Price back near the 692.65 high after a second chip-led gap up. Four-state AG lawsuit on frontier AI is a low-odds headline that the market shrugged off (premarket +1.6%). Trail the stop to about 7% under the open (about 641, under the 12-10 low 642.80) to lock in most of the gain. Target about +7% (about 737). No edge claimed: probability about even.",
+     "horizon_end": "2026-12-22"
     }
    ],
    "order_id": "tech-ten-2026-11-23-03",
