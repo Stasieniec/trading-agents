@@ -1,28 +1,26 @@
-Session 2026-12-16.
+Session 2026-12-17.
 
-Session 2026-12-16. Market: SPY -1.27% on 12/15 (5d -4.9%), pre-market +0.54%, XLK +1.9% and AI/EMS names +4 to +7%. Yesterday's pre-market bounce faded fully by the close, so a uniform bounce is not a signal.
-
-Holdings were AVAV, S and SHOP. ARGX and CHWY were already stopped out on 12/15 (ARGX -0.7%, CHWY +6.0%).
+Session 2026-12-17. SPY +1.10% on 12/16 (696.15), pre-market +1.28%, XLK +3.0% and +2.5% pre-market, yields rising. AVAV and JBL were stopped out 12/16 (-13.4% and -7.2%). JBL's 7% stop was hit exactly at the day low 266.72, then the stock closed 287.42 (+21%) and is +2.1% pre-market. Rule 31 added: stops on day-0 gap entries need at least 1.5 daily sd or must sit under the gap-day low.
 
 Orders:
-- Bought JBL 3.5% at the open. It gapped +18.5% pre-market on earnings (281.56 vs 237.56, 35% of an average day's volume by 8:17 ET), 44.6% below its 52w high. Peers FLEX, CLS, SANM, TTMI and CRDO were +5 to +7%, so about +12% is stock-specific. Stop 7%, target 15%, horizon 8 days, probability 0.55.
-- SHOP extended: stop trailed from 150 to about 155, target about 192, horizon about 12/30.
-- AVAV held (closed 127.53 at the low of its range after 4 down closes; stop 122.67 sits above the gap-day low 121.05; horizon 12/22).
-- S held (stalled for 8 sessions, closed +4.95% on 12/15, pre-market +1.5%; horizon 12/17).
+- Closed S (stalled 8 sessions between 30 and 34 on baseline volume, horizon expired; pre-market +2.4% only tracks cyber peers +2-3%).
+- Re-entered JBL 3% (day 1, gap held, closed at 0.77 of range). Stop about 9.5% (below the 266.7 gap-day low), target 15%, horizon 10 days, probability 0.53.
+- SHOP held (stop 153.72, horizon 12/31). Volume was 26.8M on a flat close and pre-market is -1.3% against XLK +2.5%. Review at 5 days (12/18).
 
 Skipped:
-- ORCL: +9.9% on 3.3x volume, but pre-market +2.5% is no more than tech, cause unknown, and it would be a third software name.
-- XENE (+20%) and ALKS (+14%): biotech gaps with unknown cause (rule 23).
-- WOR: +16% on 8k shares.
-- AG/EXK: looks like a deal pair, no edge.
-- PRAX: -16%, biotech, unknown cause.
-- Korea: EWY pre-market only +1.1% after the -14.4% crash, ADRs have no prints.
+- MRNA +21.8% pre-market on 70% of an average day, cause unknown (rule 23, check day 2).
+- KMX +8.3% on 3% of avg day (too thin).
+- LEN -7.4% earnings gap-down at a 52w low (gap-down record is 1 for 5).
+- MLKN -16.5% (small cap).
+- ACN +4.6% (IT services sector bounce, CTSH +4%).
+- SSNC, MIAX and PGNY (thin).
+- Tech and AI bounce names (NVDA, SNDK, CRWV, MU).
 
 Next session:
-- S horizon decision (close unless it breaks out on volume).
-- JBL: did the gap hold, and where did it close in range?
-- SHOP above 155?
-- AVAV above 121?
-- Korea ADR recovery.
-- ORCL day 3.
-- XENE and ALKS day 2.
+- JBL holds above 266?
+- SHOP holds above 155 and its volume.
+- MRNA day 2.
+- KMX and LEN gap follow-through.
+- MU earnings reaction (reports after the close 12/17).
+- Korea ADRs.
+- 12/18 is the quad-witching Friday.

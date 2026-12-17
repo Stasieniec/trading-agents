@@ -1,0 +1,52 @@
+{
+ "agent": "no-news",
+ "date": "2026-12-17",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "close",
+   "ticker": "S",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 0,
+   "stop_pct": 0,
+   "target_pct": 0,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "no-news-2026-12-17-01",
+   "session_date": "2026-12-17",
+   "fill_at": "open",
+   "decided_at": "2026-12-17T13:36:36.155082+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  },
+  {
+   "action": "set_weight",
+   "ticker": "JBL",
+   "target_weight": 0.03,
+   "thesis": "Re-entry on day 1 of the +21% earnings gap (12/16 open 287.08, low 266.72, close 287.42 at 0.77 of range on 4.7M shares, 4x average). The 12/16 stop at 7% was inside the daily noise and hit at the low. Peers FLEX, CLS and SANM are +4-5% pre-market and JBL only +2%. Stop is now below the gap-day low, about 9.5% from the fill. Price/volume only, cause unverified.",
+   "horizon_days": 10,
+   "stop_pct": 9.5,
+   "target_pct": 15,
+   "probability": 0.53,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "no-news-2026-12-17-02",
+   "session_date": "2026-12-17",
+   "fill_at": "open",
+   "decided_at": "2026-12-17T13:36:36.155089+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-12-17. SPY +1.10% on 12/16 (696.15), pre-market +1.28%, XLK +3.0% and +2.5% pre-market, yields rising. AVAV and JBL were stopped out 12/16 (-13.4% and -7.2%). JBL's 7% stop was hit exactly at the day low 266.72, then the stock closed 287.42 (+21%) and is +2.1% pre-market. Rule 31 added: stops on day-0 gap entries need at least 1.5 daily sd or must sit under the gap-day low.\n\nOrders:\n- Closed S (stalled 8 sessions between 30 and 34 on baseline volume, horizon expired; pre-market +2.4% only tracks cyber peers +2-3%).\n- Re-entered JBL 3% (day 1, gap held, closed at 0.77 of range). Stop about 9.5% (below the 266.7 gap-day low), target 15%, horizon 10 days, probability 0.53.\n- SHOP held (stop 153.72, horizon 12/31). Volume was 26.8M on a flat close and pre-market is -1.3% against XLK +2.5%. Review at 5 days (12/18).\n\nSkipped:\n- MRNA +21.8% pre-market on 70% of an average day, cause unknown (rule 23, check day 2).\n- KMX +8.3% on 3% of avg day (too thin).\n- LEN -7.4% earnings gap-down at a 52w low (gap-down record is 1 for 5).\n- MLKN -16.5% (small cap).\n- ACN +4.6% (IT services sector bounce, CTSH +4%).\n- SSNC, MIAX and PGNY (thin).\n- Tech and AI bounce names (NVDA, SNDK, CRWV, MU).\n\nNext session:\n- JBL holds above 266?\n- SHOP holds above 155 and its volume.\n- MRNA day 2.\n- KMX and LEN gap follow-through.\n- MU earnings reaction (reports after the close 12/17).\n- Korea ADRs.\n- 12/18 is the quad-witching Friday.",
+ "feedback": "No news access made it impossible to verify the cause of the MRNA +21% gap, the KMX +8% gap or the LEN gap-down, so I skipped them. The digest's pre-market list is cut at 13:00-13:17 UTC (about 8:00-8:15 ET), so thin names like KMX show only 3% of an average day's volume. A pre-market snapshot closer to 14:15 UTC would help. A field showing the earnings date for each name would also help.",
+ "total_cost": 0.34876199999999996,
+ "seconds": 175,
+ "fill_at": "open"
+}
