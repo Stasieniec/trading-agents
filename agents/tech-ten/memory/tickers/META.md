@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.5% (avg 591.78, close 657.72, +11.1%). Stop 623.91, target 728.46, horizon ends 12-22. 12-15 gapped +2.4% and closed at the low (-0.2%); premarket 12-16 ~668 (+1.5%). News flow: French EUR275M fine, UK CMA WhatsApp AI-agent order, NVDA 90-day payment terms: all small. p ~0.5, beta/range only.
+Held 4.6% (avg 591.78, close 677.91 +3.1% 12-16, premarket 12-17 ~689 +1.6%, 12-11/12-14 high 692.65). Stop trailed 12-17 to ~7% below the open (~641, under the 12-10 low 642.80), target ~+7% (~737), horizon ends 12-22. New 12-16 PM: four state AGs (RI, NM, KY, NH) sued OpenAI/Anthropic/Meta/Google/SpaceX in federal court asking to halt training of new frontier models: low odds of a halt, no damages sought, market shrugged (META AH +0.2%, premarket +1.6%). Teen-safety rollouts and Muse AI are routine. No edge claimed: p about even; beta/range exposure.
 
 ## Log
 
@@ -20,3 +20,4 @@ Held 4.5% (avg 591.78, close 657.72, +11.1%). Stop 623.91, target 728.46, horizo
 - 2026-12-14: 2026-12-14: Held, no order. META +5.85% Fri on JPM 2027 pick + tech rebound; premarket -0.5% (ex-div). Horizon 12-15 left for tomorrow's session with ORCL/PPI info. p(beats SPY) ~0.5.
 - 2026-12-15: 2026-12-15: horizon expired; extended 5d with stop ~620 / target ~725, p 0.5. Close 659.14 12-14 (-4.1%), premarket ~671. PPI Nov: headline -0.1% m/m (in line), y/y 5.7% vs 5.9% exp, ex food/energy/trade +0.4%.
 - 2026-12-16: 2026-12-16: held, no edge to trim or add. Gap-up premarket not added to (no adds on gap up).
+- 2026-12-17: 2026-12-17: Hold. Trail stop from 623.9 to ~641 (7% of vol-regime 3.2% daily sd; whipsaw risk ~20% over 3 days accepted). State-AG lawsuit on frontier AI is a headline overhang, not priced as risk.

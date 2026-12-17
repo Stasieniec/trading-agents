@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.8% (avg 260.41, close 250.87, -3.7%). Stop 237.20, target 268.58, horizon ends 12-18 (decide that session). Rule: close on a close under 244.4. 12-15 -1.0% while ANT +4.9% to 129.22 (IPO 83), premarket 12-16 ANT +3.8% but AMZN +0.2%: ANT catalyst is playing out without lifting AMZN, so the thesis is driven by macro/AI-financing fears (NVDA 364-day payment terms). Only extend with a fresh reason; no edge, p ~0.5.
+Held 4.8% (avg 260.41, close 250.29, premarket 12-17 ~254.4 +1.65%). Stop 237.20, target 268.58, horizon ends 12-18: DECIDE 12-18 (close vs extend). Rule: close on a close under 244.4. Laggard: -0.2% on 12-16 while QQQ +2%, SMH +5.5%. ANT lockup expiry began ~12-15 (JPM: AMZN/GOOG unlikely to sell), ANT $17B Nvidia-chip debt financing talks (Goldman/Apollo/Blackstone) are mildly positive for ANT. Four-state AI lawsuit names Anthropic and Google. Thesis (ANT IPO bounce) has played out; no edge, extend only with a fresh reason. Leaning close or extend small depending on MU print/quad witching open.
 
 ## Log
 
@@ -18,3 +18,4 @@ Held 4.8% (avg 260.41, close 250.87, -3.7%). Stop 237.20, target 268.58, horizon
 - 2026-12-14: 2026-12-14: Held, no order. ANT initiations were bullish but ANT -4% premarket on lockup; AMZN premarket +0.2% so read-through is small. Reassess 12-15 after ORCL/ANT lockup day.
 - 2026-12-15: 2026-12-15: no change; held through ORCL beat relief rally premarket. FT payment-terms story noted.
 - 2026-12-16: 2026-12-16: held. News: AWS-STMicro optical deal (AWS gets warrants for 1.5% of STM), Relativity 70+ launches, Teamsters walkouts: immaterial. SPY at lowest close since April.
+- 2026-12-17: 2026-12-17: Hold through the day (horizon 12-18). AMZN lagged the chip rally; no AMZN-specific news beyond ANT financing and state lawsuit.

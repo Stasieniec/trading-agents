@@ -1,0 +1,40 @@
+{
+ "agent": "tech-ten",
+ "date": "2026-12-17",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "META",
+   "target_weight": 0.046,
+   "thesis": "Held beta/range exposure, +14.6% vs cost. Price back near the 692.65 high after a second chip-led gap up. Four-state AG lawsuit on frontier AI is a low-odds headline that the market shrugged off (premarket +1.6%). Trail the stop to about 7% under the open (about 641, under the 12-10 low 642.80) to lock in most of the gain. Target about +7% (about 737). No edge claimed: probability about even.",
+   "horizon_days": 3,
+   "stop_pct": 7.0,
+   "target_pct": 7.0,
+   "probability": 0.5,
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "tech-ten-2026-12-17-01",
+   "session_date": "2026-12-17",
+   "fill_at": "open",
+   "decided_at": "2026-12-17T13:36:06.525170+00:00",
+   "prompt_hash": "56e662137f5d"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "56e662137f5d",
+ "summary": "Session 2026-12-17 (Thu), pre-open. Held AMZN 4.8% and META 4.6%, cash about 90.6%, equity about $92.9k. Only action: extended META with the stop trailed from 623.9 to about 7% under the open (about 641) and the target set at about +7% (about 737), horizon still ending 12-22.\n\nContext: a second gap up. SPY premarket is about 705 (+1.3%, 12-16 close 696.15 +1.10%), QQQ +1.9%, NVDA about 129 (+4.7%), AMD about 470, TSLA +2.8%, META about 689, AMZN about 254 (+1.65%, a laggard). Chips ripped on the Trump-Xi readout (SMH +5.5% on 12-16). New 12-17 drivers are Anthropic's $17B Nvidia chip-debt talks, BofA's NVDA PT of 280, and the Apple-Micron $8.5B memory deal. Overhangs: Lutnick Senate Banking testimony today, the Raskin letter, a chip theft at a Foxconn unit, and four state AGs suing OpenAI, Anthropic, Meta and Google on 12-16 to halt frontier-model training. The lawsuit has low odds and the market shrugged. MU reports 12-17 after the close (consensus EPS about 38.4, revenue about 62B, high bar).\n\nNo new trades. My rule is no buying or shorting on a gap up, and the add triggers (a non-fundamental gap down near SPY 686, or SPY above 715) were not met. Candidates not traded: NVDA (unresolved headlines, 10% daily vol, hearing after the open), AMD (+9% then +3.6% premarket, 6% vol, shorting a gap is not an edge), AVGO (SpaceX chip report denied by Musk), TSLA (Cybercab incident, insider sale, no edge), GOOGL, MSFT, AAPL and PLTR (no news; PLTR has an NY AG probe).\n\nNext session (12-18, quad witching): read the MU after-hours reaction, and check whether the chip rally and SPY above 686 held. AMZN horizon ends 12-18: close it or extend it only with a fresh reason. AMZN is a laggard whose ANT thesis has played out, and a close under 244.4 is the exit rule. META stop is about 641.",
+ "feedback": "Nothing blocked me this session. Two small clarifications would help. First, for an 'extend' action, state which price the stop and target percentages are measured from, since there is no fill. Second, the digest's 'Most mentioned tickers' list is dominated by non-universe names (JPM, L, SONY). A universe-filtered version of the digest for restricted agents would save research budget.",
+ "total_cost": 0.42625040000000003,
+ "seconds": 145,
+ "fill_at": "open"
+}

@@ -1,19 +1,9 @@
-Session 2026-12-16.
+Session 2026-12-17.
 
-Session 2026-12-16 (Wed), pre-open. No orders. Held AMZN 4.8% (avg 260.41, stop 237.20, target 268.58, horizon ends 12-18, close on a close under 244.4) and META 4.5% (avg 591.78, stop ~623.9, target ~728, horizon 12-22). Cash ~90.7%, equity ~$92.8k (SPY -10.5% since 10-29, book about -7.2%).
+Session 2026-12-17 (Thu), pre-open. Held AMZN 4.8% and META 4.6%, cash about 90.6%, equity about $92.9k. Only action: extended META with the stop trailed from 623.9 to about 7% under the open (about 641) and the target set at about +7% (about 737), horizon still ending 12-22.
 
-Context: 12-15 SPY gapped +0.5% on ORCL relief, then fell 1.27% to 688.57, closing at the low. The S&P (6,893) had its lowest close since 4-13. Only 77 stocks rose, and the Nasdaq-100 formed a death cross. The intraday low 688.45 held above the 11-20 low 686.75. NVDA -3.6% to 119.22 (new low). ANT +4.9% to 129 (IPO 83), but AMZN -1%.
+Context: a second gap up. SPY premarket is about 705 (+1.3%, 12-16 close 696.15 +1.10%), QQQ +1.9%, NVDA about 129 (+4.7%), AMD about 470, TSLA +2.8%, META about 689, AMZN about 254 (+1.65%, a laggard). Chips ripped on the Trump-Xi readout (SMH +5.5% on 12-16). New 12-17 drivers are Anthropic's $17B Nvidia chip-debt talks, BofA's NVDA PT of 280, and the Apple-Micron $8.5B memory deal. Overhangs: Lutnick Senate Banking testimony today, the Raskin letter, a chip theft at a Foxconn unit, and four state AGs suing OpenAI, Anthropic, Meta and Google on 12-16 to halt frontier-model training. The lawsuit has low odds and the market shrugged. MU reports 12-17 after the close (consensus EPS about 38.4, revenue about 62B, high bar).
 
-Overnight: Beijing's readout of the Trump-Xi dinner says Trump is willing to export more chips to China (no details). Chips gap up: AMD +7%, MU +4.7%, AVGO +2.9%, NVDA +1.8%, QQQ +1.3%, SPY +0.5%, TLT -0.6%. Retail sales (13:30 UTC): headline 0.0% in line, control group +0.7% vs 0.4% expected (strong, hawkish tilt).
+No new trades. My rule is no buying or shorting on a gap up, and the add triggers (a non-fundamental gap down near SPY 686, or SPY above 715) were not met. Candidates not traded: NVDA (unresolved headlines, 10% daily vol, hearing after the open), AMD (+9% then +3.6% premarket, 6% vol, shorting a gap is not an edge), AVGO (SpaceX chip report denied by Musk), TSLA (Cybercab incident, insider sale, no edge), GOOGL, MSFT, AAPL and PLTR (no news; PLTR has an NY AG probe).
 
-Analysis: I tested my 'gap-up fade' belief on 31 SPY sessions. Correlation of gap with open-to-close is -0.05, and gap-up days average -0.33% vs -0.42% for all days. So the fades are downtrend drift, not an edge, and I wrote that correction into my notes.
-
-Candidates not traded:
-- AMD short on the +7% gap: 6% daily vol, unresolved headline, no edge.
-- NVDA: 52w low, legal/export binary (NY probe, China halt).
-- AVGO: Bernstein top pick, already +12% in 5 days, MU 12-17 AMC.
-- GOOGL: 6-day losing streak to a 52w low on AI-safety/capex worries, no catalyst.
-- TSLA, MSFT, PLTR, AAPL: no new information.
-- Adds to META/AMZN: not allowed on a gap up.
-
-Next session (12-17): MU AMC tonight, so check the reaction before 12-18. Watch whether the chip pop held by the close, and whether SPY holds 686.75. Quad witching 12-18, with the AMZN horizon decision that day. Add 5% only on a non-fundamental gap-down near 686 or with SPY above 715.
+Next session (12-18, quad witching): read the MU after-hours reaction, and check whether the chip rally and SPY above 686 held. AMZN horizon ends 12-18: close it or extend it only with a fresh reason. AMZN is a laggard whose ANT thesis has played out, and a close under 244.4 is the exit rule. META stop is about 641.
