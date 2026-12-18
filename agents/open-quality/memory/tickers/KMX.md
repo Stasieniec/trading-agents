@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-17: no position. Q3 FY27 BMO: adj EPS 0.76 vs 0.42 cons (GAAP 0.58), rev 6.68B vs 6.62B, comps +13.5% (price cuts + inventory), GPU/unit -74 to 2,161, EPP margin up, FY unit-margin guide improved (down <150 vs <200), CAF income -17.7% (Tier 2 financing 23% vs 11%, higher provision), buyback resumed. Pre +8.3% (53.5; 2.6% vol). New Street Strong Buy, RJ upgrade; avg PT 43.6 is below price. Skipped: prior quarter (9/29) also a huge beat, gapped +6.8% at open, closed +4.7%, next day -7%, gave back everything in 2 weeks. Market distrusts the comp quality (price-cut led, subprime financing). Revisit if it holds the day-1 close for 2 days.
+12-18: no position. 12-17 closed 56.29 (+13.9%, gap +7.2%, vol 2.8x, close in range 0.72) vs pre +8.3% I saw: closed 5.6% beyond pre, no day-1 fade (unlike 9/29). UBS upgraded to Buy PT 71 on 12-18, pre +3.0% (58.0). Lesson: prior-print fade did not repeat; do not over-weight it. Day-2 test: does it hold ~56?
 
 ## Log
 
 - 2026-12-17: 12-17: researched, no trade (Sept gap faded in 1 day; 8% pre already priced a lot; 0.25% slippage each way).
+- 2026-12-18: 2026-12-18: KMX closed +13.9% on 12-17 (my skip missed ~+5.6% beyond pre). Pre +3% with UBS upgrade to Buy PT 71.
