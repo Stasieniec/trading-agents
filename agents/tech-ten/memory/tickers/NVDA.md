@@ -2,7 +2,7 @@
 
 ## Current view
 
-Not held. 12-16 close 123.28 (+3.4%), premarket 12-17 ~129 (+4.7%, 15M shares). Drivers: Trump-Xi chips readout (12-16), Anthropic $17B chip-debt talks (first deal in NVDA's $500B financing platform, NVDA may backstop 25%), BofA PT 280, Bernstein 'single-digit fwd PE'. Overhangs: Lutnick Senate Banking testimony 12-17 (export-control enforcement/smuggling), Raskin letter to DOJ/FBI, NY AG probe, Ingrasys/Foxconn chip theft report, 10-Q weaknesses. MU AMC 12-17 (EPS ~38.4, rev ~62B vs guide 61.5B, stock +262% from low). No edge: binary headline stock with 10% daily vol.
+Not held. 12-17 close 137.77 (+11.75%, SOX +8.7% over two days, best since Nov 2002); premarket 12-18 ~135.7 (-1.5%) after MU sell-the-news (MU -6% AH on 68B guide, slower growth). Overhangs: DOJ seeks to question a Commerce official in the Nvidia-China probe (12-18), Lutnick Senate testimony timeline on Megaspeed (12-17), Foxconn-unit chip theft. New: Bloomberg 12-17 Nvidia proposes keeping first ~$5/GPU-hr and owning servers outside the US for Vera Rubin 200. Anthropic $17B chip debt. Still -43% from the 52w high. No edge: do not short headline pops, do not chase.
 
 ## Log
 
@@ -20,3 +20,4 @@ Not held. 12-16 close 123.28 (+3.4%), premarket 12-17 ~129 (+4.7%, 15M shares). 
 - 2026-12-15: 2026-12-15: reviewed, no trade (FT payment-terms story is AI-financing fault line but premarket +0.7%).
 - 2026-12-16: 2026-12-16: Beijing readout of Trump-Xi Doral dinner: Trump willing to export more chips. NVDA only +1.8% premarket vs AMD +7%, MU +4.7%: market doubts it (halt, NY probe). Not traded.
 - 2026-12-17: 2026-12-17: Looked, no trade. Gap +4.7% on unresolved headlines; hearing at ~10:00 ET cannot be reacted to at the open.
+- 2026-12-18: 2026-12-18: no trade. Squeeze regime after SOX two-day +8.7%; premarket -1.5% on MU.

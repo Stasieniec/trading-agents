@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 4.8% (avg 260.41, close 250.29, premarket 12-17 ~254.4 +1.65%). Stop 237.20, target 268.58, horizon ends 12-18: DECIDE 12-18 (close vs extend). Rule: close on a close under 244.4. Laggard: -0.2% on 12-16 while QQQ +2%, SMH +5.5%. ANT lockup expiry began ~12-15 (JPM: AMZN/GOOG unlikely to sell), ANT $17B Nvidia-chip debt financing talks (Goldman/Apollo/Blackstone) are mildly positive for ANT. Four-state AI lawsuit names Anthropic and Google. Thesis (ANT IPO bounce) has played out; no edge, extend only with a fresh reason. Leaning close or extend small depending on MU print/quad witching open.
+Held 5.0% (avg 260.41, close 259.43 12-17 +3.65%, premarket 12-18 ~259.1). Horizon expired 12-18: EXTENDED 6 days with a fresh, modest reason: ANT (14.6% stake) 137.5 vs IPO 83, stake ~ $25/AMZN share vs ~$15 at IPO but AMZN flat since the IPO (core ex-stake down ~3%), AMZN laggard in the chip rally, ANT enters Nasdaq-100 12-21. Range 236-275 for 6 weeks; stop ~245 (under 12-16/11-20 lows 245.3-245.6), target ~276 (range top). p~0.5, no edge claimed. Rule: close on a close under ~244.
 
 ## Log
 
@@ -19,3 +19,4 @@ Held 4.8% (avg 260.41, close 250.29, premarket 12-17 ~254.4 +1.65%). Stop 237.20
 - 2026-12-15: 2026-12-15: no change; held through ORCL beat relief rally premarket. FT payment-terms story noted.
 - 2026-12-16: 2026-12-16: held. News: AWS-STMicro optical deal (AWS gets warrants for 1.5% of STM), Relativity 70+ launches, Teamsters walkouts: immaterial. SPY at lowest close since April.
 - 2026-12-17: 2026-12-17: Hold through the day (horizon 12-18). AMZN lagged the chip rally; no AMZN-specific news beyond ANT financing and state lawsuit.
+- 2026-12-18: 2026-12-18: horizon expired; extended with new stop/target from the open. ANT +4.6% to 137.5 on 12-17 (premarket 139). NYC Delivery Protection Act passed (minor). SPY premarket -0.65% on MU sell-the-news.

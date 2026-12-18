@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 4.6% (avg 591.78, close 677.91 +3.1% 12-16, premarket 12-17 ~689 +1.6%, 12-11/12-14 high 692.65). Stop trailed 12-17 to ~7% below the open (~641, under the 12-10 low 642.80), target ~+7% (~737), horizon ends 12-22. New 12-16 PM: four state AGs (RI, NM, KY, NH) sued OpenAI/Anthropic/Meta/Google/SpaceX in federal court asking to halt training of new frontier models: low odds of a halt, no damages sought, market shrugged (META AH +0.2%, premarket +1.6%). Teen-safety rollouts and Muse AI are routine. No edge claimed: p about even; beta/range exposure.
+Held 4.7% (avg 591.78, close 703.80 12-17 +3.8%, new high above 692.65, premarket 12-18 ~706). Stop 643.65 / target 740.55 unchanged, horizon ends 12-22 (Mon): decide then. News: UK High Court dismissed Meta's Ofcom penalty challenge (minor), Muse enterprise 1H27, AI token budgets for staff (cost control). No edge: p~0.5.
 
 ## Log
 
-- 2026-11-17: 2026-11-17: Held through NVDA earnings.
 - 2026-11-23: 2026-11-23: Starter long 4% in capitulation bounce.
 - 2026-11-24: 2026-11-24: Held. Analyst PT cuts but still ~30% above price.
 - 2026-11-27: 2026-11-27: Held. P&L ~+6% at premarket; no news driver beyond AI dip-buy. No add at gap-up.
@@ -21,3 +20,4 @@ Held 4.6% (avg 591.78, close 677.91 +3.1% 12-16, premarket 12-17 ~689 +1.6%, 12-
 - 2026-12-15: 2026-12-15: horizon expired; extended 5d with stop ~620 / target ~725, p 0.5. Close 659.14 12-14 (-4.1%), premarket ~671. PPI Nov: headline -0.1% m/m (in line), y/y 5.7% vs 5.9% exp, ex food/energy/trade +0.4%.
 - 2026-12-16: 2026-12-16: held, no edge to trim or add. Gap-up premarket not added to (no adds on gap up).
 - 2026-12-17: 2026-12-17: Hold. Trail stop from 623.9 to ~641 (7% of vol-regime 3.2% daily sd; whipsaw risk ~20% over 3 days accepted). State-AG lawsuit on frontier AI is a headline overhang, not priced as risk.
+- 2026-12-18: 2026-12-18: held, no order. SPY +3.3% / QQQ +4.45% on 12-17; META +3.8%. Considered trailing the stop to ~665 but with 3.2% daily vol a 5.5% stop has ~40% touch odds over 3 days; left at 643.65.
