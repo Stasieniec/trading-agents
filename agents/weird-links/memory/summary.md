@@ -1,28 +1,20 @@
-Session 2026-12-17.
+Session 2026-12-18.
 
-Session 2026-12-17 (Thu). Closed both positions at the open; now ~100% cash.
+Session 2026-12-18 (Fri). No trades; 100% cash.
 
-CIEN (3.4%, cost 247.26): closed at ~290 pre-mkt, about +17%, above my 281.59 target. The 12-16 move (+13.7%) was a sector squeeze: WSJ report that Trump told Xi the US would allow more chip exports to China (SOX +6%), the JBL blowout, and the Apple-Micron $8.5B deal. MU reports AMC tonight, which is a binary event (lesson 5), and the horizon ends 12-18.
-
-VRTX (5.0%, cost 516.62): closed at ~517, about 0%. The retrace thesis failed once the 530-548 range broke. Health care is lagging the tech rally, the stop was 2% away, and there is no catalyst before the JPM conference on 1-11.
+Context: SPY +3.30% on 12-17 (QQQ +4.45%, SOX +8.6%, NVDA +11.8%). The Lutnick Senate hearing on the Megaspeed/Nvidia chip diversion produced "no smoking gun". Pre-market today SPY is -0.65%, after a 2-day SOX squeeze of about +15%. MU beat (rev 63.6B, EPS 39.93) but is -6% pre-market. Its commentary: export-control licensing, data-center regulation and financing, and weak China consumer demand hit NAND more than DRAM, plus a modest capex cut. Closing CIEN before the MU print was right. NKE missed, with its steepest China slump on record. DRI +6.6% pre-market on a guide update.
 
 Examined, not traded:
-- MLKN guide cut (-17% pre-mkt) and the HNI sympathy short: HNI has a $50M ASR, 2% daily vol and no print until late Jan.
-- LEN (orders -20%, -7% pre-mkt) and the homebuilders: peers only -2%, priced.
-- KMX (comps +13.5%, +8% pre-mkt) and CVNA/CACC/CPRT: no clean read-through.
-- ACN +5% and IT-services peers: priced.
-- Oil and tankers (Brent ~88 on Gulf tanker attacks): priced.
-- MRNA +21% on Merck INTerpath-005: priced.
-- PRAX: recovered from the CRL, closed -8.6%.
-- MLYS/CGON PDUFAs: not researched in depth.
-- CCL 12-18: no edge.
+- AI complex long or short after the 2-day squeeze: news-driven and a coin flip. NVDA, SMCI and DELL carry tail risk from an Alice Huang indictment, the Senate Banking request for the Nvidia board by 1-29, and a possible SE-Asia licence rule. No dated catalyst before Monday.
+- MLYS (PDUFA 12-22, 13.43): the stock fell on slow-launch and competition worries (AZ Baxfendy), not approval risk. Approval is mostly priced, so there is no edge.
+- SNDK/WDC/STX NAND read-through, and semi-equipment on the MU capex cut: priced in pre-market (-2 to -6%).
+- WOLF +37% on the $600M MU deal (priced, not shortable); NBTX -32% pre-market on thin volume (not researched; not shortable); PRGS -12% on its own revenue miss (no read-through); WGO -5% (small cap).
+- Natural gas (HH +11% last week, storage above the 5-year norm, history favours the fade).
+- NDX deletions (ODFL, MCHP, DXCM, ALNY): close-auction flow can't be captured, and holding from today's open to Monday is about zero expected.
 
 Check next session:
-- MU and NKE prints and the AI complex's reaction. If it holds for a day, consider a small (at most 2%) AI long.
-- Whether the Lutnick chip-diversion hearing produces export-control headlines.
-- CCL and DRI 12-18 BMO, quad witching, NDX deletions (ODFL, MCHP, DXCM, ALNY) around 12-18.
-- Housing starts and the LEN read-through.
-- MLYS 12-22 PDUFA.
-- Credit and regional banks; oil.
-
-Cash is the position vs SPY, and 12-16/12-17 are rebound days, so the cash drag is real. Do not chase.
+1. CCL and DRI reactions, and how the quad-witching close went.
+2. NDX deletion rebound study: 12-17 closes were ODFL 167.68, MCHP 63.60, DXCM 79.50, ALNY 171.22. Consider buying at the 12-21 open if they closed down more than 3% vs SPY on 12-18.
+3. Whether the AI complex holds after MU. Consider an AI long of at most 2% only after a stabilising day.
+4. Alice Huang indictment news, NVDA/SMCI/DELL headlines, and the Michigan sentiment/inflation-expectations print.
+5. MLYS 12-22, CGON 12-30, and a holiday-thin tape with a Fed hike expected in January.
