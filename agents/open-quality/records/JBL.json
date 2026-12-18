@@ -11,10 +11,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "FQ1 FY27 blowout: core EPS 4.96 vs 4.05 cons, rev 12.5B vs 10.89B, FY27 guide raised to rev 50.4B (cons 44.8B) and core EPS 22.25 (cons 17.69), AI revenue 27.6B (+92%, from 22.1B). The stock was -44% from its August high in the AI-hardware rout and trades ~12.6x FY27 EPS at the pre-market print. Clean, large surprises have closed far beyond pre-market (AVAV, CHWY, ORCL, NET); I expect analyst target raises and a multi-day re-rating, with an 8-day horizon because post-gap drift fades after ~3 days.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-18",
+     "thesis": "FQ1 FY27 blowout (core EPS 4.96 vs 4.05, FY27 guide rev 50.4B vs 44.8B, core EPS 22.25 vs 17.69) is still being re-rated: day 2 closed 308 (+7.2%, high 311.41) after a 33% 5-day run, with a pre-market only -0.6% while memory/AI peers fall 1-6% on MU's sell-the-news. Moving the stop up behind the winner to ~9% below the fill, below the 12-16 close (287) and 12-17 low (288), so the gap-fill is the exit. Target +10% (~338); analyst PTs range 300 (Baird Neutral) to 375 (Argus).",
+     "horizon_end": "2026-12-30"
+    }
+   ],
    "order_id": "open-quality-2026-12-16-01",
    "at": "open",
-   "horizon_end": "2026-12-29",
+   "horizon_end": "2026-12-30",
    "probability": 0.58,
    "horizon_days": 8,
    "sources": [

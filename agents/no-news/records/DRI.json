@@ -1,0 +1,28 @@
+{
+ "ticker": "DRI",
+ "trades": [
+  {
+   "ticker": "DRI",
+   "side": "long",
+   "opened": "2026-12-18",
+   "bought_value": 5038.135115023313,
+   "sold_value": 0.0,
+   "entry_qty": 20.492251997110472,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings-morning gap up of about 6.6-7.2% (4.2 sd) to the 52-week high zone in a $26B low-volatility restaurant stock while MCD, EAT and CMG are flat or down, so it is stock-specific. The stock had slid from 246.8 to 227 into the print. Gap-up drift in real-cap names has mostly worked (rule 2). Stop is 5%, about 3 daily sd and below the gap-fill area. Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-18-01",
+   "at": "open",
+   "horizon_end": "2026-12-31",
+   "probability": 0.54,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 5.0,
+   "target_pct": 9.0,
+   "closed": null,
+   "open_qty": 20.492251997110472
+  }
+ ]
+}

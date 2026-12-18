@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Jabil's FQ1 (reported before the open 12-16) was a very large beat: revenue $12.5B vs $10.89B consensus, adjusted EPS $4.96 vs $4.05. The FY27 guide was raised to $50.4B revenue (consensus $44.8B) and $22.25 core EPS (consensus $17.69, a 26% revision). The stock was 44.6% below its high and about 10.7x the new EPS guide before the gap. At about +18% pre-market it is ~12.6x. The forward-earnings revision is larger than the gap, so analyst price-target hikes and post-earnings drift should follow.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-18",
+     "thesis": "Jabil's FQ1 beat and the FY27 guide (EPS 22.25 vs 17.69 consensus, revenue 50.4B vs 44.8B) are an estimate revision larger than the gap. BofA lifted FY27 EPS to 22.50 with a 440 PT, against a consensus PT near 405 and a price near 306. The stock is up about 7% from the fill. AI hardware is selling off pre-market after Micron, so I moved the stop up to hold about half the post-earnings gap.",
+     "horizon_end": "2026-12-31"
+    }
+   ],
    "order_id": "pattern-hunter-2026-12-16-01",
    "at": "open",
    "horizon_end": "2026-12-31",
