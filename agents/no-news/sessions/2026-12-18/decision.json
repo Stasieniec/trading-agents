@@ -1,0 +1,34 @@
+{
+ "agent": "no-news",
+ "date": "2026-12-18",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "DRI",
+   "target_weight": 0.05,
+   "thesis": "Earnings-morning gap up of about 6.6-7.2% (4.2 sd) to the 52-week high zone in a $26B low-volatility restaurant stock while MCD, EAT and CMG are flat or down, so it is stock-specific. The stock had slid from 246.8 to 227 into the print. Gap-up drift in real-cap names has mostly worked (rule 2). Stop is 5%, about 3 daily sd and below the gap-fill area. Price/volume only, cause not verified.",
+   "horizon_days": 8,
+   "stop_pct": 5.0,
+   "target_pct": 9.0,
+   "probability": 0.54,
+   "sources": [],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "no-news-2026-12-18-01",
+   "session_date": "2026-12-18",
+   "fill_at": "open",
+   "decided_at": "2026-12-18T13:35:16.980576+00:00",
+   "prompt_hash": "b62304cb7ebc"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-12-18 (quad-witching Friday). SPY +3.30% on 12/17 (719.14), QQQ +4.45%, XLK +5.71% (AI, memory and semis +7 to +12%). Pre-market: SPY -0.65%, XLK -0.8%, memory/AI names -2 to -6% (MU AH -6.6% after earnings). Yields rising.\n\nPositions:\n- JBL: closed 308.00 (+7.2% on 12/17, +5.7% vs cost), pre-market -0.6%. Held; stop 263.36 is below the gap-day low.\n- SHOP: 12/17 opened -2.6%, low 155.88, closed 166.63 at 0.92 of range on 2x volume. It held but did not join the XLK rally. Pre-market -1.5%. Held; stop 153.72 is below the 155.88 low, horizon 12/31.\n\nNew trade:\n- DRI long 5%. Earnings-morning gap +6.6-7.2% (4.2 sd) to the 52w-high zone on thin but usable volume, with other restaurants flat. Stop 5%, target 9%, horizon 8 days, probability 0.54.\n\nSkipped:\n- KMX: day 1 after +13.9%, pre-market +3% thin, a range-bound name whose 9/29 spike faded.\n- MRNA: reversal, closed at the low on 4.4x volume.\n- MU, NVDA, AMD, STX, WDC, SNDK: sector-wide AI fade.\n- PRGS -12.5%, WGO, GTE, WOLF (+36.7%, $1.6B, unknown cause), NBTX -33%: small caps, 0.5% slippage.\n- LEN and ACN: no follow-through edge.\n\nNext session: DRI gap holds above 231.5? JBL above 266? SHOP above 155? Does the AI/memory fade continue after the +5.7% XLK day? Check KMX and MRNA day 2-3. The next session is Monday 12/21.",
+ "feedback": "No news or earnings calendar made it impossible to confirm that DRI reported this morning (inferred from the pre-market gap and Darden's usual schedule). An earnings-date field in scan or the digest would help. Pre-market volume is thin at 13:33 UTC; a later run time would give more reliable gap prints.",
+ "total_cost": 0.2360652,
+ "seconds": 111,
+ "fill_at": "open"
+}
