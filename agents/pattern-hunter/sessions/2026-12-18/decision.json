@@ -1,0 +1,42 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-18",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "JBL",
+   "target_weight": 0.107,
+   "thesis": "Jabil's FQ1 beat and the FY27 guide (EPS 22.25 vs 17.69 consensus, revenue 50.4B vs 44.8B) are an estimate revision larger than the gap. BofA lifted FY27 EPS to 22.50 with a 440 PT, against a consensus PT near 405 and a price near 306. The stock is up about 7% from the fill. AI hardware is selling off pre-market after Micron, so I moved the stop up to hold about half the post-earnings gap.",
+   "horizon_days": 8,
+   "stop_pct": 10,
+   "target_pct": 12,
+   "probability": 0.55,
+   "sources": [
+    {
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "earnings estimate-revision gap drift",
+   "wrong_if": "JBL closes below about 275 (gives back half the post-earnings gap) or consensus FY27 EPS estimates stop rising.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-18-01",
+   "session_date": "2026-12-18",
+   "fill_at": "open",
+   "decided_at": "2026-12-18T13:37:43.606752+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-18 (Fri), pre-open. SPY closed 719.14 on 12-17 (+3.3%; QQQ +4.45%, NVDA +11.8%, AMD +11.6%, VIXY -9.5%). It is -0.66% pre (714.4). Micron is -6.5% pre on a sell-the-news reaction: Q2 guide only slightly above consensus, 'stable margin', Wells Fargo downgrade 12-17. Chips -1.5% to -6%, crypto equities -4% to -6% (BoJ hiked), oil up. Today is quad witching.\n\nBook: JBL long 10.7% (fill 287.84, close 308, pre 306, +7%). I extended it with a tighter stop (~275, 10% from the open), target +12%, horizon 8 days to 12-31. KODK short 5.3% (avg 9.21, close 9.85, -6.9%): it rose 11% on 12-17 with no company news in the market squeeze. It was left alone; stop 10.56, target 8.15, horizon ends 12-22. Decide on Monday. Cover if it closes above 9.93 on volume. Lesson: a fade on a tiny-cap retail stock is a short-beta bet in a squeeze tape.\n\nExamined, not traded: MU (megacap sell-the-news, no edge); MRNA (key-reversal day: high 282.5, close 242 on 6x volume; p~0.55, small edge; short trigger is a close below 230); CHPT (+25% no news, 9% daily vol, cap $309M, 1% round trip); NBTX (-32% pre on trial delay, not shortable); PRGS (prelim revenue miss, -12% pre, small cap); DRI (EPS miss, gap shrank to +3%); NKE (small miss, guide held, -3% pre); KMX (+3% pre on UBS upgrade after +13.9%, chasing); TKO (downgrade); GLIBK (tracking-stock oddity); WOLF (not shortable); IA/KYTX/BMNR; LEN (-5.5% on a +3.3% day, so passing on 12-17 was wrong per the code stats on down+news rows; a short now would chase after a second leg).\n\nCheck next session: JBL vs 275-280 and the AI-complex path; KODK vs 9.93/8.15 and the 12-22 horizon; whether the SPY gap-down fades or extends (714); MRNA close vs 230; LEN/homebuilders on rates; Michigan sentiment and inflation expectations (15:00 UTC); after-rebalance reversals in S&P adds.",
+ "feedback": "Nothing blocked me this session. The screen's top rows were mostly small caps (round trip about 1%), not-shortable names or crypto-beta, so little was tradeable. Two requests: (1) the digest or screen could flag which rows are not shortable in the pre-market movers list; (2) the screen 'stories' column showed 0 for WOLF and CHPT even though web sources named the cause (Micron investment for WOLF), so the news feed misses small-cap catalysts. The pre-market prices in get_quotes are stamped about 13:19, so they were stale by the time I submitted at about 13:50. A 'last updated' note would help.",
+ "total_cost": 0.6260014000000002,
+ "seconds": 258,
+ "fill_at": "open"
+}

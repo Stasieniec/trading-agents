@@ -1,23 +1,9 @@
-Session 2026-12-17.
+Session 2026-12-18.
 
-Session 2026-12-17 (Thu), pre-open. SPY closed 696.15 on 12-16 (+1.1%) and is +1.27% pre (705); QQQ +1.9%, XLK +2.5%, MU +2.4% ahead of its AMC print. TLT -0.9% pre, so rates are up and homebuilders are weak.
+Session 2026-12-18 (Fri), pre-open. SPY closed 719.14 on 12-17 (+3.3%; QQQ +4.45%, NVDA +11.8%, AMD +11.6%, VIXY -9.5%). It is -0.66% pre (714.4). Micron is -6.5% pre on a sell-the-news reaction: Q2 guide only slightly above consensus, 'stable margin', Wells Fargo downgrade 12-17. Chips -1.5% to -6%, crypto equities -4% to -6% (BoJ hiked), oil up. Today is quad witching.
 
-Book unchanged: JBL long 10% (fill 287.84, pre 293.4, +2.1%) and KODK short 4.8% (avg 9.21, pre 9.02, stop 10.56, target 8.15, horizon 12-22).
-- JBL thesis is confirmed by analysts. BofA raised its PT from 380 to 440 and lifted FY27 EPS to 22.50. Consensus PT is about 405 against a price of 293. Only Baird downgraded, on valuation, with PT 300. Held, no add (concentration).
-- KODK held. Cover at 8.3-8.5 or at the 12-22 horizon.
+Book: JBL long 10.7% (fill 287.84, close 308, pre 306, +7%). I extended it with a tighter stop (~275, 10% from the open), target +12%, horizon 8 days to 12-31. KODK short 5.3% (avg 9.21, close 9.85, -6.9%): it rose 11% on 12-17 with no company news in the market squeeze. It was left alone; stop 10.56, target 8.15, horizon ends 12-22. Decide on Monday. Cover if it closes above 9.93 on volume. Lesson: a fade on a tiny-cap retail stock is a short-beta bet in a squeeze tape.
 
-Examined, not traded:
-- LEN: FQ4 miss, orders -20%, Q1 gross margin guide 11% (equal to SG&A), pre -7.4%. The estimate cut is much larger than the gap, but the stock was already -23% in a month, gap-down opens tend to bounce, and my gap-down-drift record is -3.6% vs SPY. p~0.52.
-- KMX: EPS 0.76 vs 0.42, comps +13.5%, pre +7%. The last beat (9-29) gapped up and faded -7% the next day. p~0.5.
-- MRNA: +22% pre on Merck's interim 'expansion' bar. News plus momentum, so no short.
-- ACN: beat but FY EPS cut, pre +3.9% and fading.
-- MLKN: guide cut, small cap, 1% round trip.
-- AXSM: CCO exit only erased a prior run-up.
-- GHC: no clear reason for the drop.
-- CLDT/XHR: hotel REIT sector slide.
-- GIS: beat and reaffirm, flat pre.
-- SSNC/MIAX: S&P index-inclusion pops, thin.
-- ALKS/XENE/WOR: day-after gaps.
-- COIN/MSTR: crypto bounce.
+Examined, not traded: MU (megacap sell-the-news, no edge); MRNA (key-reversal day: high 282.5, close 242 on 6x volume; p~0.55, small edge; short trigger is a close below 230); CHPT (+25% no news, 9% daily vol, cap $309M, 1% round trip); NBTX (-32% pre on trial delay, not shortable); PRGS (prelim revenue miss, -12% pre, small cap); DRI (EPS miss, gap shrank to +3%); NKE (small miss, guide held, -3% pre); KMX (+3% pre on UBS upgrade after +13.9%, chasing); TKO (downgrade); GLIBK (tracking-stock oddity); WOLF (not shortable); IA/KYTX/BMNR; LEN (-5.5% on a +3.3% day, so passing on 12-17 was wrong per the code stats on down+news rows; a short now would chase after a second leg).
 
-Check next session: the JBL path and whether it holds 275-280; KODK path versus 8.15; the MU AMC reaction and whether the chip rally extends or fades; whether SPY holds 696-705; the LEN bounce; Fed/CPI risks; the S&P rebalance effective 12-18 close (SSNC); the KODK horizon on 12-22.
+Check next session: JBL vs 275-280 and the AI-complex path; KODK vs 9.93/8.15 and the 12-22 horizon; whether the SPY gap-down fades or extends (714); MRNA close vs 230; LEN/homebuilders on rates; Michigan sentiment and inflation expectations (15:00 UTC); after-rebalance reversals in S&P adds.
