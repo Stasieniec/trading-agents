@@ -51,3 +51,4 @@
 {"at": "open", "date": "2026-12-17", "order_id": "weird-links-2026-12-17-01", "price": 291.00870000000003, "qty": 12.208735131307506, "reason": "close", "ref_price": 291.3, "side": "sell", "slippage_bp": 10, "ticker": "CIEN", "type": "fill"}
 {"at": "open", "date": "2026-12-17", "order_id": "weird-links-2026-12-17-02", "price": 515.19429, "qty": 9.72279217561047, "reason": "close", "ref_price": 515.71, "side": "sell", "slippage_bp": 10, "ticker": "VRTX", "type": "fill"}
 {"cash": 100979.34832910178, "date": "2026-12-17", "equity": 100979.34832910178, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
+{"cash": 100979.34832910178, "date": "2026-12-18", "equity": 100979.34832910178, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
