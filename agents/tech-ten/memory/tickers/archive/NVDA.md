@@ -1,0 +1,1 @@
+- 2026-11-17: 2026-11-17: Skipped pre-earnings binary. Premarket +1.2% (158). Plan: read the print/guide + Kress tone, then decide on NVDA/AMD/AVGO on 11-18 with the reaction known.

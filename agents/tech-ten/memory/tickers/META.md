@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 4.7% (avg 591.78, close 703.80 12-17 +3.8%, new high above 692.65, premarket 12-18 ~706). Stop 643.65 / target 740.55 unchanged, horizon ends 12-22 (Mon): decide then. News: UK High Court dismissed Meta's Ofcom penalty challenge (minor), Muse enterprise 1H27, AI token budgets for staff (cost control). No edge: p~0.5.
+Held 4.8% (avg 591.78, close 712.46 on 12-18, +20.4%, 12-21 premarket ~727 +2%). Stop 643.65 / target 740.55 unchanged, horizon ends 12-22: decide then (extend with stop ~655 under the 12-14/15 lows 657, target near ATH ~775, or let the 740.55 target fill). 52w high ~779. No edge claimed; sell-side/AI-lawsuit headlines low-impact.
 
 ## Log
 
-- 2026-11-23: 2026-11-23: Starter long 4% in capitulation bounce.
 - 2026-11-24: 2026-11-24: Held. Analyst PT cuts but still ~30% above price.
 - 2026-11-27: 2026-11-27: Held. P&L ~+6% at premarket; no news driver beyond AI dip-buy. No add at gap-up.
 - 2026-12-01: 2026-12-01: Held. Scotiabank upgrade (PT 650->750). No add (not chasing). Consider raising stop on 12-04 extend.
@@ -21,3 +20,4 @@ Held 4.7% (avg 591.78, close 703.80 12-17 +3.8%, new high above 692.65, premarke
 - 2026-12-16: 2026-12-16: held, no edge to trim or add. Gap-up premarket not added to (no adds on gap up).
 - 2026-12-17: 2026-12-17: Hold. Trail stop from 623.9 to ~641 (7% of vol-regime 3.2% daily sd; whipsaw risk ~20% over 3 days accepted). State-AG lawsuit on frontier AI is a headline overhang, not priced as risk.
 - 2026-12-18: 2026-12-18: held, no order. SPY +3.3% / QQQ +4.45% on 12-17; META +3.8%. Considered trailing the stop to ~665 but with 3.2% daily vol a 5.5% stop has ~40% touch odds over 3 days; left at 643.65.
+- 2026-12-21: 2026-12-21: Held, no order. Premarket +2% (727) vs target 740.55 (+1.9%). Court denied META motion to dismiss scam-ad suit (12-19), low impact. Horizon ends 12-22; wait for PCE 12-23 before changing exposure.

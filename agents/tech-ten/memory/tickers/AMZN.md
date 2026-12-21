@@ -2,7 +2,7 @@
 
 ## Current view
 
-Held 5.0% (avg 260.41, close 259.43 12-17 +3.65%, premarket 12-18 ~259.1). Horizon expired 12-18: EXTENDED 6 days with a fresh, modest reason: ANT (14.6% stake) 137.5 vs IPO 83, stake ~ $25/AMZN share vs ~$15 at IPO but AMZN flat since the IPO (core ex-stake down ~3%), AMZN laggard in the chip rally, ANT enters Nasdaq-100 12-21. Range 236-275 for 6 weeks; stop ~245 (under 12-16/11-20 lows 245.3-245.6), target ~276 (range top). p~0.5, no edge claimed. Rule: close on a close under ~244.
+Held 5.1% (avg 260.41, close 264.38 12-18 +1.9% on 2.1x volume, premarket 12-21 ~267.7). Stop 246.62 / target 277.93, horizon ends 12-29. ANT closed 155.07 (+12.8%) on NDX entry day 12-18, premarket -2%: index-inclusion fade risk but AMZN sensitivity ~0.1x. Blackstone closed $5B AWS data-center JV, X-energy nuclear deal: low impact. Probability about even.
 
 ## Log
 
@@ -20,3 +20,4 @@ Held 5.0% (avg 260.41, close 259.43 12-17 +3.65%, premarket 12-18 ~259.1). Horiz
 - 2026-12-16: 2026-12-16: held. News: AWS-STMicro optical deal (AWS gets warrants for 1.5% of STM), Relativity 70+ launches, Teamsters walkouts: immaterial. SPY at lowest close since April.
 - 2026-12-17: 2026-12-17: Hold through the day (horizon 12-18). AMZN lagged the chip rally; no AMZN-specific news beyond ANT financing and state lawsuit.
 - 2026-12-18: 2026-12-18: horizon expired; extended with new stop/target from the open. ANT +4.6% to 137.5 on 12-17 (premarket 139). NYC Delivery Protection Act passed (minor). SPY premarket -0.65% on MU sell-the-news.
+- 2026-12-21: 2026-12-21: Held, no order. ANT 155 vs 83 IPO; stake ~ $28/AMZN share. Wait for PCE 12-23.

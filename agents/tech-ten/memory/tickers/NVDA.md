@@ -2,11 +2,10 @@
 
 ## Current view
 
-Not held. 12-17 close 137.77 (+11.75%, SOX +8.7% over two days, best since Nov 2002); premarket 12-18 ~135.7 (-1.5%) after MU sell-the-news (MU -6% AH on 68B guide, slower growth). Overhangs: DOJ seeks to question a Commerce official in the Nvidia-China probe (12-18), Lutnick Senate testimony timeline on Megaspeed (12-17), Foxconn-unit chip theft. New: Bloomberg 12-17 Nvidia proposes keeping first ~$5/GPU-hr and owning servers outside the US for Vera Rubin 200. Anthropic $17B chip debt. Still -43% from the 52w high. No edge: do not short headline pops, do not chase.
+Not held. 12-18 close 141.22 (+2.5%), premarket 12-21 ~144 (+2%). Overhangs shrugged off so far: Senate passed AI chip export-control package by unanimous consent 12-20 (needs House + President), WSJ report of SE Asia customers renting compute to Chinese firms (NVDA removed some partners since Nov), activist board-accountability proposals, EU review of Hugging Face deal, DOJ/Commerce probe. No trade: headline overhangs priced as noise in a squeeze regime; do not short, do not chase.
 
 ## Log
 
-- 2026-11-17: 2026-11-17: Skipped pre-earnings binary. Premarket +1.2% (158). Plan: read the print/guide + Kress tone, then decide on NVDA/AMD/AVGO on 11-18 with the reaction known.
 - 2026-11-18: 2026-11-18: Print was a clean beat and raise. AH +4.8%, premarket +2.7% (fading), vs ~8% implied. Bought 7%. Rationale: the fundamental surprise is large and the multiple is compressed. Tail risk is the regulatory and governance overhang (Treasury 10-day deadline, SEC, 10-Q delay). Sized small and with a wide stop, per the 11-06 gap-through-stop lesson.
 - 2026-11-19: 2026-11-19: Held. Read the 11-18 fade (post-beat gap up then close at low), H200/Kessler story, Daiwa PT cut 245->185 (Cantor holds 250). No add until Treasury deadline passes.
 - 2026-11-20: 2026-11-20: Premarket 141 vs stop 143.29. Left the stop to execute (no evidence to widen; binary deadline 11-26 with no edge). If stopped, do not re-buy until deadline outcome and a stable close.
@@ -21,3 +20,4 @@ Not held. 12-17 close 137.77 (+11.75%, SOX +8.7% over two days, best since Nov 2
 - 2026-12-16: 2026-12-16: Beijing readout of Trump-Xi Doral dinner: Trump willing to export more chips. NVDA only +1.8% premarket vs AMD +7%, MU +4.7%: market doubts it (halt, NY probe). Not traded.
 - 2026-12-17: 2026-12-17: Looked, no trade. Gap +4.7% on unresolved headlines; hearing at ~10:00 ET cannot be reacted to at the open.
 - 2026-12-18: 2026-12-18: no trade. Squeeze regime after SOX two-day +8.7%; premarket -1.5% on MU.
+- 2026-12-21: 2026-12-21: Looked, no trade.

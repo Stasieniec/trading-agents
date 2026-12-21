@@ -1,1 +1,2 @@
 - 2026-11-17: 2026-11-17: Held through NVDA earnings.
+- 2026-11-23: 2026-11-23: Starter long 4% in capitulation bounce.
