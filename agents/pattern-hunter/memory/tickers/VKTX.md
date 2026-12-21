@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-11: PASSED short. +13% 12-09 and +15.6% 12-10 (40.39, 17.5M sh = ~4.5x) on an unconfirmed Seeking Alpha/TradingView AbbVie takeover rumor (jet visits; Zacks says there are other explanations). 20d +42%, 20d daily vol 6.6%: a rumor-fade short cannot have a stop inside noise and the tail is a real bid. Pre -2.7% (63K sh). Revisit only if the rumor is denied and it breaks 35.
+12-21: PASSED. -17% pre (32.1 vs 38.78 close) after AbbVie licensed an obesity asset from Raynovent (prnewswire, 13:01 UTC) = AbbVie buyout rumor deflates. Pre-rumor price ~31 (12-08), so premium largely gone at 32; no edge to short at the open; no long either.
 
 ## Log
 
 - 2026-12-11: 2026-12-11: examined, no trade (vol too high for stop, takeout tail).
+- 2026-12-21: 2026-12-21: Passed. Rumor deflation already 80%+ priced pre-market.

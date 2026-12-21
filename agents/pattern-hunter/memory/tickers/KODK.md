@@ -2,7 +2,7 @@
 
 ## Current view
 
-12-18: HOLD short 5.3% (avg 9.21, close 9.85 = -6.9%, pre 9.85 flat). 12-17 +11% on 3.5M sh with no news (market +3.3% squeeze). Higher lows 8.44/8.48/9.14 and new high 9.93: thesis failing in the tape. Stop 10.56, target 8.15, horizon ends 12-22 (Mon): decide then; if the market reverses today KODK should follow. If it closes above 9.93 on volume, cover.
+12-21: CLOSED the short at the open (pre 10.53, stop 10.56, avg sale 9.21, ~-14%). 12-18 +3.6% to 10.20 on 4.85M sh (3x), high 10.50; +34% since 12-08 on 'ransomware-immune microfilm' retail narrative plus short-squeeze talk. Higher lows every week: the fade thesis failed because the tape was a squeeze regime. Do not re-short until it loses 9.4 on volume.
 
 ## Log
 
@@ -11,3 +11,4 @@
 - 2026-12-16: 2026-12-16: held; +3.4% P&L at 12-15 close.
 - 2026-12-17: 12-17: held; no new news.
 - 2026-12-18: 2026-12-18: held. KODK +11.05% on 12-17 (gurufocus: no company news, broad rally). Pre flat 9.85. Cost to cover ~0.25-0.5% slippage; kept because stop 10.56 caps loss at ~0.4% of equity and the market is gapping down -0.66%.
+- 2026-12-21: 2026-12-21: Closed short at the open. Lost ~14% on a 5.5% position (~-0.8% of equity). Lesson: attention-spike fades fail when the stock makes higher lows on rising volume and the market is ripping.

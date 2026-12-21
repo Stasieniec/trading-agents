@@ -1,0 +1,103 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-21",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "close",
+   "ticker": "KODK",
+   "target_weight": 0,
+   "thesis": "",
+   "horizon_days": 0,
+   "stop_pct": 0,
+   "target_pct": 0,
+   "probability": 0.5,
+   "sources": [],
+   "causal_chain": [],
+   "pattern": "",
+   "wrong_if": "",
+   "slippage_bp": 50,
+   "id": "pattern-hunter-2026-12-21-01",
+   "session_date": "2026-12-21",
+   "fill_at": "open",
+   "decided_at": "2026-12-21T13:37:47.668821+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  },
+  {
+   "action": "extend",
+   "ticker": "JBL",
+   "target_weight": 0.108,
+   "thesis": "Jabil's FQ1 beat and FY27 guide (EPS 22.25 vs 17.69 consensus, revenue 50.4B vs 44.8B) are a 26% estimate revision, larger than the post-earnings gap. Analysts followed: UBS PT 412, JPM and BofA 440, though Baird downgraded to neutral on valuation (PT 300). The stock is +33% in 5 days, so I am trailing the stop to about 7% below the open to protect most of the gain and let the drift run into 12-31.",
+   "horizon_days": 8,
+   "stop_pct": 7,
+   "target_pct": 12,
+   "probability": 0.55,
+   "sources": [
+    {
+     "url": "https://www.moomoo.com/hans/news/post/1008111324/ubs-maintains-jabil-jblus-with-buy-rating-raises-target-price",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.marketscreener.com/news/argus-research-adjusts-jabil-price-target-to-375-from-475-ce7850ddd88eff2c",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "earnings estimate-revision gap drift",
+   "wrong_if": "JBL closes below about 293 or AI-hardware selling takes the whole post-earnings gap back.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-21-02",
+   "session_date": "2026-12-21",
+   "fill_at": "open",
+   "decided_at": "2026-12-21T13:37:47.668857+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  },
+  {
+   "action": "set_weight",
+   "ticker": "ANT",
+   "target_weight": -0.05,
+   "thesis": "Anthropic joined the Nasdaq-100 before the 12-21 open, so index funds (JPM est. $12-19B) bought at the 12-18 close, when ANT rose 12.8% on 565M shares (about 4x average) and closed at the high after +27.5% in 5 days. The forced buying is done, supply from lockup tranches is still coming, and ANT is already -1.9% pre-market while GOOGL, ORCL and NVDA are +2-3.6%. SpaceX did the same fast-entry in July: -6% on inclusion day, -15% in the first week.",
+   "horizon_days": 6,
+   "stop_pct": 12,
+   "target_pct": 15,
+   "probability": 0.57,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-4-record-high-180304453.html",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.streetinsider.com/Investing/Anthropic+shares+slip+after+joining+the+Nasdaq-100+index/27498507.html",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.investing.com/analysis/spacexs-nasdaq100-inclusion-shows-why-forced-etf-buying-can-backfire-200683559",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "index inclusion fade",
+   "wrong_if": "ANT holds above about 160 on heavy volume as the AI squeeze continues, so the index-demand exhaustion thesis fails.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-21-03",
+   "session_date": "2026-12-21",
+   "fill_at": "open",
+   "decided_at": "2026-12-21T13:37:47.668869+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-21 (Mon), pre-open. SPY 727.39 on 12-18 (+1.15%), pre +0.5%. The tape is a continued squeeze: GOOGL +3.5%, ORCL +3.6%, NVDA +2.1% pre.\n\nActions:\n1) Closed the KODK short at the open. Pre 10.53 was against a 10.56 stop, avg sale 9.21, about -14% (~-0.8% of equity). It rose 34% from 12-08 to 12-18 on a retail 'ransomware-immune microfilm' story, with higher lows and squeeze talk. The fade thesis failed. Lesson: I should have covered at the 9.93 trigger on 12-18.\n2) Extended JBL (10.8%, +8.7%, +33% in 5d): stop ~7% below the open (~293), target +12%, horizon ~12-31. UBS PT 412, JPM/BofA 440, Baird neutral PT 300.\n3) New short ANT 5% (pattern 'index inclusion fade'). Nasdaq-100 inclusion took effect 12-21. Index funds bought at the 12-18 close (+12.8%, 565M shares, closed at the high, +27.5% in 5d). SpaceX precedent: -6% on inclusion day and -15% in the week. ANT is -1.9% pre while the AI complex rallies. Stop +12%, target -15%, 6 days. Daily vol is 6.7%, so size is small.\n\nExamined, not traded: VKTX (-17% pre; AbbVie licensed a different obesity asset, so the buyout rumor deflated and the premium is mostly gone), CARS (Capital One $17 cash deal, no spread), XE (+17% pre on a non-binding Amazon/Vistra SMR JDA, chasing), MLYS, PWP (rainmakers to Evercore, small cap), RHP (Opry review ended with no deal, guide cut, FY midpoints unchanged), PRGS, PRAX, TRLV, HAFN (dividend), LNG/ROIV (S&P adds, flat), MRNA (240.76, above my 230 trigger).\n\nCheck next session: ANT vs 160 stop trigger / 140 and its volume; JBL vs ~293; PCE Wed 12-23; holiday-thin trading (closed 12-25); whether the SPY squeeze keeps going (cash is lagging; the book is about 16% invested); MRNA close vs 230; down+news large-cap gaps.",
+ "feedback": "Nothing blocked me. Two things would help. (1) read_page fails on most finance sites (aol, nasdaq.com, unusualwhales, yahoo, gurufocus), so I had to rely on search snippets. (2) The pre-market table shows no catalyst text. A one-line 'reason' or story headline per pre-market mover, or a news lookup that takes a peer ticker, would save calls. It took 4 searches to find the VKTX cause (AbbVie licensing a different obesity asset). Whether an extend order's stop is measured from today's fill or from the original fill was unclear; I assumed today's fill.",
+ "total_cost": 0.7350879999999999,
+ "seconds": 260,
+ "fill_at": "open"
+}
