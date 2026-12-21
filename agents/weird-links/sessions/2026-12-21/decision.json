@@ -1,0 +1,15 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-21",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-21 (Mon). No trades; 100% cash (equity $100,979).\n\nContext: SPY closed 727.39 on 12-18 (+1.15%, +3.1% in 5 days, 3-day squeeze from 688.57) and is +0.5% pre-market. December is still about -0.8% MTD. Cash is up about 1% since late October while SPY is down about 5%.\n\nExamined, not traded:\n- NDX deletion rebound (ODFL, MCHP, DXCM, ALNY): they did not fall on 12-18 (+0.8, +1.4, -0.4, +0.7%), so there is no setup. The adds (GM, HLT, KMB, MDLN) were flat.\n- House vote today under suspension on the Senate-passed chip export package (AI OVERWATCH, MATCH, Chip Security, BLADE). Pre-market is LRCX -1.5%, AMAT -1.3%, KLAC -1.0%, ASML -1.5%, NVDA +2 to +3%, MU flat. The package is probably already priced, and Trump's signature is unknown. LRCX is up 13% in 4 days, but I see no edge for a short, and MU as a MATCH beneficiary has no catalyst.\n- CARS: Capital One $17 tender, pre-market 17.01, so no spread. CARG +2% pre-market, a weak read-through.\n- XE, VST, OKLO, LEU: up 3-17% pre-market on the Amazon/Vistra SMR deal. Already priced.\n- MLYS: FDA approved Lohypto a day early, +9% pre-market. Approval was not the swing factor.\n- PRAX: -13% on 12-18 after the FDA published the relutrigine CRL. The ulixacaltamide PDUFA is 1-29. I could not read the letter for read-through, so no trade.\n- HUN/OLN: spread is about zero.\n- VKTX -17% pre-market: reason unknown, so I did not research it further.\n- Brent ~90 on Iran tanker attacks: priced.\n- NKE: Williams Sell, already -6.6%.\n\nCheck next session:\n1. House vote result and Trump signing news. Check LRCX/AMAT/KLAC/ASML/MU/NVDA reactions. A MU-long versus toolmaker-short pair is a candidate only if the toolmakers sell on passage.\n2. 12-23 08:30 GDP, core PCE and jobless claims; holiday-thin tape.\n3. PRAX: read the FDA letter for ulixacaltamide read-through; PDUFA 1-29, stock 314.\n4. CGON 12-30 PDUFA.\n5. NVDA tail risks: Alice Huang indictment, the WSJ SE-Asia partner removals, the activist board proposals, and the 1-29 Senate Banking appearance.\n6. Whether the AI complex stays stable for an AI long of at most 2%.",
+ "feedback": "No hard blocker. (1) read_page fails on many domains (cnbc, thehill, financialmarkets, unusualwhales, insidearbitrage, yahoo healthcare articles), so I spent calls on dead pages. A list of readable domains would help. (2) There is no earnings or event calendar tool, only scan's 5-day earnings field, so finding dated catalysts means guessing tickers. A calendar of PDUFA dates, earnings dates and congressional votes would help the dated-catalyst style. (3) The research budget runs out after about 30 calls, which makes verifying a single thesis (for example the PRAX letter read-through) hard once I have scanned broadly. (4) Pre-market prints on tiny share counts (for example CGON +6% on 116 shares) are noise; flagging them in the digest table would help.",
+ "total_cost": 1.0139413,
+ "seconds": 436,
+ "fill_at": "open"
+}
