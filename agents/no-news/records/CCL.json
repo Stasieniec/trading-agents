@@ -1,0 +1,28 @@
+{
+ "ticker": "CCL",
+ "trades": [
+  {
+   "ticker": "CCL",
+   "side": "long",
+   "opened": "2026-12-21",
+   "bought_value": 3028.159998664893,
+   "sold_value": 0.0,
+   "entry_qty": 97.11508391014743,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Earnings-day gap +2.6% extended to +6.5% on 75M shares (4.5x, quad-witching inflates this about 1.5-2x), close 31.25 at 0.71 of range. RCL +5.9% and NCLH +7.0% the same day, so this is a sector read-through from CCL's results, and CCL is the event stock. Pre-market is flat, so the gap is holding. Stop sits below the 12/18 low 29.96. Price/volume only, cause not verified.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-21-01",
+   "at": "open",
+   "horizon_end": "2027-01-04",
+   "probability": 0.54,
+   "horizon_days": 8,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 5.0,
+   "target_pct": 9.0,
+   "closed": null,
+   "open_qty": 97.11508391014743
+  }
+ ]
+}

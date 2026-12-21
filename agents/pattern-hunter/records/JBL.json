@@ -16,11 +16,16 @@
      "date": "2026-12-18",
      "thesis": "Jabil's FQ1 beat and the FY27 guide (EPS 22.25 vs 17.69 consensus, revenue 50.4B vs 44.8B) are an estimate revision larger than the gap. BofA lifted FY27 EPS to 22.50 with a 440 PT, against a consensus PT near 405 and a price near 306. The stock is up about 7% from the fill. AI hardware is selling off pre-market after Micron, so I moved the stop up to hold about half the post-earnings gap.",
      "horizon_end": "2026-12-31"
+    },
+    {
+     "date": "2026-12-21",
+     "thesis": "Jabil's FQ1 beat and FY27 guide (EPS 22.25 vs 17.69 consensus, revenue 50.4B vs 44.8B) are a 26% estimate revision, larger than the post-earnings gap. Analysts followed: UBS PT 412, JPM and BofA 440, though Baird downgraded to neutral on valuation (PT 300). The stock is +33% in 5 days, so I am trailing the stop to about 7% below the open to protect most of the gain and let the drift run into 12-31.",
+     "horizon_end": "2027-01-04"
     }
    ],
    "order_id": "pattern-hunter-2026-12-16-01",
    "at": "open",
-   "horizon_end": "2026-12-31",
+   "horizon_end": "2027-01-04",
    "probability": 0.57,
    "horizon_days": 10,
    "sources": [

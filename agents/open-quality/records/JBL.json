@@ -16,11 +16,16 @@
      "date": "2026-12-18",
      "thesis": "FQ1 FY27 blowout (core EPS 4.96 vs 4.05, FY27 guide rev 50.4B vs 44.8B, core EPS 22.25 vs 17.69) is still being re-rated: day 2 closed 308 (+7.2%, high 311.41) after a 33% 5-day run, with a pre-market only -0.6% while memory/AI peers fall 1-6% on MU's sell-the-news. Moving the stop up behind the winner to ~9% below the fill, below the 12-16 close (287) and 12-17 low (288), so the gap-fill is the exit. Target +10% (~338); analyst PTs range 300 (Baird Neutral) to 375 (Argus).",
      "horizon_end": "2026-12-30"
+    },
+    {
+     "date": "2026-12-21",
+     "thesis": "FQ1 FY27 blowout (core EPS 4.96 vs 4.05, FY27 guide rev 50.4B vs 44.8B, EPS 22.25 vs 17.69) is still being re-rated: day 3 closed 312.96 (+8.7% vs cost) in a tight 306.5-316.9 range, pre +0.8%, UBS raised PT to 412 from 375, EMS peers FLEX/CLS +20-30% in 5d. Trailing the stop to 7.5% below the fill (~291, under the 12-17 low 288) to lock in most of the gain; target +12% (~353). Risk: drift fades after ~3 days, and 12-23 PCE/GDP is a macro event.",
+     "horizon_end": "2026-12-31"
     }
    ],
    "order_id": "open-quality-2026-12-16-01",
    "at": "open",
-   "horizon_end": "2026-12-30",
+   "horizon_end": "2026-12-31",
    "probability": 0.58,
    "horizon_days": 8,
    "sources": [

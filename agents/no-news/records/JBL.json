@@ -38,10 +38,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Re-entry on day 1 of the +21% earnings gap (12/16 open 287.08, low 266.72, close 287.42 at 0.77 of range on 4.7M shares, 4x average). The 12/16 stop at 7% was inside the daily noise and hit at the low. Peers FLEX, CLS and SANM are +4-5% pre-market and JBL only +2%. Stop is now below the gap-day low, about 9.5% from the fill. Price/volume only, cause unverified.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-21",
+     "thesis": "Earnings gap +21% on 12/16 held and extended for 3 sessions (close 312.96 on 12/18, pre-market +0.8%, higher lows 266.7, 288.0, 306.5). Moving the stop up from 263 to about 290, below the 12/17 low 288, which locks in roughly breakeven vs cost 291.29. Target about 347. Price/volume only, cause unverified.",
+     "horizon_end": "2027-01-05"
+    }
+   ],
    "order_id": "no-news-2026-12-17-02",
    "at": "open",
-   "horizon_end": "2027-01-04",
+   "horizon_end": "2027-01-05",
    "probability": 0.53,
    "horizon_days": 10,
    "sources": [],

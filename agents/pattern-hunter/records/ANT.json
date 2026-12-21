@@ -1,0 +1,46 @@
+{
+ "ticker": "ANT",
+ "trades": [
+  {
+   "ticker": "ANT",
+   "side": "short",
+   "opened": "2026-12-21",
+   "bought_value": 0.0,
+   "sold_value": 5090.512986452054,
+   "entry_qty": 33.84437164616831,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Anthropic joined the Nasdaq-100 before the 12-21 open, so index funds (JPM est. $12-19B) bought at the 12-18 close, when ANT rose 12.8% on 565M shares (about 4x average) and closed at the high after +27.5% in 5 days. The forced buying is done, supply from lockup tranches is still coming, and ANT is already -1.9% pre-market while GOOGL, ORCL and NVDA are +2-3.6%. SpaceX did the same fast-entry in July: -6% on inclusion day, -15% in the first week.",
+   "extensions": [],
+   "order_id": "pattern-hunter-2026-12-21-03",
+   "at": "open",
+   "horizon_end": "2026-12-30",
+   "probability": 0.57,
+   "horizon_days": 6,
+   "sources": [
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-climbs-4-record-high-180304453.html"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.streetinsider.com/Investing/Anthropic+shares+slip+after+joining+the+Nasdaq-100+index/27498507.html"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.investing.com/analysis/spacexs-nasdaq100-inclusion-shows-why-forced-etf-buying-can-backfire-200683559"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 12,
+   "target_pct": 15,
+   "pattern": "index inclusion fade",
+   "wrong_if": "ANT holds above about 160 on heavy volume as the AI squeeze continues, so the index-demand exhaustion thesis fails.",
+   "closed": null,
+   "open_qty": -33.84437164616831
+  }
+ ]
+}

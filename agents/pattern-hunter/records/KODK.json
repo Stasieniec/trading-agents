@@ -5,7 +5,7 @@
    "ticker": "KODK",
    "side": "short",
    "opened": "2026-12-14",
-   "bought_value": 0.0,
+   "bought_value": 5848.046876501073,
    "sold_value": 5038.917209630226,
    "entry_qty": 546.8939958572806,
    "dividends": 0.0,
@@ -39,8 +39,12 @@
    "target_pct": 12,
    "pattern": "narrative attention spike fade",
    "wrong_if": "KODK holds above ~9.5 for several sessions on rising volume or on any real microfilm orders or revenue guidance, meaning the pop is a squeeze or has fundamentals.",
-   "closed": null,
-   "open_qty": -546.8939958572806
+   "closed": "2026-12-21",
+   "exit_reason": "close",
+   "return": -0.16067768347376418,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }
