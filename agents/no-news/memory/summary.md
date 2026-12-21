@@ -1,19 +1,24 @@
-Session 2026-12-18.
+Session 2026-12-21.
 
-Session 2026-12-18 (quad-witching Friday). SPY +3.30% on 12/17 (719.14), QQQ +4.45%, XLK +5.71% (AI, memory and semis +7 to +12%). Pre-market: SPY -0.65%, XLK -0.8%, memory/AI names -2 to -6% (MU AH -6.6% after earnings). Yields rising.
+Session 2026-12-21. SPY closed 727.39 on 12/18 (+1.15%, quad witching) and was +0.5% pre-market. QQQ +1.6%, XLK +1.7% (+7.8% over 5 days). Home builders and staples closed at their lows.
 
 Positions:
-- JBL: closed 308.00 (+7.2% on 12/17, +5.7% vs cost), pre-market -0.6%. Held; stop 263.36 is below the gap-day low.
-- SHOP: 12/17 opened -2.6%, low 155.88, closed 166.63 at 0.92 of range on 2x volume. It held but did not join the XLK rally. Pre-market -1.5%. Held; stop 153.72 is below the 155.88 low, horizon 12/31.
+- DRI held. Day 1 closed 245.37, low 240.30, gap fill 231.5, stop 233.33.
+- SHOP held. Pre-market +0.6%, stop 153.72 sits below the 155.88 low.
+- JBL extended. The gap held and extended to 312.96, with pre-market +0.8%. Stop raised from 263 to about 290 (below the 12/17 low 288), target about 347, horizon 9 days.
 
 New trade:
-- DRI long 5%. Earnings-morning gap +6.6-7.2% (4.2 sd) to the 52w-high zone on thin but usable volume, with other restaurants flat. Stop 5%, target 9%, horizon 8 days, probability 0.54.
+- CCL long 3%. 12/18 gap +2.6% extended to +6.5% on 75M shares (4.5x, inflated by quad witching). RCL +5.9% and NCLH +7.0% moved with it, so it reads as a sector read-through with CCL as the event stock. Stop 5%, target 9%, horizon 8 days, probability 0.54.
 
 Skipped:
-- KMX: day 1 after +13.9%, pre-market +3% thin, a range-bound name whose 9/29 spike faded.
-- MRNA: reversal, closed at the low on 4.4x volume.
-- MU, NVDA, AMD, STX, WDC, SNDK: sector-wide AI fade.
-- PRGS -12.5%, WGO, GTE, WOLF (+36.7%, $1.6B, unknown cause), NBTX -33%: small caps, 0.5% slippage.
-- LEN and ACN: no follow-through edge.
+- CARS +32% pre-market, $0.7B cap, looks like a deal.
+- XE, OKLO, SMR, NNE, LEU: nuclear sector bounce, no stock-specific edge.
+- VKTX -17% pre-market, unknown cause (obesity peers flat), biotech rule 23.
+- NKE short: closed at the low at a 52w low, but gap-down drift is 1 for 5 and the edge is small.
+- KMX: +7% more on day 2, a chase.
+- MU, SNDK, NVDA: sector.
+- ROIV and MOS: volume spikes look like index rebalancing.
+- TRVG, LIS, JLHL: small caps.
+- SPCX ($2.1T) is listed, no edge.
 
-Next session: DRI gap holds above 231.5? JBL above 266? SHOP above 155? Does the AI/memory fade continue after the +5.7% XLK day? Check KMX and MRNA day 2-3. The next session is Monday 12/21.
+Next session: check CCL holds above 30.1, DRI above 240, JBL above 290, SHOP above 155. Check VKTX day 2, KMX, NKE bounce, and whether the nuclear bounce lasts.
