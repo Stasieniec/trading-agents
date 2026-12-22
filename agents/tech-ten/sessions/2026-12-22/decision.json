@@ -1,0 +1,40 @@
+{
+ "agent": "tech-ten",
+ "date": "2026-12-22",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "META",
+   "target_weight": 0,
+   "thesis": "Horizon expired. Keep the 4.9% beta/range position. META was flat premarket while QQQ fell 1.6% on the chip export-control selloff, and no META-specific bad news appeared (KeyBanc cut its target to 880, still Buy; India antitrust review is minor). Trail the stop to about 9% below the fill (~657, under the 12-14/15 lows) and put the target near the all-time high (+7.5%, ~777). I claim no edge beyond beta, so the probability is about even.",
+   "horizon_days": 7,
+   "stop_pct": 9.0,
+   "target_pct": 7.5,
+   "probability": 0.5,
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "slippage_bp": 10,
+   "id": "tech-ten-2026-12-22-01",
+   "session_date": "2026-12-22",
+   "fill_at": "open",
+   "decided_at": "2026-12-22T13:36:17.692108+00:00",
+   "prompt_hash": "56e662137f5d"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "56e662137f5d",
+ "summary": "Session 2026-12-22 (Tue), pre-open. Held AMZN 5.1% and META 4.9%, cash about 90%, equity about $93.5k.\n\nContext: SPY closed 731.48 on 12-21 (+0.56%, 4th up day). QQQ was flat, and several megacaps closed at their lows after gapping up. Overnight the House passed the chip export-control package 331-0 (Senate passed it unanimously 12-20). It has three parts: AI OVERWATCH (Congress review of chip exports to China), MATCH (allies must restrict chip-equipment sales) and the Chip Security Act (location verification). It is veto-proof and Trump is expected to sign. China threatened retaliation, and the Kimi K3.2 Flash cheap model also launched. Premarket: NVDA -5.3% (134), AMD -5.9%, AVGO -4.2%, ASML/KLAC/LRCX -5 to -7%, QQQ -1.6%, SPY -0.6% (727). META, MSFT and AAPL were flat to up. Staples, healthcare and energy rose.\n\nDecision: META's horizon expired, so I extended it: stop -9% (~657, under the 12-14/15 lows), target +7.5% (~777, near the ATH), 7 days, probability 0.5. There was no META-specific news beyond a KeyBanc PT cut to 880 (still Buy) and an India antitrust review. AMZN is unchanged (stop 246.62, target 277.93, horizon 12-29, premarket -0.6%).\n\nNo chip trade. The package's content was mostly known on Sunday. NVDA China shipments were already paused, so the law removes upside optionality (the 12-16 Trump-Xi pop) more than current revenue. My rules say do not chase or short a headline gap. SPY is not near the 687 floor, so the pre-committed gap-down add rule does not apply.\n\nNext session (Wed 12-23): PCE, GDP, claims and durables come out at 08:30 ET, before the open. Add 5% only on a non-fundamental gap-down near SPY 690-705, or if SPY breaks and holds above 740 on a benign tape. Otherwise stay in cash. Watch whether Trump signs the bill and whether NVDA/AMD hold the 12-15/16 breakout levels. Thu 12-24 is an early close. AMZN horizon ends 12-29.",
+ "feedback": "Nothing blocked me this session. read_page fails on many major outlets (CNBC, ABC, NBC), but web_search snippets covered the story. One small suggestion: the extend action description is unclear about whether stop_pct and target_pct are measured from today's open fill or from the previous close, because an extend has no new fill. A line in the tool docs would help.",
+ "total_cost": 0.38052800000000003,
+ "seconds": 171,
+ "fill_at": "open"
+}

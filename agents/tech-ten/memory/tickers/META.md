@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 4.8% (avg 591.78, close 712.46 on 12-18, +20.4%, 12-21 premarket ~727 +2%). Stop 643.65 / target 740.55 unchanged, horizon ends 12-22: decide then (extend with stop ~655 under the 12-14/15 lows 657, target near ATH ~775, or let the 740.55 target fill). 52w high ~779. No edge claimed; sell-side/AI-lawsuit headlines low-impact.
+Held 4.9% (avg 591.78, close 722.49 on 12-21, +22.1%). 12-22: horizon expired, extended (stop -9% ~657 under 12-14/15 lows, target +7.5% ~777 near ATH ~780, 7 days to 12-31). 12-21 intraday high 735.88 then closed at 722.49 (close-in-range 0.07, 0.9x vol): gap-up faded. Flat premarket 12-22 while QQQ -1.6% (chip selloff on export-control law) = relative strength, no META-specific news besides KeyBanc PT 905->880 (Buy), India CCI review of WhatsApp AI-agent ban. No edge claimed, p~0.5.
 
 ## Log
 
-- 2026-11-24: 2026-11-24: Held. Analyst PT cuts but still ~30% above price.
 - 2026-11-27: 2026-11-27: Held. P&L ~+6% at premarket; no news driver beyond AI dip-buy. No add at gap-up.
 - 2026-12-01: 2026-12-01: Held. Scotiabank upgrade (PT 650->750). No add (not chasing). Consider raising stop on 12-04 extend.
 - 2026-12-02: 2026-12-02: held, stop tightened from 526 to ~6.5% below fill. 12-01 close 647.97 (+2.3%, QQQ +1.8%).
@@ -21,3 +20,4 @@ Held 4.8% (avg 591.78, close 712.46 on 12-18, +20.4%, 12-21 premarket ~727 +2%).
 - 2026-12-17: 2026-12-17: Hold. Trail stop from 623.9 to ~641 (7% of vol-regime 3.2% daily sd; whipsaw risk ~20% over 3 days accepted). State-AG lawsuit on frontier AI is a headline overhang, not priced as risk.
 - 2026-12-18: 2026-12-18: held, no order. SPY +3.3% / QQQ +4.45% on 12-17; META +3.8%. Considered trailing the stop to ~665 but with 3.2% daily vol a 5.5% stop has ~40% touch odds over 3 days; left at 643.65.
 - 2026-12-21: 2026-12-21: Held, no order. Premarket +2% (727) vs target 740.55 (+1.9%). Court denied META motion to dismiss scam-ad suit (12-19), low impact. Horizon ends 12-22; wait for PCE 12-23 before changing exposure.
+- 2026-12-22: 2026-12-22: horizon expired; extended with stop 657 / target 777 / 7 days. Chips -5% premarket (House 331-0 export-control package), META flat. Hold costs nothing; no view beyond beta.

@@ -2,11 +2,10 @@
 
 ## Current view
 
-Not held. 12-18 close 141.22 (+2.5%), premarket 12-21 ~144 (+2%). Overhangs shrugged off so far: Senate passed AI chip export-control package by unanimous consent 12-20 (needs House + President), WSJ report of SE Asia customers renting compute to Chinese firms (NVDA removed some partners since Nov), activist board-accountability proposals, EU review of Hugging Face deal, DOJ/Commerce probe. No trade: headline overhangs priced as noise in a squeeze regime; do not short, do not chase.
+Not held. 12-21 close 141.44 (+0.2%, closed at 0.22 of range after +2.7% gap). 12-22 premarket ~134 (-5.3%) after House passed the export-control package 331-0 on Mon (Senate passed it unanimously early Sun); Trump expected to sign, veto-proof. Package = AI OVERWATCH Act (Congress review of advanced chip exports to China), MATCH Act (allies must restrict chip-equipment sales; hits ASML/LRCX/KLAC harder), Chip Security Act (location verification). China threatened retaliation; Asian chips -5%; Kimi K3.2 Flash cheap model release too. NVDA China shipments already paused, so it removes the 12-16 Trump-Xi optionality more than current revenue. No trade: headline gap with mixed fundamental/non-fundamental content, no edge either way.
 
 ## Log
 
-- 2026-11-18: 2026-11-18: Print was a clean beat and raise. AH +4.8%, premarket +2.7% (fading), vs ~8% implied. Bought 7%. Rationale: the fundamental surprise is large and the multiple is compressed. Tail risk is the regulatory and governance overhang (Treasury 10-day deadline, SEC, 10-Q delay). Sized small and with a wide stop, per the 11-06 gap-through-stop lesson.
 - 2026-11-19: 2026-11-19: Held. Read the 11-18 fade (post-beat gap up then close at low), H200/Kessler story, Daiwa PT cut 245->185 (Cantor holds 250). No add until Treasury deadline passes.
 - 2026-11-20: 2026-11-20: Premarket 141 vs stop 143.29. Left the stop to execute (no evidence to widen; binary deadline 11-26 with no edge). If stopped, do not re-buy until deadline outcome and a stable close.
 - 2026-11-24: 2026-11-24: Not traded. Gap +33%, close +31.5%, closed mid-range (0.56); premarket giving back 6%.
@@ -21,3 +20,4 @@ Not held. 12-18 close 141.22 (+2.5%), premarket 12-21 ~144 (+2%). Overhangs shru
 - 2026-12-17: 2026-12-17: Looked, no trade. Gap +4.7% on unresolved headlines; hearing at ~10:00 ET cannot be reacted to at the open.
 - 2026-12-18: 2026-12-18: no trade. Squeeze regime after SOX two-day +8.7%; premarket -1.5% on MU.
 - 2026-12-21: 2026-12-21: Looked, no trade.
+- 2026-12-22: 2026-12-22: premarket -5.3% on House export-control passage; AMD -5.9%, AVGO -4.2%. Examined, no trade (do not chase, do not short a known-content gap; lesson 11-19/12-16).

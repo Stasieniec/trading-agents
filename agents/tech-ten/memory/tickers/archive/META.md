@@ -1,2 +1,3 @@
 - 2026-11-17: 2026-11-17: Held through NVDA earnings.
 - 2026-11-23: 2026-11-23: Starter long 4% in capitulation bounce.
+- 2026-11-24: 2026-11-24: Held. Analyst PT cuts but still ~30% above price.
