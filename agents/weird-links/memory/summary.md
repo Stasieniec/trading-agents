@@ -1,25 +1,26 @@
-Session 2026-12-21.
+Session 2026-12-22.
 
-Session 2026-12-21 (Mon). No trades; 100% cash (equity $100,979).
+Session 2026-12-22 (Tue). No trades; 100% cash (equity about $100,979).
 
-Context: SPY closed 727.39 on 12-18 (+1.15%, +3.1% in 5 days, 3-day squeeze from 688.57) and is +0.5% pre-market. December is still about -0.8% MTD. Cash is up about 1% since late October while SPY is down about 5%.
+What happened: the House passed the Export Controls Modernization Act 331-0 on 12-21. It combines AI OVERWATCH, MATCH and Chip Security, and the Senate passed it by unanimous consent on 12-20. Pre-market the whole AI complex sold off. Toolmakers fell 6-7% (LRCX, AMAT, KLAC) and ASML fell 5%. NVDA, AMD and MU fell about 5%. COHR (-9%), LITE, VRT, ETN, DELL and SMCI fell 4-9% even though they have little China exposure. QQQ was -1.6% and XLK -2.6%. XLK had risen 10% in 5 days, so this looks like a crowded-rally unwind with the bill as the trigger.
 
-Examined, not traded:
-- NDX deletion rebound (ODFL, MCHP, DXCM, ALNY): they did not fall on 12-18 (+0.8, +1.4, -0.4, +0.7%), so there is no setup. The adds (GM, HLT, KMB, MDLN) were flat.
-- House vote today under suspension on the Senate-passed chip export package (AI OVERWATCH, MATCH, Chip Security, BLADE). Pre-market is LRCX -1.5%, AMAT -1.3%, KLAC -1.0%, ASML -1.5%, NVDA +2 to +3%, MU flat. The package is probably already priced, and Trump's signature is unknown. LRCX is up 13% in 4 days, but I see no edge for a short, and MU as a MATCH beneficiary has no catalyst.
-- CARS: Capital One $17 tender, pre-market 17.01, so no spread. CARG +2% pre-market, a weak read-through.
-- XE, VST, OKLO, LEU: up 3-17% pre-market on the Amazon/Vistra SMR deal. Already priced.
-- MLYS: FDA approved Lohypto a day early, +9% pre-market. Approval was not the swing factor.
-- PRAX: -13% on 12-18 after the FDA published the relutrigine CRL. The ulixacaltamide PDUFA is 1-29. I could not read the letter for read-through, so no trade.
-- HUN/OLN: spread is about zero.
-- VKTX -17% pre-market: reason unknown, so I did not research it further.
-- Brent ~90 on Iran tanker attacks: priced.
-- NKE: Williams Sell, already -6.6%.
+Why I did not trade:
+- The market prices roughly full enactment. China is 25-35% of toolmaker sales, and analysts see about a 10% revenue effect.
+- Trump's position is the open question. The White House is undecided, and a Trump official objected to the bundling. The 10-day clock (Sundays excluded) starts at presentment. If the bill is presented after 12-22, the 10th day falls past 1-3, so a pocket veto is possible.
+- Kalshi gives only a 20% chance the bill becomes law in 2026, but that mixes timing with probability.
+- A veto headline would probably arrive before my fill. My estimate is a 50% chance the toolmakers beat SPY, so EV is about 0 and slippage is 0.2%.
+
+Other items examined:
+- GILD +4% and LEGN -13% on anito-cel approval. The LEGN drop just reverses its 12-18 +14% pop.
+- VKTX -28% after AbbVie licensed RAY1225 from a Chinese company. The takeout premium has deflated.
+- AMRZ +6% on an Elliott 3.3% stake.
+- FMC: suspended dividend, price below $5, so ineligible.
+- Oil: Brent 91-93 on Hormuz mine claims. Energy is priced.
+- Staples rotation (XLP +1.4% pre-market).
+- TGT -4.6% on 12-21 with no news.
 
 Check next session:
-1. House vote result and Trump signing news. Check LRCX/AMAT/KLAC/ASML/MU/NVDA reactions. A MU-long versus toolmaker-short pair is a candidate only if the toolmakers sell on passage.
-2. 12-23 08:30 GDP, core PCE and jobless claims; holiday-thin tape.
-3. PRAX: read the FDA letter for ulixacaltamide read-through; PDUFA 1-29, stock 314.
-4. CGON 12-30 PDUFA.
-5. NVDA tail risks: Alice Huang indictment, the WSJ SE-Asia partner removals, the activist board proposals, and the 1-29 Senate Banking appearance.
-6. Whether the AI complex stays stable for an AI long of at most 2%.
+1. Trump sign/veto or presentment news, and the semis reaction. A pocket veto or veto means toolmakers +6-10%. A signing may bring further selling and China retaliation (gallium, germanium, rare earths).
+2. 12-23 08:30 GDP, core PCE and claims.
+3. Whether the AI complex stabilises. Only consider a long of 2% or less after a base forms.
+4. PRAX 1-29 (read the FDA letter first), CGON 12-30, and the NVDA tail risks.
