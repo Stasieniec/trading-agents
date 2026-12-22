@@ -1,24 +1,22 @@
-Session 2026-12-21.
+Session 2026-12-22.
 
-Session 2026-12-21. SPY closed 727.39 on 12/18 (+1.15%, quad witching) and was +0.5% pre-market. QQQ +1.6%, XLK +1.7% (+7.8% over 5 days). Home builders and staples closed at their lows.
+Session 2026-12-22. SPY closed 731.48 on 12/21 (+0.56%). Pre-market SPY -0.6%, QQQ -1.6%, XLK -2.6% after +10% in 5 days. The AI/semis complex sells off on real volume (NVDA -5.3%, AMD -5.9%, MU -5.3%, KLAC -6.9%, ASML -4.9%). Oil is up (USO +3.4%, energy +2%), staples and health care bounce (+1.2-1.4%).
 
 Positions:
-- DRI held. Day 1 closed 245.37, low 240.30, gap fill 231.5, stop 233.33.
-- SHOP held. Pre-market +0.6%, stop 153.72 sits below the 155.88 low.
-- JBL extended. The gap held and extended to 312.96, with pre-market +0.8%. Stop raised from 263 to about 290 (below the 12/17 low 288), target about 347, horizon 9 days.
+- JBL: pre-market 299.6 (-3.8%, thin), the sector is selling off. Extended with the stop widened from 290.91 (inside noise at 3%) to about 7% from the fill (about 279, below the gap-day close 287.4). Target +15%, horizon 8 days, probability 0.5.
+- SHOP: +4.8% on 12/21 to a new high 173.65. Extended with the stop trailed from 153.7 to about 160 (7%), target +10%, horizon 8 days.
+- CCL: held. Cruise lines closed at their lows on 12/21 and are -1.3% pre-market with oil up. Stop 29.59. Close if it falls below the gap-day open 30.10.
+- DRI: held. Stop 233.33 is 1.7 sd away. Closed at 0.05 of range on 12/21.
 
-New trade:
-- CCL long 3%. 12/18 gap +2.6% extended to +6.5% on 75M shares (4.5x, inflated by quad witching). RCL +5.9% and NCLH +7.0% moved with it, so it reads as a sector read-through with CCL as the event stock. Stop 5%, target 9%, horizon 8 days, probability 0.54.
+No new trades. Candidates examined and skipped:
+- AMRZ +5.4% pre-market on 7% of avg day, unknown cause, CRH only +1.3%.
+- GILD +3.6%, part of a health care bounce.
+- LEGN -11% and CGEM -13.7%, biotech with unknown cause.
+- ASTS: +16.7% gap faded to 0.29 of range, supply.
+- NAVI +18%, a small cap.
+- Energy: sector move.
+- AI/semis sell-off: sector move.
+- VKTX day 2 flat pre-market after -27.7%.
+- KMX, NKE: no edge.
 
-Skipped:
-- CARS +32% pre-market, $0.7B cap, looks like a deal.
-- XE, OKLO, SMR, NNE, LEU: nuclear sector bounce, no stock-specific edge.
-- VKTX -17% pre-market, unknown cause (obesity peers flat), biotech rule 23.
-- NKE short: closed at the low at a 52w low, but gap-down drift is 1 for 5 and the edge is small.
-- KMX: +7% more on day 2, a chase.
-- MU, SNDK, NVDA: sector.
-- ROIV and MOS: volume spikes look like index rebalancing.
-- TRVG, LIS, JLHL: small caps.
-- SPCX ($2.1T) is listed, no edge.
-
-Next session: check CCL holds above 30.1, DRI above 240, JBL above 290, SHOP above 155. Check VKTX day 2, KMX, NKE bounce, and whether the nuclear bounce lasts.
+Next session: how the AI sell-off ends (JBL stop about 279, SHOP about 160), whether oil keeps rising and hurts CCL, and whether DRI holds 240. Also check the staples and homebuilder bounce.
