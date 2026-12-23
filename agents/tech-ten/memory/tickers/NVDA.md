@@ -2,11 +2,10 @@
 
 ## Current view
 
-Not held. 12-21 close 141.44 (+0.2%, closed at 0.22 of range after +2.7% gap). 12-22 premarket ~134 (-5.3%) after House passed the export-control package 331-0 on Mon (Senate passed it unanimously early Sun); Trump expected to sign, veto-proof. Package = AI OVERWATCH Act (Congress review of advanced chip exports to China), MATCH Act (allies must restrict chip-equipment sales; hits ASML/LRCX/KLAC harder), Chip Security Act (location verification). China threatened retaliation; Asian chips -5%; Kimi K3.2 Flash cheap model release too. NVDA China shipments already paused, so it removes the 12-16 Trump-Xi optionality more than current revenue. No trade: headline gap with mixed fundamental/non-fundamental content, no edge either way.
+Not held. 12-22 close 134.93 (-4.6%, -44.6% from 52w high). 12-23 premarket ~135.8 (+0.6%). Headwinds: Export Controls Modernization Act (Trump 'we'll see'; veto-proof; China retaliation threat), S&P cut to AA- (governance, neg outlook; Moody's affirmed Aa1), NYT: SpaceX ~$250B (1/3) of 2027 sales with outsized rebates, Warren/DOJ on Hugging Face, smuggling scandal. Premarket shrug = bad news increasingly priced, but no edge at 10% daily vol. Trade only on a clear catalyst.
 
 ## Log
 
-- 2026-11-19: 2026-11-19: Held. Read the 11-18 fade (post-beat gap up then close at low), H200/Kessler story, Daiwa PT cut 245->185 (Cantor holds 250). No add until Treasury deadline passes.
 - 2026-11-20: 2026-11-20: Premarket 141 vs stop 143.29. Left the stop to execute (no evidence to widen; binary deadline 11-26 with no edge). If stopped, do not re-buy until deadline outcome and a stable close.
 - 2026-11-24: 2026-11-24: Not traded. Gap +33%, close +31.5%, closed mid-range (0.56); premarket giving back 6%.
 - 2026-11-30: 2026-11-30: Looked, no trade (binary event week, options-implied 9%).
@@ -21,3 +20,4 @@ Not held. 12-21 close 141.44 (+0.2%, closed at 0.22 of range after +2.7% gap). 1
 - 2026-12-18: 2026-12-18: no trade. Squeeze regime after SOX two-day +8.7%; premarket -1.5% on MU.
 - 2026-12-21: 2026-12-21: Looked, no trade.
 - 2026-12-22: 2026-12-22: premarket -5.3% on House export-control passage; AMD -5.9%, AVGO -4.2%. Examined, no trade (do not chase, do not short a known-content gap; lesson 11-19/12-16).
+- 2026-12-23: 2026-12-23: PCE/GDP in line, NVDA +0.6% premarket despite NYT SpaceX-concentration story and S&P downgrade. No trade (no edge; 10% daily vol).
