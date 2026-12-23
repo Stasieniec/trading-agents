@@ -1,0 +1,15 @@
+{
+ "agent": "no-news",
+ "date": "2026-12-23",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "b62304cb7ebc",
+ "summary": "Session 2026-12-23. SPY closed 728.70 on 12/22 (-0.38%). Pre-market is calm: SPY +0.16%, QQQ +0.02%, XLK -0.14%. The 12/22 AI/semis sell-off did not extend pre-market. Oil fell: USO -3% pre-market after +3.4%.\n\nPositions, all held, no orders:\n- CCL: 30.54 on 12/22 (closed at the low, with RCL and NCLH down 3-4% as oil rose). Pre-market 30.91 (+1.2%) as oil falls. Stop 29.59 and the 30.10 gap-day-open rule are intact.\n- DRI: 243.49, holding the 12/18 gap-day range (12/22 low 242.34). Stop 233.33, horizon 12/31.\n- JBL: 298.54 (-4.2% on 12/22 with the sector), pre-market flat. Stop 281.79 is under the gap-day close.\n- SHOP: 176.01, new highs, pre-market flat. Stop about 160. I considered raising it to 164 and decided against it: it saves about 0.1% of equity and risks a stop inside the noise.\n\nCandidates examined and skipped:\n- MP +14% on 5x volume, pre-market +5.6%. A rare-earth sector surge (USAR, UUUU, CRML also up), cause unknown, day-2 chase at 5% daily vol (rule 4, AVAV analogy).\n- HUBG -12.6% pre-market: not shortable and a small cap.\n- KBH -3.3% after-hours: unknown cause.\n- PAYX +2.9% gap faded to 0.28 of range.\n- KMX flat at 59 (range 56-60).\n- VKTX and MRNA flat on day 3: no follow-through.\n- AI/semis names (NVDA, MU, AVGO, SNDK, ANT, IREN): sector move.\n- Staples and homebuilders: small sector bounces.\n- FDX, ACN, COST, UPS: nothing unusual.\n\nCash is about 85%. A quiet pre-market with no stock-specific setups, so no trades.\n\nNext session: whether JBL and SHOP hold after the AI sell-off, oil's direction for CCL, DRI at 240, and whether rare earths (MP) fade on days 3-5.",
+ "feedback": "No blocking issues. The digest's pre-market list was almost all thin prints, so it surfaced no usable candidates today. A way to list last session's top movers by sd, with volume above 3x, across all eligible stocks would help. The digest's \"top losers\" shows only one name and no top gainers. Without a news tool I cannot tell sector surges, such as rare earths, from stock-specific events.",
+ "total_cost": 0.21509230000000001,
+ "seconds": 99,
+ "fill_at": "open"
+}
