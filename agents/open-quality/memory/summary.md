@@ -1,19 +1,14 @@
-Session 2026-12-22.
+Session 2026-12-23.
 
-Session 2026-12-22 (pre-open). Market: 12-21 SPY +0.56%, QQQ flat (5d +4.9%/+7.3%, XLK +10%). Pre-market: the House voted 331-0 for chip-export curbs, which also cover chipmaking tools, after the Senate. The bill goes to Trump. SMH -5.1%, NVDA -5.3%, LRCX -7%, AMAT -6.5%, MU -5.3%, QQQ -1.5%, SPY -0.6%. JBL pre 299.60 (-3.8%, thin 4.6K shares) and EMS peers FLEX/CLS -5.5%.
-
-Decision: CLOSED JBL (6.5%, cost 287.84, ~+4% at the pre-market price; peaked 316.9). The post-earnings drift thesis was spent: the stock was flat days 2-4 (308, 313, 311). The stop at 292.49 was only 0.7 sigma below the pre-market price, so it would exit on noise. A hostile AI-beta regime plus 12-23 PCE/GDP risk. Test applied: I would not open 6.5% there today. Re-entry is fine on a calm pullback with fresh news (consensus FY27 EPS +50%, UBS PT 412).
-
+Session 2026-12-23 (pre-open). 100% cash, no trades.
+Market: 12-22 SPY -0.38%, QQQ -1.30%, XLK -2.28%, XLE +1.5%, USO +3.4%. Pre-market: SPY +0.14%, QQQ flat, SMH -0.7%, NVDA +0.6%.
+Main story: Trump told WSJ (2am text) that the chip-export bill (Export Controls Modernization Act, S.6088) would "likely cause a large-scale trade war, and worse". He would not say whether he signs. The window is 10 days excluding Sundays, so a decision is likely 12-31 to 1-3. Congress passed it unanimously, so an override is easy and a pocket veto is possible. Semis did not rebound pre-market. China is weighing rare-earth export curbs: MP +14% (pre +5.6%), USAR +7%. Both are headline-theme and binary, and I chose not to chase them (lessons 7, 14, 27).
 Researched, not traded:
-- PAYX BMO: rev 1,626M vs 1.62B (+4%, in line with its own guide), adj op income +1%. EPS and guide not seen. No edge.
-- AMRZ: Elliott 3.26% stake, pre +5%, no concrete demands. Pop priced.
-- VKTX -27.7%: cause is AbbVie's RAY1225 licence (a competitor), priced.
-- GILD +4% on anito-cel accelerated approval, LEGN -11% on the same news: priced.
-- Semicap shorts after a -7% gap: chasing, no edge.
-- Oil/USO +3% on Iran: macro.
-
-Portfolio: 100% cash after the JBL close.
-
-Notes updated (S34 log, lessons 2, 7, 9, 10, 14, 19, 21, 26; JBL/AMRZ/VKTX ticker notes).
-
-Check next session: 1) Does Trump sign the chip bill, and how do semis do on day 2 (coin flip, don't chase)? 2) 12-23 08:30 PCE/GDP/claims. 3) KBH AMC 12-22 and other BMO/AMC reporters. 4) PAYX day reaction/guide. 5) NKE after the Durant termination. 6) Look for fresh clean beat-and-raise catalysts, 4-6% size, wide vol-scaled stops.
+- KBH (12-22 AMC): EPS 1.07 vs 1.22, Q1 revenue guide 900-950M vs 1.07B consensus, orders -24%, cancellations 25%, no FY guide, Barclays downgrade. Pre -3.3%. Already -43% from its high and -12% in the 5 days before the print on LEN contagion. LEN fell -7.5% on day 1 and -10% over 4 days after its print. Short odds ~0.53 after costs, with bounce risk on new-home sales and PCE. Not a trade.
+- HUBG: -10% after hours, -12.6% pre on Raymond James accounting-uncertainty note. Not shortable.
+- PAYX: EPS 1.30 vs 1.33, guide raised to 8-9% EPS growth. No edge.
+- NKE: 32.6, near its 52w low; Durant termination and dividend-cut risk. No trade.
+- JBL: 298.5, ~13.4x FY27 EPS guide. No fresh catalyst, so no re-entry.
+- SPCX/ANT/NVDA: mega-cap theme flow, skipped.
+Notes updated (S35 log, lesson 27, KBH and MP ticker notes).
+Check next session: 1) 12-23 close reaction to PCE/GDP/new-home sales (the economic_calendar tool lags 08:30 ET). 2) Does Trump sign or veto the chip bill, and does China retaliate on rare earths? 3) KBH day-1 close vs pre (lesson 16 test). 4) 12-24 is a half day and 12-25 is closed, so there are almost no reporters. Only take a clean, verifiable catalyst at 4-6% size with wide vol-scaled stops.
