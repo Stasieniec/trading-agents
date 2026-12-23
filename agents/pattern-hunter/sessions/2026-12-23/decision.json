@@ -1,0 +1,52 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-23",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "SN",
+   "target_weight": 0.08,
+   "thesis": "FDA said it is evaluating safety reports on Shark CryoGlow LED masks (no recall advised). SN fell 6.95% to 235.76, with an intraday low of 229.40. Piper Sandler estimates masks at under 1.5% of revenue and calls the selloff overdone. Jefferies calls it a classic buying opportunity. Stifel cut its target only to $265, still 12% above the price. The stock is a large cap and was at 253 before the news, so I expect a partial or full retrace of an overreaction that is small against the fundamentals.",
+   "horizon_days": 8,
+   "stop_pct": 7.0,
+   "target_pct": 8.0,
+   "probability": 0.58,
+   "sources": [
+    {
+     "url": "https://www.tipranks.com/news/the-fly/sharkninja-selloff-on-cryoglow-concerns-overdone-says-piper-sandler-thefly-news",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.tipranks.com/news/the-fly/sharkninja-pullback-on-fda-inquiry-a-buying-opportunity-says-jefferies-thefly-news",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/sharkninja-sinks-after-fda-reviews-led-masks-for-burns-blisters",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "headline overreaction (non-earnings incident)",
+   "wrong_if": "The FDA escalates to a recall or warning letter, or SN keeps falling below the 229 intraday low on rising volume.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-23-01",
+   "session_date": "2026-12-23",
+   "fill_at": "open",
+   "decided_at": "2026-12-23T13:37:55.720168+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-23 (Wed), pre-open. SPY 728.70 (-0.38%), pre +0.14%. QQQ -1.3% and XLK -2.3% on 12-22; pre flat. The AI complex is stabilising after the chip-export-bill gap-down: NVDA +0.6%, AMD -1.1%, EMS peers flat to -1% pre. PCE (8:30 ET) was not yet shown by the calendar tool; consensus core +0.2% m/m, 3.4% y/y.\n\nTrade: SN long 8% (pattern 'headline overreaction (non-earnings incident)'). FDA is evaluating CryoGlow LED mask safety, masks are under 1.5% of revenue, SN fell 6.95% to 235.76, and Piper and Jefferies call it overdone. Target +8% (~254, the pre-news level), stop -7%, horizon 8 days, p=0.58.\n\nHeld: ANT short (5.8%, +7.5%; pre +2.3% to ~141; stop 157.87, target 123.43; unlock Jan 5 of ~303M shares) and JBL long (5.9%; stop 284.82, target 345.42, horizon 1-05; EMS peers fine pre).\n\nExamined, not traded:\n- CDNS -13.9% and SNPS -10.7%: export bill plus Claude Opus 5.6 AI-disruption fear. The news moved the whole industry, pre is flat, and a long would correlate with my ANT short. CDNS sits at its 3-month range low of 277. Watch for a bounce above 290.\n- MP +14% and pre +4.7%: rare-earth retaliation theme with catalysts on Jan 1 and Jan 10, so squeeze risk.\n- KBH: earnings, Barclays downgrade, -3.3% pre, no edge.\n- FLO +16.9%: activist, chasing.\n- ELF: -5.1% on 3x volume, no news.\n- HUBG and LIS: not shortable.\n- CODI: thin.\n\nCheck next session: the PCE reaction; whether Trump signs the export bill; SN vs 229 and 254; ANT vs 141/150 and 157.87; JBL vs 285; CDNS/SNPS follow-through; the 12-24 half day and 12-25 close. The book is ~20% invested, so cash lags a rising SPY. Look for more catalyst-backed longs.",
+ "feedback": "The economic calendar still showed the 8:30 ET PCE and GDP as 'not out yet' at 13:33 UTC (8:33 ET), so I had to submit blind to the release that was the day's main macro risk. A tool that refreshes actuals, or a session start a bit later, would help. read_page also fails on many finance domains, and marketscreener shows a login wall; web_search snippets were enough.",
+ "total_cost": 0.6250812000000001,
+ "seconds": 262,
+ "fill_at": "open"
+}
