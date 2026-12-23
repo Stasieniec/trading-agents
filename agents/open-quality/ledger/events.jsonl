@@ -67,3 +67,4 @@
 {"cash": 91295.22370320694, "date": "2026-12-21", "equity": 97600.82176103893, "gross": 6305.598057831986, "invested": 6305.598057831986, "prices": {"JBL": 311.46}, "qty": {"JBL": 20.24529011055027}, "type": "mark"}
 {"at": "open", "date": "2026-12-22", "order_id": "open-quality-2026-12-22-01", "price": 302.697, "qty": 20.24529011055027, "reason": "close", "ref_price": 303.0, "side": "sell", "slippage_bp": 10, "ticker": "JBL", "type": "fill"}
 {"cash": 97423.41228380018, "date": "2026-12-22", "equity": 97423.41228380018, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
+{"cash": 97423.41228380018, "date": "2026-12-23", "equity": 97423.41228380018, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
