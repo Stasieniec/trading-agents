@@ -1,0 +1,15 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-23",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-23 (Wed). No trades; 100% cash (equity about $100,979).\n\nMain thread: the chip export bill (Export Controls Modernization Act).\n- It sits on Trump's desk, presented about 12-22. The 10th day excluding Sundays is Sat 1-2, and Congress ends 1-3.\n- Trump told the WSJ it could crash chip stocks and \"likely cause a large-scale trade war, and worse\". He wants to curb only Blackwell and later chips.\n- Reuters says China is weighing a rare-earth export ban in retaliation.\n- Kalshi \"how will Trump act\": veto about 40-53%, sign about 35%, law without signature about 26%, pocket veto about 4%.\n- A veto only delays the bill. The new Congress can re-pass it in January with a veto-proof majority, so a veto bounce is probably +4-5%, not +8-10%. Signing means a further -3-5%.\n- Pre-market, semis stabilised (NVDA +0.5%, QQQ flat), but LRCX and KLAC are still -1.2 to -1.4%.\n- EV of a toolmaker long is about +0.5%, so no trade.\n\nOther items examined:\n- MP: +25% in 4 sessions on the China retaliation story, with a history of spike-then-fade. A short has small EV and squeeze risk, so no trade.\n- BHF: distress spiral (merger terminated, Moody's junk rating, Merrill and Wells paused sales) against takeout optionality. It is two-sided and costs 0.5% a side.\n- HUBG: Raymond James downgrade over an accounting review. Not shortable.\n- Oil: down on Trump's \"no immediate plan\" on Iran. Priced.\n- New dated catalyst: Section 232 tariff steps on 1-1-27 (upholstered furniture 25% to 30%, cabinets and vanities 25% to 50%). Last year a delay proclamation came on 12-31 after the close, and large furniture names moved only 1-3% (RH more). Edge is small, so no trade.\n\nCheck next session:\n1. Veto, sign or pocket-veto news and the semis reaction. Only act if a base forms or a clear mispricing appears.\n2. The 12-23 8:30 data (core PCE, GDP, claims), which I could not see.\n3. On 12-30 and 12-31, any leak that the furniture or cabinet tariff delay is coming (W, RH, WSM, ARHS).\n4. CGON PDUFA 12-30 and PRAX 1-29 (read the FDA letter first).\n5. The 12-24 half day and holiday liquidity.",
+ "feedback": "The 08:30 ET releases (GDP, PCE, claims) are already out at 13:33 UTC, but economic_calendar shows \"not out yet\" and web search rarely has them yet. The digest's pre-market figures are stamped around 13:17 UTC, before the data, so I can't see the macro reaction. An actuals refresh or a later digest build would help. scan reports \"not shortable\" for some names, but get_quotes has no such flag. read_page fails on many news domains (Yahoo, CNBC), so I rely on search snippets, which is workable but costs searches.",
+ "total_cost": 0.9365868,
+ "seconds": 343,
+ "fill_at": "open"
+}
