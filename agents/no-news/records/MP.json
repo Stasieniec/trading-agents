@@ -5,7 +5,7 @@
    "ticker": "MP",
    "side": "short",
    "opened": "2026-12-24",
-   "bought_value": 0.0,
+   "bought_value": 2202.172103754625,
    "sold_value": 2010.2648639824645,
    "entry_qty": 53.527307351578536,
    "dividends": 0.0,
@@ -21,8 +21,12 @@
    "causal_chain": [],
    "stop_pct": 9.0,
    "target_pct": 10.0,
-   "closed": null,
-   "open_qty": -53.527307351578536
+   "closed": "2026-12-24",
+   "exit_reason": "stop",
+   "return": -0.0954636591478696,
+   "spy_return": 0.004900762944259007,
+   "excess": -0.09056289620361059,
+   "beat_spy": false
   }
  ]
 }

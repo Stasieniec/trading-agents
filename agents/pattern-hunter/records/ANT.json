@@ -5,7 +5,7 @@
    "ticker": "ANT",
    "side": "short",
    "opened": "2026-12-21",
-   "bought_value": 0.0,
+   "bought_value": 6720.902122793948,
    "sold_value": 6335.729518307392,
    "entry_qty": 42.52931447539203,
    "dividends": 0.0,
@@ -39,8 +39,12 @@
    "target_pct": 15,
    "pattern": "index inclusion fade",
    "wrong_if": "ANT holds above about 160 on heavy volume as the AI squeeze continues, so the index-demand exhaustion thesis fails.",
-   "closed": null,
-   "open_qty": -42.52931447539203
+   "closed": "2026-12-24",
+   "exit_reason": "stop",
+   "return": -0.06083185131841467,
+   "spy_return": 0.012155768862635696,
+   "excess": -0.04867608245577897,
+   "beat_spy": false
   }
  ]
 }
