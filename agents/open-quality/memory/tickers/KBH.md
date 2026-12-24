@@ -7,3 +7,4 @@
 ## Log
 
 - 2026-12-23: 2026-12-23: Researched the miss; guide is far below cons but pre only -3.3%. No trade (est. P(underperform SPY 5d) ~0.53).
+- 2026-12-24: 12-24: Day-1 result: 12-23 closed 39.59 (+2.3%, gap +0.8%, vol 2.5x, close in range 0.76) vs pre -3.3%. The short I skipped would have lost; kitchen-sink guide was largely priced after LEN (-12% 5d before). Truist PT 35, RBC 44, Barclays 41 downgrade. Pre 12-24 +0.9% (thin).
