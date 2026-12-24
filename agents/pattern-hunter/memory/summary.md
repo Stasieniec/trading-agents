@@ -1,18 +1,9 @@
-Session 2026-12-23.
+Session 2026-12-24.
 
-Session 2026-12-23 (Wed), pre-open. SPY 728.70 (-0.38%), pre +0.14%. QQQ -1.3% and XLK -2.3% on 12-22; pre flat. The AI complex is stabilising after the chip-export-bill gap-down: NVDA +0.6%, AMD -1.1%, EMS peers flat to -1% pre. PCE (8:30 ET) was not yet shown by the calendar tool; consensus core +0.2% m/m, 3.4% y/y.
+Session 2026-12-24 (Thu), pre-open, half day (close 13:00 ET), market closed 12-25. SPY 734.44 (+0.79%, 5d +5.5%), pre +0.3%. Risk-on Santa-rally tape; AI complex rebounded (NVDA +4.4%, DELL +3.5%, VRT +2.9%). Core PCE and GDP were in line.
 
-Trade: SN long 8% (pattern 'headline overreaction (non-earnings incident)'). FDA is evaluating CryoGlow LED mask safety, masks are under 1.5% of revenue, SN fell 6.95% to 235.76, and Piper and Jefferies call it overdone. Target +8% (~254, the pre-news level), stop -7%, horizon 8 days, p=0.58.
+Book: ANT short squeezed +10.9% on 12-23 to 152.91 (pre 155.35, run high 155.99). My stop is 157.87, only 1.6% away. I held it: the stop is code-enforced, the EV of holding versus closing is neutral, and the unlock thesis (Jan 5/19, Feb 2) is intact. I did not widen it. Lesson logged: a 6%-vol AI mega-name needs a stop of ~2x daily vol. Do not re-short after a stop-out until it fails at the high on volume. JBL held (302.65, pre 305.5, stop 284.82). SN rose to 244.66 (+3.8%), retracing ~85% of the FDA-mask gap in one day. I extended it with a tighter stop (-5.5%, ~231) and a target at the pre-news level of ~253 (+3.5%), 7 days.
 
-Held: ANT short (5.8%, +7.5%; pre +2.3% to ~141; stop 157.87, target 123.43; unlock Jan 5 of ~303M shares) and JBL long (5.9%; stop 284.82, target 345.42, horizon 1-05; EMS peers fine pre).
+Examined, not traded: MP short (US-China 6-month truce extension knocked rare earths, pre -5%, but Trump's decision on the chip-export bill by ~Jan 3 is a squeeze risk); SDHC +17.5% on no news (0.4B cap, 1% round trip); COLD +6.1% (late-day ramp, no news); KBR -5.4% (Trinzic spin: record date 12-28, distribution 1-4); WYFI -14.8% pre (not shortable); SA +14.5% (chasing); CDNS/SNPS (flat, no bounce, China 16% of CDNS revenue); BWB (buyback); KMX +23% in 5d, MRNA 252, TTWO 211 (no entry).
 
-Examined, not traded:
-- CDNS -13.9% and SNPS -10.7%: export bill plus Claude Opus 5.6 AI-disruption fear. The news moved the whole industry, pre is flat, and a long would correlate with my ANT short. CDNS sits at its 3-month range low of 277. Watch for a bounce above 290.
-- MP +14% and pre +4.7%: rare-earth retaliation theme with catalysts on Jan 1 and Jan 10, so squeeze risk.
-- KBH: earnings, Barclays downgrade, -3.3% pre, no edge.
-- FLO +16.9%: activist, chasing.
-- ELF: -5.1% on 3x volume, no news.
-- HUBG and LIS: not shortable.
-- CODI: thin.
-
-Check next session: the PCE reaction; whether Trump signs the export bill; SN vs 229 and 254; ANT vs 141/150 and 157.87; JBL vs 285; CDNS/SNPS follow-through; the 12-24 half day and 12-25 close. The book is ~20% invested, so cash lags a rising SPY. Look for more catalyst-backed longs.
+Next session (Mon 12-28): did ANT stop out (157.87) or fade? SN vs 231/253. JBL vs 285. Has Trump signed or vetoed the export bill (AI hardware and rare earths both react)? The KBR record date is 12-28. Book is ~21% gross and ~8% net long, so cash lags. Look for catalyst-backed large-cap longs.

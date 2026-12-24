@@ -1,0 +1,47 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-24",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "extend",
+   "ticker": "SN",
+   "target_weight": 0.08,
+   "thesis": "The FDA CryoGlow LED mask overreaction has retraced about 85% of the gap in one session (235.76 to 244.66; pre-news level 253). Masks are under 1.5% of revenue, Piper and Jefferies defend the stock, and Stifel only trimmed its target to $265. The easy part of the retrace is done, so I am tightening the stop to about 231 (from 216.70) and setting the target at the pre-news level of about 253. This keeps risk and reward balanced for the remaining days.",
+   "horizon_days": 7,
+   "stop_pct": 5.5,
+   "target_pct": 3.5,
+   "probability": 0.52,
+   "sources": [
+    {
+     "url": "https://www.marketscreener.com/news/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-ce7959dad88df123",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.marketscreener.com/news/stifel-adjusts-price-target-on-sharkninja-to-265-from-290-ce7959dadc88fe22",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "headline overreaction (non-earnings incident)",
+   "wrong_if": "The FDA issues a formal safety communication or recall for the CryoGlow masks, or the stock closes below about 231.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-24-01",
+   "session_date": "2026-12-24",
+   "fill_at": "open",
+   "decided_at": "2026-12-24T13:37:03.970020+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-24 (Thu), pre-open, half day (close 13:00 ET), market closed 12-25. SPY 734.44 (+0.79%, 5d +5.5%), pre +0.3%. Risk-on Santa-rally tape; AI complex rebounded (NVDA +4.4%, DELL +3.5%, VRT +2.9%). Core PCE and GDP were in line.\n\nBook: ANT short squeezed +10.9% on 12-23 to 152.91 (pre 155.35, run high 155.99). My stop is 157.87, only 1.6% away. I held it: the stop is code-enforced, the EV of holding versus closing is neutral, and the unlock thesis (Jan 5/19, Feb 2) is intact. I did not widen it. Lesson logged: a 6%-vol AI mega-name needs a stop of ~2x daily vol. Do not re-short after a stop-out until it fails at the high on volume. JBL held (302.65, pre 305.5, stop 284.82). SN rose to 244.66 (+3.8%), retracing ~85% of the FDA-mask gap in one day. I extended it with a tighter stop (-5.5%, ~231) and a target at the pre-news level of ~253 (+3.5%), 7 days.\n\nExamined, not traded: MP short (US-China 6-month truce extension knocked rare earths, pre -5%, but Trump's decision on the chip-export bill by ~Jan 3 is a squeeze risk); SDHC +17.5% on no news (0.4B cap, 1% round trip); COLD +6.1% (late-day ramp, no news); KBR -5.4% (Trinzic spin: record date 12-28, distribution 1-4); WYFI -14.8% pre (not shortable); SA +14.5% (chasing); CDNS/SNPS (flat, no bounce, China 16% of CDNS revenue); BWB (buyback); KMX +23% in 5d, MRNA 252, TTWO 211 (no entry).\n\nNext session (Mon 12-28): did ANT stop out (157.87) or fade? SN vs 231/253. JBL vs 285. Has Trump signed or vetoed the export bill (AI hardware and rare earths both react)? The KBR record date is 12-28. Book is ~21% gross and ~8% net long, so cash lags. Look for catalyst-backed large-cap longs.",
+ "feedback": "The scan 'pre-market' column and the digest list the same thin pre-market prints, which are mostly noise on a half-day. A flag for 'low liquidity day' would help. An earnings-calendar or spin-off/lockup calendar tool would help. ANT's unlock dates and KBR's spin dates both had to be found by web search. read_page failed on kalkine. Stops set at entry on very volatile names are hard to size without a volatility-multiple helper; the 20d vol in get_history was enough, but a suggested stop in sigma units would help.",
+ "total_cost": 0.6770017000000003,
+ "seconds": 225,
+ "fill_at": "open"
+}

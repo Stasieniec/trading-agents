@@ -2,8 +2,9 @@
 
 ## Current view
 
-12-23: PASSED short. +13.95% 12-22 (40.83, 5x vol; 5d +21%->~+40% with pre) on rare-earth theme: House chip-export bill -> Beijing threatened countermeasures; DoD magnet rule starts 1-1-2027; China's suspension of rare-earth export controls expires 1-10-2027. Pre +4.65% on 12.6% of avg vol (42.7). Attention spike but two scheduled catalysts ahead (1-1, 1-10) = squeeze risk (KODK lesson). Only short if it fails at the open with a sharp reversal, stop above the high.
+12-24: PASSED short again. US-China 6-month trade-truce extension (Bessent 12-23, MOFCOM confirmed; NBC/NPR) holds off Chinese rare-earth export controls; MP pre 37.97 (-5.3%), 12-23 reversal day high 45.39 close 40.08 on 49M shares (5.9x). Pre-rally base 35.8 (12-21). The chip-export bill signing by Trump (deadline ~Jan 3) could re-ignite rare-earth retaliation = binary squeeze risk. Short only if bill is vetoed/shelved or MP bounces to ~41-42 on no news.
 
 ## Log
 
 - 2026-12-23: 12-23: examined, not traded.
+- 2026-12-24: 2026-12-24: passed; remaining retrace ~5.7% vs squeeze jump-risk and 0.25% slippage each way.
