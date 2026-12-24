@@ -1,0 +1,28 @@
+{
+ "ticker": "MP",
+ "trades": [
+  {
+   "ticker": "MP",
+   "side": "short",
+   "opened": "2026-12-24",
+   "bought_value": 0.0,
+   "sold_value": 2010.2648639824645,
+   "entry_qty": 53.527307351578536,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Blow-off reversal in the rare-earth group: MP +14% on 12/22 (5x volume), then 12/23 gapped +5.3% to 45.39 and closed 40.08 at 0.20 of range on 49.3M shares (7x), after-hours -4.2%, pre-market -5.3%. USAR, CRML and UUUU all closed at 0.09-0.25 of range with -5 to -9% after-hours, so the whole group is selling off. Heavy-volume reversal at the extreme is supply (rule 15). Gap-fill target is the 12/21 close 35.8, base 34. Cause of the surge is unknown (price/volume only), so I size at 2%.",
+   "extensions": [],
+   "order_id": "no-news-2026-12-24-01",
+   "at": "open",
+   "horizon_end": "2027-01-04",
+   "probability": 0.55,
+   "horizon_days": 5,
+   "sources": [],
+   "causal_chain": [],
+   "stop_pct": 9.0,
+   "target_pct": 10.0,
+   "closed": null,
+   "open_qty": -53.527307351578536
+  }
+ ]
+}

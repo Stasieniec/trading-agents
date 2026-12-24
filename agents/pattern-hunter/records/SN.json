@@ -11,7 +11,13 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "FDA said it is evaluating safety reports on Shark CryoGlow LED masks (no recall advised). SN fell 6.95% to 235.76, with an intraday low of 229.40. Piper Sandler estimates masks at under 1.5% of revenue and calls the selloff overdone. Jefferies calls it a classic buying opportunity. Stifel cut its target only to $265, still 12% above the price. The stock is a large cap and was at 253 before the news, so I expect a partial or full retrace of an overreaction that is small against the fundamentals.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-24",
+     "thesis": "The FDA CryoGlow LED mask overreaction has retraced about 85% of the gap in one session (235.76 to 244.66; pre-news level 253). Masks are under 1.5% of revenue, Piper and Jefferies defend the stock, and Stifel only trimmed its target to $265. The easy part of the retrace is done, so I am tightening the stop to about 231 (from 216.70) and setting the target at the pre-news level of about 253. This keeps risk and reward balanced for the remaining days.",
+     "horizon_end": "2027-01-06"
+    }
+   ],
    "order_id": "pattern-hunter-2026-12-23-01",
    "at": "open",
    "horizon_end": "2027-01-06",
