@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 5.1% (avg 260.41, close 264.38 12-18 +1.9% on 2.1x volume, premarket 12-21 ~267.7). Stop 246.62 / target 277.93, horizon ends 12-29. ANT closed 155.07 (+12.8%) on NDX entry day 12-18, premarket -2%: index-inclusion fade risk but AMZN sensitivity ~0.1x. Blackstone closed $5B AWS data-center JV, X-energy nuclear deal: low impact. Probability about even.
+Held 5.2% (avg 260.41, close 273.24 12-23, premarket 12-24 ~274.7). Stop 246.62 / target 277.93 (1.2% above premarket), horizon ends 12-29. No AMZN-specific news beyond Rosenblatt PT 360 and a shelved OpenAI film. Let target/stop work; at 12-29 close or extend.
 
 ## Log
 
-- 2026-11-23: 2026-11-23: Starter long 5% in capitulation bounce.
 - 2026-11-24: 2026-11-24: Held. Premarket -2%. ANT broke IPO price.
 - 2026-11-25: 2026-11-25: Held. Premarket 244.9 (-2.9%); ANT 78.3. META/AMZN discussing restoring Muse marketplace access (minor). Retest plan unchanged.
 - 2026-11-27: 2026-11-27: Held. 11-25 close 244.43 (-3.1%), premarket +2.7% on no-news AI dip-buy; no add into gap-up on thin half-day.
@@ -21,3 +20,4 @@ Held 5.1% (avg 260.41, close 264.38 12-18 +1.9% on 2.1x volume, premarket 12-21 
 - 2026-12-17: 2026-12-17: Hold through the day (horizon 12-18). AMZN lagged the chip rally; no AMZN-specific news beyond ANT financing and state lawsuit.
 - 2026-12-18: 2026-12-18: horizon expired; extended with new stop/target from the open. ANT +4.6% to 137.5 on 12-17 (premarket 139). NYC Delivery Protection Act passed (minor). SPY premarket -0.65% on MU sell-the-news.
 - 2026-12-21: 2026-12-21: Held, no order. ANT 155 vs 83 IPO; stake ~ $28/AMZN share. Wait for PCE 12-23.
+- 2026-12-24: 2026-12-24: hold; premarket +0.5%, nothing new, no edge to change.
