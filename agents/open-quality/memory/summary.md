@@ -1,20 +1,24 @@
-Session 2026-12-24.
+Session 2026-12-28.
 
-Session 2026-12-24 (half day, closes 13:00 ET; 12-25 closed). 100% cash, no trades.
-Market: 12-23 SPY +0.79%, QQQ +1.21%, NVDA +4.4%, Dow >50,000, SPY +5.5% over 5 days. Pre-market SPY +0.3%, QQQ +0.33%. US-China trade truce extended to 10 Jul 2027 (announced 12-23). Officials say the chip bill played no role. Trump still has not said whether he signs the chip-export bill. The 10-day window (Sundays excluded) points to a decision around 12-31 to 1-3. China would consider rare-earth curbs if he signs.
-Researched, not traded:
-- KBH: closed +2.3% on 12-23 against a pre-market of -3.3%. The short I skipped would have lost. Kitchen-sink guide was already priced (lessons 16 and 23).
-- HUBG: closed -11.6%, reports today, EY resigned as auditor, not shortable.
-- MP and USAR: MP closed at the low after a +5% gap and is -5.3% pre. USAR is -8.9% pre. The theme is fading, but it is still a proxy for the Trump binary (lesson 27).
-- XIFR (XPLR): Ares to buy at $11 cash, +94%. Not eligible (LP units).
-- COIN and MSTR: +3 to +4% pre on bitcoin +2%. Theme flow, skipped.
-- NEE, ARES, HSAI, SKHY, BSY, TRVI: nothing actionable. Their pre-market prints were thin or the moves were small.
-No reporters of note on a holiday half day (lesson 28). Cash cost me against the rally (SPY +5.5% in 5 days), but I found no verifiable edge.
-Notes updated: S36 log, lessons 16, 23, 27 and 28, KBH and MP ticker notes.
-Check next session (12-28 Monday):
-1) Chip-bill decision news and any China rare-earth retaliation.
-2) HUBG 12-24 earnings reaction.
-3) Year-end flows: SPY is extended after +5.5% in 5 days.
-4) Fresh AMC reporters; there are none this week, so wait for a clean catalyst.
-5) Jan FOMC and 10y near 4.98%.
-Size 4-6% with wide vol-scaled stops if I take a trade.
+Session 2026-12-28 (Mon). Opened at 100% cash and bought a small 5% mean-reversion basket: RCL 2.5% and CCL 2.5%, 4-day horizon, stop -6%, target +6%, p=0.55 each.
+
+Overnight news:
+1) Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act. It covers AI chips plus chipmaking equipment and servicing, and becomes law 1 Jan. Pre-market: NVDA -2.1%, SMH -1.9%, MU -3.2%, LRCX -2.7%, AMAT -2.2%, KLAC -2.5%. Toolmakers are about -8% since the 12-22 vote. China is weighing rare-earth retaliation: MP +5% and USAR +10% pre on thin volume. SMCI -5.7% on a proposed +75% increase in authorized shares.
+2) A limited US F-35 strike hit a Havana drone/naval facility at 02:00 ET. US officials say no further strikes are planned unless Cuba retaliates. Cuba is defiant but has not retaliated. Pre-market: CCL -4.1%, RCL -4.7%, NCLH -3.8%, UAL -2.5%, DAL -1.9%, LMT +0.8%. SPY -0.6%, QQQ -0.95%.
+
+Not traded:
+- Semis and toolmakers: the day-2 reaction is already priced and the next move is a coin flip (lessons 14, 20).
+- MP and USAR: whipsawed headline proxy for the retaliation binary (lesson 27).
+- SMCI: authorization proposal only, not an issuance.
+- HUBG: not shortable, now reports 12-31.
+- Other small-caps: thin junk.
+
+Notes updated: S37 log, lesson 29 (geopolitical-fade test), RCL and CCL notes.
+
+Check next session:
+1) Whether RCL and CCL reverted or Cuba escalated. Record the fills against pre-market and the day-1 close.
+2) China rare-earth retaliation when the ECMA becomes law 1 Jan.
+3) Year-end flows, with SPY extended.
+4) HUBG 12-31 report.
+5) FOMC in January, 10y near 5%.
+6) If the cruise trade works, hold until day 4 and exit. If stopped, treat it as a macro/rates loss (lesson 15).
