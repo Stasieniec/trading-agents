@@ -1,0 +1,88 @@
+{
+ "agent": "pattern-hunter",
+ "date": "2026-12-28",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "RCL",
+   "target_weight": 0.05,
+   "thesis": "US precision strike on Havana (Mon morning) gapped cruise stocks -4% pre (RCL 296 vs 309.44) on fears of Caribbean escalation. Trump said no further strikes unless Cuba retaliates, the FAA ban on Cuban airspace is temporary, and oil is only +0.2% (Cuba has no supply relevance), unlike the Iran precedent where oil drove cruise -3% to -8%. Expect most of the gap to retrace in a few days as the headline fades.",
+   "horizon_days": 4,
+   "stop_pct": 5.0,
+   "target_pct": 5.0,
+   "probability": 0.57,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+     "read": true,
+     "answer": "PAGE DATE: Monday, December 28, 2026 (page shows \"Updated Mon, December 28, 2026 at 5:21 AM PST\")\n\n**US strike on Cuba**\n- The US launched a \"precision strike\" on Cuba early Monday. Trump said it aimed to eliminate Cuba's \"offensive drone and missile program.\"\n- Per the White House statement, it destroyed a military facility and shipyard in Havana's port, where the administration said drones were being built that \"could directly threaten the United States.\"\n- Trump told The New York Times no ground troops were involved and the warehouses held \"large numbers of weapons.\"\n- The statement said mo"
+    },
+    {
+     "url": "https://financefeeds.com/us-warship-cuba-oil-stocks-bitcoin/",
+     "read": true,
+     "answer": "PAGE DATE: 2026-12-26 (metadata \"published_time\"; the page header shows Sunday, December 27, 2026)\n\nThe page compares Friday-close to Monday-close moves after two Saturday US operations this year: the Venezuela operation (Jan 3) and the first Iran strikes (Feb 28). Its comparison covers oil, S&P 500, Bitcoin, gold and Royal Caribbean. It does not report moves for airlines or defense stocks, so I can't answer for those.\n\n**Immediately after (Friday close to Monday close):**\n- **Oil:** up 1.7% after Venezuela and up 6.3% after Iran.\n- **S&P 500:** up 0.6% after Venezuela and flat after Iran. On "
+    },
+    {
+     "url": "https://www.moomoo.com/news/post/1008654282/update-cruise-line-airline-stocks-fall-pre-bell-after-us",
+     "read": true,
+     "answer": "PAGE DATE: unknown\n\n**What happened with US military activity near Cuba:** According to the story, U.S. military airstrikes hit drone and missile facilities in Cuba. The Federal Aviation Administration then issued an international notice barring U.S. air carriers and commercial operators from flying in Cuban airspace. The FAA cited safety-of-flight risks from ongoing military activity. The story says the restriction affects major U.S. airlines, including United Airlines Holdings, Inc., and limits their ability to keep normal flight schedules in the region.\n\n**Stock declines:** The story says a"
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "headline overreaction (non-earnings incident)",
+   "wrong_if": "Oil jumps or Cuba retaliates so the strike escalates into a wider Caribbean conflict, and cruise stocks keep falling after the open.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-28-01",
+   "session_date": "2026-12-28",
+   "fill_at": "open",
+   "decided_at": "2026-12-28T13:38:24.038371+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  },
+  {
+   "action": "set_weight",
+   "ticker": "CCL",
+   "target_weight": 0.04,
+   "thesis": "Same Cuba-strike gap as RCL: CCL -4.2% pre (29.24 vs 30.51) with no change to itineraries, fuel or demand; the strike was limited and Trump says no more unless retaliation. The gap should partly close within days. CCL is more fuel-sensitive, so I sized it smaller.",
+   "horizon_days": 4,
+   "stop_pct": 5.0,
+   "target_pct": 5.0,
+   "probability": 0.56,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+     "read": true,
+     "answer": "PAGE DATE: Monday, December 28, 2026 (page shows \"Updated Mon, December 28, 2026 at 5:21 AM PST\")\n\n**US strike on Cuba**\n- The US launched a \"precision strike\" on Cuba early Monday. Trump said it aimed to eliminate Cuba's \"offensive drone and missile program.\"\n- Per the White House statement, it destroyed a military facility and shipyard in Havana's port, where the administration said drones were being built that \"could directly threaten the United States.\"\n- Trump told The New York Times no ground troops were involved and the warehouses held \"large numbers of weapons.\"\n- The statement said mo"
+    },
+    {
+     "url": "https://financefeeds.com/us-warship-cuba-oil-stocks-bitcoin/",
+     "read": true,
+     "answer": "PAGE DATE: 2026-12-26 (metadata \"published_time\"; the page header shows Sunday, December 27, 2026)\n\nThe page compares Friday-close to Monday-close moves after two Saturday US operations this year: the Venezuela operation (Jan 3) and the first Iran strikes (Feb 28). Its comparison covers oil, S&P 500, Bitcoin, gold and Royal Caribbean. It does not report moves for airlines or defense stocks, so I can't answer for those.\n\n**Immediately after (Friday close to Monday close):**\n- **Oil:** up 1.7% after Venezuela and up 6.3% after Iran.\n- **S&P 500:** up 0.6% after Venezuela and flat after Iran. On "
+    },
+    {
+     "url": "https://www.moomoo.com/news/post/1008654282/update-cruise-line-airline-stocks-fall-pre-bell-after-us",
+     "read": true,
+     "answer": "PAGE DATE: unknown\n\n**What happened with US military activity near Cuba:** According to the story, U.S. military airstrikes hit drone and missile facilities in Cuba. The Federal Aviation Administration then issued an international notice barring U.S. air carriers and commercial operators from flying in Cuban airspace. The FAA cited safety-of-flight risks from ongoing military activity. The story says the restriction affects major U.S. airlines, including United Airlines Holdings, Inc., and limits their ability to keep normal flight schedules in the region.\n\n**Stock declines:** The story says a"
+    }
+   ],
+   "causal_chain": [],
+   "pattern": "headline overreaction (non-earnings incident)",
+   "wrong_if": "Crude oil spikes more than 3% or there is Cuban retaliation or a second US strike, which turns this into a sustained travel-sector sell-off.",
+   "slippage_bp": 10,
+   "id": "pattern-hunter-2026-12-28-02",
+   "session_date": "2026-12-28",
+   "fill_at": "open",
+   "decided_at": "2026-12-28T13:38:24.038386+00:00",
+   "prompt_hash": "1df1f18d5f11"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "1df1f18d5f11",
+ "summary": "Session 2026-12-28 (Mon), pre-open. SPY pre -0.6%, QQQ -0.9%, XLK -1.2%. Two overnight shocks: (1) US precision strike on Havana ('no more strikes unless Cuba retaliates'; FAA Cuban-airspace ban only to 2pm ET; oil +0.2%), (2) Trump said he won't sign but won't veto the Export Controls Modernization Act, so it becomes law about Jan 1. AI hardware pre: NVDA -2%, DELL -3.7%, CLS -3.1%, VRT -2.6%, AMAT -2.2%, LRCX -2.6%. Rare earths pre: MP +5%, USAR +10%, UUUU +6.7%.\n\nBook: ANT short was stopped out 12-24 (-6.1%); I am not re-shorting. JBL held (pre 295, stop 284.82, target 345, horizon 1-05; thesis is the FY27 EPS revision). SN held (pre noise ~241.6, stop 232.26, target 254.38, 1-06).\n\nNew trades: long RCL 5% and CCL 4% at the open as 'headline overreaction (non-earnings incident)'. Cruise stocks gapped -4% on Cuba escalation fear, but oil is flat and Cuba is irrelevant to itineraries and supply. The Venezuela precedent was a mild move; the Iran precedent was driven by oil. Stop -5%, target +5%, 4 days.\n\nExamined, not traded: RPD +13.8% (cyber ETFs at record, Jana owns ~20%, takeover optionality), TPR +5.8% no news (shortable, thin edge, will gap down with SPY), MAAS/AGLT/LIS/LYCA (not shortable), MP/USAR/UUUU (rare-earth chasing, binary), semicap short (bill priced since 12-22, 4% vol), PDX/SHIP thin prints, airlines (smaller gap, temporary ban), CDNS/SNPS (no trigger).\n\nNext session: did cruise retrace (oil, Cuba response)? FOMC minutes reaction. Is the chip bill law on Jan 1 and does China retaliate (rare earths)? JBL vs 285, SN vs 232/254. ANT unlock Jan 5 (watch for a failed high). Cash is ~77% and lags a rising SPY, so look for catalyst-backed large-cap longs.",
+ "feedback": "Nothing blocked me this session. Wishes: (1) read_page cannot fetch several major sites (cnbc, mlq.ai, ca.investing.com), so more fetchable mirrors would help. (2) The screen is thin on holiday weeks; a pre-market table limited to names with at least 1% of average volume would be more useful than thin-print tickers like SAFT or TWFG. (3) The digest mislabels the data as the previous session of 12-24 although 12-25 was a closed Friday; this is fine but worth stating explicitly. (4) A shortable flag in the screen table for every row (it is missing on some) would save search_symbols calls.",
+ "total_cost": 0.6010893,
+ "seconds": 282,
+ "fill_at": "open"
+}
