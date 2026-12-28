@@ -1,0 +1,1866 @@
+{
+ "date": "2026-12-28",
+ "built_at": "2026-12-28T13:33:26.118350+00:00",
+ "previous_session": "2026-12-24",
+ "intraday": false,
+ "sources": {
+  "index moves": "ok",
+  "economic calendar": "ok",
+  "movers": "ok",
+  "most actives": "ok",
+  "Alpaca news": "ok",
+  "CNBC feed 1": "ok",
+  "CNBC feed 2": "ok",
+  "MarketWatch feed 3": "ok",
+  "screen": "ok"
+ },
+ "etfs": [
+  {
+   "symbol": "SPY",
+   "name": "S&P 500",
+   "close": 740.23,
+   "day_pct": 0.7883557540439012,
+   "week_pct": 2.9326695775509615,
+   "pre_pct": -0.5971117085230349,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Nasdaq 100",
+   "close": 680.84,
+   "day_pct": 0.528600537459778,
+   "week_pct": 2.015313384977313,
+   "pre_pct": -0.9297338581751968,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "IWM",
+   "name": "Russell 2000",
+   "close": 268.07,
+   "day_pct": 0.4873111669228214,
+   "week_pct": 1.1890382002113675,
+   "pre_pct": -0.4774872234863947,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "DIA",
+   "name": "Dow 30",
+   "close": 504.53,
+   "day_pct": 0.8717036207689377,
+   "week_pct": 2.9169981437284553,
+   "pre_pct": -0.4241571363447161,
+   "pre_time": "2026-12-28T13:16:00Z"
+  },
+  {
+   "symbol": "XLK",
+   "name": "Technology",
+   "close": 167.56,
+   "day_pct": 0.4496133325340157,
+   "week_pct": 1.2569494802997516,
+   "pre_pct": -1.2294103604678974,
+   "pre_time": "2026-12-28T13:13:00Z"
+  },
+  {
+   "symbol": "XLC",
+   "name": "Communication",
+   "close": 118.03,
+   "day_pct": 1.2090550505916564,
+   "week_pct": 6.218502519798408,
+   "pre_pct": -0.8726594933491483,
+   "pre_time": "2026-12-28T12:10:00Z"
+  },
+  {
+   "symbol": "XLY",
+   "name": "Consumer discretionary",
+   "close": 119.01,
+   "day_pct": 0.5236928794661644,
+   "week_pct": 3.1640083217753245
+  },
+  {
+   "symbol": "XLP",
+   "name": "Consumer staples",
+   "close": 89.01,
+   "day_pct": 0.7242276790766056,
+   "week_pct": 1.1247443762781195,
+   "pre_pct": 0.4493877092461407,
+   "pre_time": "2026-12-28T13:16:00Z"
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financials",
+   "close": 56.1,
+   "day_pct": 1.044668587896247,
+   "week_pct": 3.410138248847927,
+   "pre_pct": -0.303030303030305,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "XLV",
+   "name": "Health care",
+   "close": 181.48,
+   "day_pct": 0.9568313306631104,
+   "week_pct": 2.069741282339699,
+   "pre_pct": 0.2641613400925724,
+   "pre_time": "2026-12-28T13:05:00Z"
+  },
+  {
+   "symbol": "XLI",
+   "name": "Industrials",
+   "close": 169.66,
+   "day_pct": 0.6466156492851649,
+   "week_pct": 3.6788071376191667,
+   "pre_pct": -0.37722503831191245,
+   "pre_time": "2026-12-28T12:00:00Z"
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy",
+   "close": 62.08,
+   "day_pct": 0.8774780630484313,
+   "week_pct": 5.776111773726367,
+   "pre_pct": 0.43492268041238624,
+   "pre_time": "2026-12-28T13:16:00Z"
+  },
+  {
+   "symbol": "XLB",
+   "name": "Materials",
+   "close": 49.73,
+   "day_pct": 0.8517542080713758,
+   "week_pct": 2.599546110996487,
+   "pre_pct": -0.30162879549567867,
+   "pre_time": "2026-12-28T12:31:00Z"
+  },
+  {
+   "symbol": "XLU",
+   "name": "Utilities",
+   "close": 43.69,
+   "day_pct": 0.7843137254901933,
+   "week_pct": 2.2705992509363337,
+   "pre_pct": 0.05676356145571937,
+   "pre_time": "2026-12-28T13:16:00Z"
+  },
+  {
+   "symbol": "XLRE",
+   "name": "Real estate",
+   "close": 45.17,
+   "day_pct": 1.1872759856630832,
+   "week_pct": 2.1714544220764465,
+   "pre_pct": 0.37635598848793084,
+   "pre_time": "2026-12-28T12:00:00Z"
+  },
+  {
+   "symbol": "TLT",
+   "name": "Long Treasuries",
+   "close": 79.67,
+   "day_pct": -0.27537864563774717,
+   "week_pct": -1.1293124844874658,
+   "pre_pct": 0.0803313668884087,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "GLD",
+   "name": "Gold",
+   "close": 332.44,
+   "day_pct": 0.34107029670096267,
+   "week_pct": -1.9900350835814762,
+   "pre_pct": -1.0991457105041458,
+   "pre_time": "2026-12-28T13:17:00Z"
+  },
+  {
+   "symbol": "USO",
+   "name": "Oil",
+   "close": 136.02,
+   "day_pct": -1.0547755874008802,
+   "week_pct": 0.0,
+   "pre_pct": 0.5807969416262271,
+   "pre_time": "2026-12-28T13:16:00Z"
+  },
+  {
+   "symbol": "UUP",
+   "name": "US dollar",
+   "close": 29.68,
+   "day_pct": -0.23529411764705577,
+   "week_pct": -2.175346077785101,
+   "pre_pct": 0.3706199460916437,
+   "pre_time": "2026-12-28T13:01:00Z"
+  },
+  {
+   "symbol": "VIXY",
+   "name": "VIX short-term futures",
+   "close": 17.51,
+   "day_pct": -2.5598219254312604,
+   "week_pct": -10.020554984583763,
+   "pre_pct": 1.713306681896043,
+   "pre_time": "2026-12-28T13:13:00Z"
+  }
+ ],
+ "movers": {
+  "gainers": [
+   {
+    "symbol": "LIS",
+    "pct": 25.16,
+    "price": 9.825
+   }
+  ],
+  "losers": [],
+  "as_of": "2026-12-24T21:59:00.055729249Z"
+ },
+ "most_actives": [
+  {
+   "symbol": "NVDA",
+   "volume": 115073321
+  },
+  {
+   "symbol": "ANT",
+   "volume": 103039138
+  },
+  {
+   "symbol": "IREN",
+   "volume": 62328668
+  },
+  {
+   "symbol": "USAR",
+   "volume": 52162678
+  },
+  {
+   "symbol": "SNDK",
+   "volume": 50829847
+  },
+  {
+   "symbol": "SPCX",
+   "volume": 43802889
+  },
+  {
+   "symbol": "ONDS",
+   "volume": 40438481
+  },
+  {
+   "symbol": "INTC",
+   "volume": 39006660
+  },
+  {
+   "symbol": "MSTR",
+   "volume": 34007073
+  },
+  {
+   "symbol": "BMNR",
+   "volume": 31508856
+  }
+ ],
+ "headlines": [
+  {
+   "title": "BlackRock, Inc. Discloses Change in Voting Rights in Mercedes-Benz Group AG",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T13:02:06Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-mercedes-benz-group-ag-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853813",
+   "line": "BlackRock, Inc. filed a regulatory notification regarding a change in its voting rights holdings in Mercedes-Benz Group AG, effective December 21, 2026.",
+   "symbols": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "BlackRock, Inc. Updates Voting Rights Position in Fresenius Medical Care AG",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T11:31:51Z",
+   "url": "https://www.placera.se/pressmeddelanden/fresenius-medical-care-fresenius-medical-care-ag-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261228",
+   "line": "BlackRock, Inc. announced a change in its voting rights in Fresenius Medical Care AG, totaling 6.63% as of December 21, 2026.",
+   "symbols": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "BlackRock, Inc. Reports Change in Voting Rights in Nordex SE",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-27T14:01:58Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-nordex-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853559",
+   "line": "BlackRock, Inc. disclosed a change in its voting rights holdings in German wind turbine manufacturer Nordex SE, reaching a total of 4.97% as of December 17, 2026.",
+   "symbols": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "BlackRock, Inc. Issues Voting Rights Notification for AIXTRON SE",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-26T01:01:50Z",
+   "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-aixtron-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036853452",
+   "line": "BlackRock, Inc. submitted a formal voting rights notification regarding its holdings in AIXTRON SE, reflecting a change in its total voting position.",
+   "symbols": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "Investor Jim Chanos Reports Short Position on SpaceX",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T12:33:34Z",
+   "url": "https://www.marketscreener.com/news/jim-chanos-short-on-spacex-says-musk-s-company-is-worth-less-than-1-trillion-ce7959dbde8ef426",
+   "line": "Investor Jim Chanos has disclosed a short position on SpaceX, stating his belief that the company's valuation is below $1 trillion.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "SpaceX to Initiate Second Batch of Share Transfers to Children's Investment Accounts",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T11:31:52Z",
+   "url": "https://www.marketscreener.com/news/spacex-to-start-second-batch-of-share-transfers-to-claimed-investment-accounts-of-american-children-ce7959dbde89f32c",
+   "line": "SpaceX CEO Elon Musk announced that the company will transfer two shares to the claimed investment accounts of American children, following an initial transfer the previous week.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "All Nippon Airways to Install Starlink on Boeing 787 Fleet",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-27T02:01:31Z",
+   "url": "https://newspaceeconomy.ca/2026/12/26/space-company-news-2026-12-26/",
+   "line": "All Nippon Airways (ANA) announced plans to progressively install SpaceX's Starlink satellite internet service on its Boeing 787 aircraft starting in 2028.",
+   "symbols": [
+    "SPCX"
+   ]
+  },
+  {
+   "title": "Amazon Reports Progress in Combating Fake Reviews",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T12:31:30Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
+   "line": "Amazon has provided an update on its ongoing efforts to eliminate fake reviews, reporting that it blocked hundreds of millions of fraudulent assessments this year using automated detection software.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Amazon Integrates AI Shopping Assistants on Platform",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T11:31:55Z",
+   "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
+   "line": "Amazon has officially enabled the use of AI-powered shopping assistants on its e-commerce platform for the first time.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Amazon AI Medical Assistant Security Vulnerability Reported",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T11:31:55Z",
+   "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
+   "line": "Security researchers identified potential vulnerabilities in Amazon's AI medical assistant, which is utilized within its One Medical and Amazon Pharmacy services.",
+   "symbols": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "Delta Air Lines Faces Operational Restrictions Following FAA Cuba Airspace Notice",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T13:02:17Z",
+   "url": "https://www.moomoo.com/news/post/1008654282/update-cruise-line-airline-stocks-fall-pre-bell-after-us",
+   "line": "Delta Air Lines and other U.S. carriers are subject to an FAA notice prohibiting flights in Cuban airspace following U.S. military activity.",
+   "symbols": [
+    "DAL"
+   ]
+  },
+  {
+   "title": "Delta Air Lines Implements Flexible Rebooking Policy Due to East Coast Winter Storm",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T13:02:17Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/delta-air-lines-aktie-fester-fluggesellschaft-bietet-kostenlose-umbuchung-wegen-sturm-an-der-ostkueste-1036854102",
+   "line": "Delta Air Lines is offering complimentary flight rebooking for passengers affected by severe winter weather conditions across the U.S. East Coast.",
+   "symbols": [
+    "DAL"
+   ]
+  },
+  {
+   "title": "US Policy Developments Regarding AI Chip Export Controls",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T13:01:30Z",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655",
+   "line": "President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.",
+   "symbols": [
+    "NVDA"
+   ]
+  },
+  {
+   "title": "Anthropic, PBC Announces Granting of Subscription Rights",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T12:32:06Z",
+   "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261228001131",
+   "line": "Anthropic, PBC has disclosed the issuance of 55,175 subscription rights as part of a cash capital increase.",
+   "symbols": [
+    "ANT"
+   ]
+  },
+  {
+   "title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast",
+   "sources": [
+    "fiscal.ai"
+   ],
+   "time": "2026-12-28T12:31:44Z",
+   "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast/default.aspx",
+   "line": "Baker Hughes has scheduled the release of its financial results for the fourth quarter and full year ending December 31, 2026, for January 27, 2027.",
+   "symbols": [
+    "BKR"
+   ]
+  }
+ ],
+ "news_mentions": [
+  {
+   "symbol": "BLK",
+   "stories": 5
+  },
+  {
+   "symbol": "SPCX",
+   "stories": 4
+  },
+  {
+   "symbol": "AMZN",
+   "stories": 3
+  },
+  {
+   "symbol": "DAL",
+   "stories": 2
+  },
+  {
+   "symbol": "NVDA",
+   "stories": 2
+  },
+  {
+   "symbol": "ANT",
+   "stories": 2
+  },
+  {
+   "symbol": "BKR",
+   "stories": 2
+  },
+  {
+   "symbol": "SKHY",
+   "stories": 2
+  },
+  {
+   "symbol": "HSBC",
+   "stories": 2
+  },
+  {
+   "symbol": "ELV",
+   "stories": 2
+  }
+ ],
+ "screen": {
+  "day": "2026-12-28",
+  "measured": 3026,
+  "built_at": "2026-12-28T13:33:34.170136+00:00",
+  "rows": [
+   {
+    "ticker": "MAAS",
+    "market_cap": 10744866545.0,
+    "industry": "Investment Managers",
+    "shortable": false,
+    "vs_industry": 17.85907178633932,
+    "pre": -1.3580246913580285,
+    "pre_volume": 328.0,
+    "pre_volume_pct": 0.30821578299729513,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 18.942731277533053,
+    "sd": 6.218992270489809,
+    "z": 3.045948676832994,
+    "vol_x": 2.3168899899876854,
+    "close": 24.3,
+    "avg_volume": 106418.95,
+    "gap": -0.6852667645619204,
+    "range_pos": 0.6079295154185024,
+    "r5": 4.075394803871624,
+    "r20": 101.28078817733987,
+    "from_high": -9.899888765294762,
+    "from_low": 417.0212765957447,
+    "streak": 3
+   },
+   {
+    "ticker": "AGLT",
+    "market_cap": 4797040547.0,
+    "industry": "Industrial Machinery/Components",
+    "shortable": false,
+    "vs_industry": 22.529931639378987,
+    "pre": -3.9809630459126444,
+    "pre_volume": 218293.0,
+    "pre_volume_pct": 4.053096975924138,
+    "after_hours": 0.50391937290033,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 22.833562585969737,
+    "sd": 8.442184287727777,
+    "z": 2.7046984296661707,
+    "vol_x": 2.4054022923829885,
+    "close": 17.86,
+    "avg_volume": 5385832.15,
+    "gap": 5.295735900962861,
+    "range_pos": 0.8628395557339756,
+    "r5": 41.43968871595332,
+    "r20": 169.7588126159555,
+    "from_high": -9.294057897409857,
+    "from_low": 247.30189596499756,
+    "streak": 1
+   },
+   {
+    "ticker": "RPD",
+    "market_cap": 1496135815.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": 12.674475769908078,
+    "pre": -1.6032982134676965,
+    "pre_volume": 3185.0,
+    "pre_volume_pct": 0.14185437968716544,
+    "after_hours": 0.47411818598259714,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 13.757165190203224,
+    "sd": 5.420953723768986,
+    "z": 2.5377758031548705,
+    "vol_x": 0.9193299529531154,
+    "close": 21.83,
+    "avg_volume": 2245260.25,
+    "gap": 2.240750390828561,
+    "range_pos": 0.9779249448123617,
+    "r5": 3.898213318895527,
+    "r20": 23.012820512820518,
+    "from_high": -0.22851919561243106,
+    "from_low": 339.23541247484906,
+    "streak": 1
+   },
+   {
+    "ticker": "LEGO",
+    "market_cap": 305797993.0,
+    "industry": "Military/Government/Technical",
+    "shortable": false,
+    "vs_industry": 0.46120975612916615,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 0.5982053838484491,
+    "sd": 0.20153525637123396,
+    "z": 2.96824185812202,
+    "vol_x": 0.5266394240124538,
+    "close": 10.09,
+    "avg_volume": 6423.75,
+    "gap": 0.5982053838484491,
+    "range_pos": null,
+    "r5": -0.19900497512439497,
+    "r20": 0.0,
+    "from_high": -0.0990099009900991,
+    "from_low": 2.95918367346939,
+    "streak": 1
+   },
+   {
+    "ticker": "TPR",
+    "market_cap": 25521597336.0,
+    "industry": "Apparel",
+    "shortable": true,
+    "vs_industry": 5.4846761946861555,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 5.79178885630498,
+    "sd": 2.405785173098719,
+    "z": 2.40744224424868,
+    "vol_x": 0.9047781061509289,
+    "close": 129.87,
+    "avg_volume": 2622203.15,
+    "gap": 1.507005539263595,
+    "range_pos": 0.8733031674208142,
+    "r5": 3.1423290203327348,
+    "r20": -4.778156996587013,
+    "from_high": -21.195388349514566,
+    "from_low": 19.010309278350523,
+    "streak": 2
+   },
+   {
+    "ticker": "GLNG",
+    "market_cap": 4681233469.0,
+    "industry": "Marine Transportation",
+    "shortable": true,
+    "vs_industry": 4.2717464389428805,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 4.6083995459704985,
+    "sd": 1.8888597455582992,
+    "z": 2.439778579011631,
+    "vol_x": 0.46244296066003576,
+    "close": 46.08,
+    "avg_volume": 1525723.3,
+    "gap": 4.120317820658359,
+    "range_pos": 0.794520547945204,
+    "r5": 5.8894230769230616,
+    "r20": 11.181221605249881,
+    "from_high": -20.26302128395916,
+    "from_low": 25.38775510204081,
+    "streak": 1
+   },
+   {
+    "ticker": "GMRS",
+    "market_cap": 856408329.0,
+    "industry": "Transportation Services",
+    "shortable": true,
+    "vs_industry": 6.519906586847091,
+    "pre": -0.31152647975076775,
+    "pre_volume": 572.0,
+    "pre_volume_pct": 0.0571835282846776,
+    "after_hours": 0.07788161993769194,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 7.537688442211055,
+    "sd": 3.369045957700964,
+    "z": 2.2373361885970744,
+    "vol_x": 1.2876660877834138,
+    "close": 12.84,
+    "avg_volume": 1000288.05,
+    "gap": 0.5025125628140836,
+    "range_pos": 0.7870370370370366,
+    "r5": 7.277628032344996,
+    "r20": 8.743169398907092,
+    "from_high": -19.649561952440553,
+    "from_low": 42.74596998332407,
+    "streak": 2
+   },
+   {
+    "ticker": "LYCA",
+    "market_cap": 2701111648.0,
+    "industry": "Biotechnology: Biological Products (No Diagnostic Substances)",
+    "shortable": false,
+    "vs_industry": 9.901182544535347,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 10.193032015065917,
+    "sd": 5.193997301787433,
+    "z": 1.962463864114474,
+    "vol_x": 0.17362906493060923,
+    "close": 46.81,
+    "avg_volume": 657551.2,
+    "gap": 0.6591337099811634,
+    "range_pos": 0.9186507936507943,
+    "r5": -5.996901969462276,
+    "r20": 36.81159420289855,
+    "from_high": -8.681232930159965,
+    "from_low": 110.9508787742226,
+    "streak": 1
+   },
+   {
+    "ticker": "CXM",
+    "market_cap": 1357338297.0,
+    "industry": "Computer Software: Prepackaged Software",
+    "shortable": true,
+    "vs_industry": 4.342265371748244,
+    "pre": -0.17152658662091813,
+    "pre_volume": 211.0,
+    "pre_volume_pct": 0.0065125370350388075,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 5.4249547920433905,
+    "sd": 2.4674247509689313,
+    "z": 2.1986302884872453,
+    "vol_x": 0.7108079225043896,
+    "close": 5.83,
+    "avg_volume": 3239904.8,
+    "gap": 1.2658227848101111,
+    "range_pos": 0.6170212765957451,
+    "r5": -2.12389380530974,
+    "r20": -17.952522255192882,
+    "from_high": -29.546827794561935,
+    "from_low": 23.64793213149523,
+    "streak": 1
+   },
+   {
+    "ticker": "CIX",
+    "market_cap": 481006256.0,
+    "industry": "Industrial Machinery/Components",
+    "shortable": true,
+    "vs_industry": 7.018141693100965,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 7.321772639691715,
+    "sd": 4.276165440856554,
+    "z": 1.7122285704233882,
+    "vol_x": 0.24839809198075136,
+    "close": 38.99,
+    "avg_volume": 42745.9,
+    "gap": 0.3578309936691504,
+    "range_pos": 0.8694158075601389,
+    "r5": -15.49197487787859,
+    "r20": -13.127690100430423,
+    "from_high": -28.142277921120527,
+    "from_low": 75.43307086614173,
+    "streak": 2
+   },
+   {
+    "ticker": "BEP",
+    "market_cap": 23543951853.0,
+    "industry": "Electric Utilities: Central",
+    "shortable": true,
+    "vs_industry": -4.301665410795652,
+    "pre": -0.8956948858711455,
+    "pre_volume": 853.0,
+    "pre_volume_pct": 0.05642347718045733,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -3.5933147632311924,
+    "sd": 2.0091241088741616,
+    "z": -1.7884981556688166,
+    "vol_x": 6.436895450637213,
+    "close": 34.61,
+    "avg_volume": 1511782.05,
+    "gap": -0.11142061281337323,
+    "range_pos": 0.07619047619047477,
+    "r5": 4.1485349579344355,
+    "r20": 18.677685950413213,
+    "from_high": -9.195854650400115,
+    "from_low": 29.576937476600527,
+    "streak": -2
+   },
+   {
+    "ticker": "TOP",
+    "market_cap": 942643576.0,
+    "industry": "Investment Bankers/Brokers/Service",
+    "shortable": false,
+    "vs_industry": -12.836021294550559,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": -1.049868766404205,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -12.110726643598612,
+    "sd": 6.823611271179376,
+    "z": -1.7748265782299502,
+    "vol_x": 0.6372807880373665,
+    "close": 7.62,
+    "avg_volume": 872791.1,
+    "gap": 2.998846597462501,
+    "range_pos": 0.306878306878307,
+    "r5": -34.516616314199396,
+    "r20": -50.31518624641833,
+    "from_high": -57.666666666666664,
+    "from_low": 149.1010134030729,
+    "streak": -5
+   },
+   {
+    "ticker": "CXW",
+    "market_cap": 2707389779.0,
+    "industry": "Real Estate Investment Trusts",
+    "shortable": true,
+    "vs_industry": -5.187345598009396,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -4.222766217870255,
+    "sd": 2.608250590880412,
+    "z": -1.6190032631967564,
+    "vol_x": 0.23919936155986454,
+    "close": 31.3,
+    "avg_volume": 1492888.6,
+    "gap": 0.7037943696450277,
+    "range_pos": 0.06896551724137981,
+    "r5": 5.657937277723901,
+    "r20": 10.442717134166957,
+    "from_high": -14.363885088919282,
+    "from_low": 98.91960597394345,
+    "streak": -1
+   },
+   {
+    "ticker": "GSHD",
+    "market_cap": 1357491282.0,
+    "industry": "Specialty Insurers",
+    "shortable": true,
+    "vs_industry": -7.876139447279352,
+    "pre": 1.3350785340314086,
+    "pre_volume": 373.0,
+    "pre_volume_pct": 0.11754803003052783,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [
+     "2026-12-23 time not given"
+    ],
+    "date": "2026-12-24",
+    "r1": -6.6471163245356735,
+    "sd": 4.227109308398703,
+    "z": -1.572496909727113,
+    "vol_x": 1.147568158161032,
+    "close": 38.2,
+    "avg_volume": 317317.1,
+    "gap": -4.887585532746819,
+    "range_pos": 0.7114536856448213,
+    "r5": 4.069175991861651,
+    "r20": -10.006597756762691,
+    "from_high": -50.91236186070418,
+    "from_low": 13.420427553444192,
+    "streak": -1
+   },
+   {
+    "ticker": "WYFI",
+    "market_cap": 369980778.0,
+    "industry": "Finance: Consumer Services",
+    "shortable": false,
+    "vs_industry": -12.498001827656013,
+    "pre": -4.791154791154795,
+    "pre_volume": 10258.0,
+    "pre_volume_pct": 0.5989558852466387,
+    "after_hours": -0.9828009828009798,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -11.232279171210457,
+    "sd": 8.484755204092249,
+    "z": -1.3238188846972345,
+    "vol_x": 1.6061792068067733,
+    "close": 8.14,
+    "avg_volume": 1712647.0,
+    "gap": -22.7917121046892,
+    "range_pos": 0.8679245283018874,
+    "r5": -5.170630816959665,
+    "r20": 36.15441722345953,
+    "from_high": -82.63277711281654,
+    "from_low": 40.34482758620692,
+    "streak": -1
+   },
+   {
+    "ticker": "ELMT",
+    "market_cap": 698149649.0,
+    "industry": "Metal Fabrications",
+    "shortable": false,
+    "vs_industry": -8.59624947955291,
+    "pre": 0.5709266578831862,
+    "pre_volume": 5458.0,
+    "pre_volume_pct": 1.1267320692863843,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -8.074283407347593,
+    "sd": 6.182101922464552,
+    "z": -1.3060741328135053,
+    "vol_x": 0.5757068267102385,
+    "close": 22.77,
+    "avg_volume": 484409.75,
+    "gap": -1.7359709325797335,
+    "range_pos": 0.03320880033208731,
+    "r5": 22.989076464746773,
+    "r20": 44.938560561732,
+    "from_high": -10.565593087195602,
+    "from_low": 82.37885462555066,
+    "streak": -1
+   },
+   {
+    "ticker": "GEO",
+    "market_cap": 4357608154.0,
+    "industry": "Homebuilding",
+    "shortable": true,
+    "vs_industry": -4.902769951109331,
+    "pre": -0.030376670716902865,
+    "pre_volume": 1296.0,
+    "pre_volume_pct": 0.04966204518418411,
+    "after_hours": 0.5467800729040073,
+    "stories": 1,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -4.135119394292374,
+    "sd": 3.2260542880515377,
+    "z": -1.28178853332003,
+    "vol_x": 0.4339474106531525,
+    "close": 32.92,
+    "avg_volume": 2609638.8,
+    "gap": 0.4659289458357474,
+    "range_pos": 0.03067484662576944,
+    "r5": 4.345183834700728,
+    "r20": 15.66183900303133,
+    "from_high": -6.424104604889136,
+    "from_low": 163.1494804156675,
+    "streak": -1
+   },
+   {
+    "ticker": "CSTM",
+    "market_cap": 2814505756.0,
+    "industry": "Metal Fabrications",
+    "shortable": true,
+    "vs_industry": -3.714932291548201,
+    "pre": -0.8126195028680727,
+    "pre_volume": 1400.0,
+    "pre_volume_pct": 0.09127174793872536,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -3.1929662193428854,
+    "sd": 2.565931668504021,
+    "z": -1.244369153916104,
+    "vol_x": 0.36762760605288153,
+    "close": 20.92,
+    "avg_volume": 1533881.0,
+    "gap": 0.0,
+    "range_pos": 0.08484848484848527,
+    "r5": 5.414634146341468,
+    "r20": 5.363237445148705,
+    "from_high": -43.4441741011084,
+    "from_low": 13.019989195029712,
+    "streak": -1
+   },
+   {
+    "ticker": "HMC",
+    "market_cap": 45880548143.0,
+    "industry": "Auto Manufacturing",
+    "shortable": true,
+    "vs_industry": -3.043165962793559,
+    "pre": -1.440045248868782,
+    "pre_volume": 591.0,
+    "pre_volume_pct": 0.0919219360346199,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -1.8867924528301883,
+    "sd": 1.6085230550524805,
+    "z": -1.1729968351424274,
+    "vol_x": 0.7004918134650394,
+    "close": 35.36,
+    "avg_volume": 642936.85,
+    "gap": -3.0521642619311895,
+    "range_pos": 0.9649061238813774,
+    "r5": 8.783579837005728,
+    "r20": 9.013914095583786,
+    "from_high": -4.12147505422994,
+    "from_low": 52.11873521187351,
+    "streak": -1
+   },
+   {
+    "ticker": "PHOE",
+    "market_cap": 611100000.0,
+    "industry": "Engineering & Construction",
+    "shortable": false,
+    "vs_industry": -5.931866383881224,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": -6.249999999999989,
+    "sd": 5.312369059787396,
+    "z": -1.176499586090526,
+    "vol_x": 0.728457210541901,
+    "close": 21.0,
+    "avg_volume": 2532.75,
+    "gap": -6.1607142857142865,
+    "range_pos": 0.0,
+    "r5": 13.360323886639659,
+    "r20": 19.498532942117876,
+    "from_high": -84.22475961538461,
+    "from_low": 115.1639344262295,
+    "streak": -1
+   },
+   {
+    "ticker": "RLGT",
+    "market_cap": 451004390.0,
+    "industry": "Integrated Freight & Logistics",
+    "shortable": true,
+    "vs_industry": 0.3260581537336549,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 1.2658227848101111,
+    "sd": 2.214564020265205,
+    "z": 0.5715900616223877,
+    "vol_x": 3.190755923607134,
+    "close": 9.6,
+    "avg_volume": 190504.7,
+    "gap": 0.21097046413500742,
+    "range_pos": 0.5789473684210511,
+    "r5": 4.983388704318958,
+    "r20": 0.9584664536741228,
+    "from_high": -8.309455587392556,
+    "from_low": 52.86624203821655,
+    "streak": 3
+   },
+   {
+    "ticker": "PDX",
+    "market_cap": 902634330.0,
+    "industry": "Finance/Investors Services",
+    "shortable": true,
+    "vs_industry": -0.4095076647866236,
+    "pre": -18.028727092620112,
+    "pre_volume": 2027.0,
+    "pre_volume_pct": 0.8029589453072854,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 0.39781203381403785,
+    "sd": 1.0894213824352648,
+    "z": 0.36515901030396425,
+    "vol_x": 2.657588120485832,
+    "close": 20.19,
+    "avg_volume": 252441.3,
+    "gap": 0.4972650422675251,
+    "range_pos": 0.6666666666666825,
+    "r5": 2.549719530851613,
+    "r20": 0.6003001500750393,
+    "from_high": -9.380610412926394,
+    "from_low": 9.312398484028162,
+    "streak": 1
+   },
+   {
+    "ticker": "MP",
+    "market_cap": 7408817083.0,
+    "industry": "Metal Mining",
+    "shortable": true,
+    "vs_industry": 3.298331872479787,
+    "pre": 4.9566891241578315,
+    "pre_volume": 1311909.0,
+    "pre_volume_pct": 12.525474986282962,
+    "after_hours": 3.464870067372461,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 3.6926147704591017,
+    "sd": 4.2848040329631125,
+    "z": 0.8617931513440795,
+    "vol_x": 2.185963474642219,
+    "close": 41.56,
+    "avg_volume": 10473926.15,
+    "gap": -6.062874251497008,
+    "range_pos": 0.9333084874757269,
+    "r5": 23.247232472324697,
+    "r20": 11.612364243943208,
+    "from_high": -45.88541666666666,
+    "from_low": 31.394245969016765,
+    "streak": 1
+   },
+   {
+    "ticker": "CBNA",
+    "market_cap": 338983466.0,
+    "industry": "Major Banks",
+    "shortable": true,
+    "vs_industry": -0.03717547829710233,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 0.8590394377196331,
+    "sd": 1.409062904651672,
+    "z": 0.6096530076008156,
+    "vol_x": 1.986052270133287,
+    "close": 51.66,
+    "avg_volume": 62031.6,
+    "gap": 0.4490433424443552,
+    "range_pos": 0.907692307692304,
+    "r5": 3.663226067597658,
+    "r20": -1.839785358374857,
+    "from_high": -4.52781371280725,
+    "from_low": 68.65267212954195,
+    "streak": 2
+   },
+   {
+    "ticker": "FORTY",
+    "market_cap": 1991296710.0,
+    "industry": "EDP Services",
+    "shortable": false,
+    "vs_industry": -0.3704104337128755,
+    "pre": null,
+    "pre_volume": null,
+    "pre_volume_pct": null,
+    "after_hours": null,
+    "stories": 0,
+    "earnings": [],
+    "date": "2026-12-24",
+    "r1": 0.46367851622874934,
+    "sd": 3.3967559125270697,
+    "z": 0.136506280748265,
+    "vol_x": 1.758769822200865,
+    "close": 130.0,
+    "avg_volume": 936.45,
+    "gap": -2.449768160741883,
+    "range_pos": 1.0,
+    "r5": -4.642593957258645,
+    "r20": 18.094355016819776,
+    "from_high": -31.77998099285316,
+    "from_low": 32.97872340425532,
+    "streak": 1
+   }
+  ],
+  "industry_moves": {
+   "AGLT": 0.304,
+   "BEP": 0.708,
+   "CBNA": 0.896,
+   "CIX": 0.304,
+   "CSTM": 0.522,
+   "CXM": 1.083,
+   "CXW": 0.965,
+   "ELMT": 0.522,
+   "FORTY": 0.834,
+   "GEO": 0.768,
+   "GLNG": 0.337,
+   "GMRS": 1.018,
+   "GSHD": 1.229,
+   "HMC": 1.156,
+   "LEGO": 0.137,
+   "LYCA": 0.292,
+   "MAAS": 1.084,
+   "MP": 0.394,
+   "PDX": 0.807,
+   "PHOE": -0.318,
+   "RLGT": 0.94,
+   "RPD": 1.083,
+   "TOP": 0.725,
+   "TPR": 0.307,
+   "WYFI": 1.266
+  },
+  "mentions": {
+   "HDB": 1,
+   "DAL": 2,
+   "HSHP": 1,
+   "EQT": 1,
+   "NDAQ": 1,
+   "SNDK": 1,
+   "TGS": 1,
+   "NVDA": 2,
+   "META": 1,
+   "SPCX": 4,
+   "PNW": 1,
+   "DNTH": 1,
+   "COHR": 1,
+   "ACMR": 1,
+   "ANT": 2,
+   "NEO": 1,
+   "UAL": 1,
+   "SNEX": 1,
+   "GEO": 1,
+   "CCL": 1,
+   "HPQ": 1,
+   "BMNR": 1,
+   "AAL": 1,
+   "NCLH": 1,
+   "TXN": 1,
+   "BKR": 2,
+   "NWS": 1,
+   "AMD": 1,
+   "MU": 1,
+   "AMZN": 3,
+   "GOOG": 1,
+   "BLK": 5,
+   "DIS": 1,
+   "RCL": 1,
+   "TM": 1,
+   "EQNR": 1,
+   "TCOM": 1,
+   "SKHY": 2,
+   "ASX": 1,
+   "MRX": 1,
+   "VOD": 1,
+   "HSBC": 2,
+   "CDLR": 1,
+   "SEI": 1,
+   "NMR": 1,
+   "UBS": 1,
+   "SMFG": 1,
+   "ERIC": 1,
+   "WQEY": 1,
+   "WCCB": 1,
+   "ASMB": 1,
+   "PWP": 1,
+   "OSCR": 1,
+   "BIIB": 1,
+   "DUK": 1,
+   "ELV": 2,
+   "CNC": 1,
+   "RKLB": 1,
+   "TSLA": 1,
+   "NFLX": 1,
+   "DOCS": 1,
+   "BC": 1,
+   "DUOL": 1,
+   "VITL": 1,
+   "HUBG": 1,
+   "MKTW": 1,
+   "WULF": 1,
+   "C": 1,
+   "ABT": 1,
+   "CODI": 1,
+   "MOV": 1,
+   "IMAX": 1,
+   "TENB": 2,
+   "UBER": 1,
+   "DINO": 1,
+   "ARES": 1,
+   "REGN": 1,
+   "LOW": 1,
+   "PFE": 1,
+   "FBK": 1,
+   "NVS": 1,
+   "NTGR": 1,
+   "ZVRA": 1,
+   "NKTR": 1,
+   "IRT": 1,
+   "INSM": 1,
+   "BNY": 1,
+   "MSFT": 1,
+   "TLS": 1,
+   "STM": 1,
+   "KO": 1,
+   "MAR": 2,
+   "PRMB": 1,
+   "CRCL": 1,
+   "ED": 1,
+   "FCEL": 1,
+   "NVCT": 1,
+   "QDEL": 1,
+   "MUX": 1,
+   "GPCR": 1,
+   "GS": 1,
+   "WMT": 1,
+   "ALV": 1,
+   "ENR": 1,
+   "DTE": 1,
+   "KLAC": 1,
+   "MS": 1,
+   "RJF": 1,
+   "TTWO": 1,
+   "CRWV": 1,
+   "MRNA": 1,
+   "IVZ": 1,
+   "BKNG": 1,
+   "SNPS": 1,
+   "PM": 1,
+   "DASH": 1,
+   "COIN": 1,
+   "AXP": 1,
+   "AVGO": 1,
+   "ADM": 1,
+   "TTE": 1,
+   "SHEL": 1,
+   "SNOW": 1,
+   "NOW": 1,
+   "ASML": 1,
+   "ROP": 1,
+   "STT": 1,
+   "MCO": 1,
+   "MSTR": 1,
+   "EMR": 1,
+   "IP": 1,
+   "LSTR": 1,
+   "SGU": 1,
+   "GIII": 1,
+   "STE": 1
+  },
+  "earnings": {
+   "GSHD": [
+    "2026-12-23 time not given"
+   ],
+   "DJCO": [
+    "2026-12-23 time not given"
+   ],
+   "CTOR": [
+    "2026-12-23 time not given"
+   ],
+   "AIAI": [
+    "2026-12-23 time not given"
+   ],
+   "CTXR": [
+    "2026-12-23 time not given"
+   ],
+   "BLIN": [
+    "2026-12-23 time not given"
+   ],
+   "OPTT": [
+    "2026-12-23 time not given"
+   ],
+   "HTT": [
+    "2026-12-28 time not given"
+   ],
+   "AIV": [
+    "2026-12-28 time not given"
+   ],
+   "LOT": [
+    "2026-12-28 time not given"
+   ],
+   "ENGN": [
+    "2026-12-28 time not given"
+   ],
+   "GDEV": [
+    "2026-12-28 time not given"
+   ],
+   "CBAT": [
+    "2026-12-28 time not given"
+   ],
+   "CURR": [
+    "2026-12-28 time not given"
+   ],
+   "NCPL": [
+    "2026-12-28 time not given"
+   ],
+   "GDC": [
+    "2026-12-28 time not given"
+   ],
+   "MSS": [
+    "2026-12-28 time not given"
+   ],
+   "IPST": [
+    "2026-12-28 time not given"
+   ],
+   "BHP": [
+    "2026-12-29 time not given"
+   ],
+   "DRVN": [
+    "2026-12-29 time not given"
+   ],
+   "DRUG": [
+    "2026-12-29 time not given"
+   ],
+   "LMNR": [
+    "2026-12-29 time not given"
+   ],
+   "DAVA": [
+    "2026-12-29 time not given"
+   ],
+   "ZENA": [
+    "2026-12-29 time not given"
+   ],
+   "AVXL": [
+    "2026-12-29 after close"
+   ],
+   "EVTL": [
+    "2026-12-29 time not given"
+   ],
+   "YRD": [
+    "2026-12-29 time not given"
+   ],
+   "FRGT": [
+    "2026-12-29 time not given"
+   ],
+   "TAYD": [
+    "2026-12-30 time not given"
+   ],
+   "CAAS": [
+    "2026-12-30 time not given"
+   ],
+   "NRT": [
+    "2026-12-30 time not given"
+   ],
+   "AACG": [
+    "2026-12-30 time not given"
+   ],
+   "SJ": [
+    "2026-12-30 time not given"
+   ],
+   "JOB": [
+    "2026-12-30 time not given"
+   ],
+   "RCON": [
+    "2026-12-30 time not given"
+   ],
+   "DOGZ": [
+    "2026-12-30 time not given"
+   ],
+   "BRLS": [
+    "2026-12-30 time not given"
+   ],
+   "OPHI": [
+    "2026-12-30 time not given"
+   ],
+   "ALAR": [
+    "2026-12-30 time not given"
+   ],
+   "EDVA": [
+    "2026-12-30 time not given"
+   ],
+   "BRTX": [
+    "2026-12-30 time not given"
+   ],
+   "AEXA": [
+    "2026-12-30 time not given"
+   ],
+   "HUBG": [
+    "2026-12-31 time not given"
+   ],
+   "QUIT": [
+    "2026-12-31 time not given"
+   ],
+   "UXIN": [
+    "2026-12-31 time not given"
+   ],
+   "ICG": [
+    "2026-12-31 time not given"
+   ],
+   "BZAI": [
+    "2026-12-31 time not given"
+   ],
+   "SHPH": [
+    "2026-12-31 time not given"
+   ],
+   "DTSS": [
+    "2026-12-31 time not given"
+   ],
+   "PRT": [
+    "2026-12-31 time not given"
+   ],
+   "MTR": [
+    "2026-12-31 time not given"
+   ],
+   "ITP": [
+    "2026-12-31 time not given"
+   ],
+   "EZGO": [
+    "2027-01-04 time not given"
+   ],
+   "IH": [
+    "2027-01-04 time not given"
+   ],
+   "CVM": [
+    "2027-01-04 time not given"
+   ],
+   "CETX": [
+    "2027-01-04 time not given"
+   ],
+   "RPM": [
+    "2027-01-05 before open"
+   ],
+   "PENG": [
+    "2027-01-05 after close"
+   ],
+   "EPAC": [
+    "2027-01-05 after close"
+   ],
+   "ANGO": [
+    "2027-01-05 before open"
+   ]
+  },
+  "premarket_movers": [
+   {
+    "ticker": "SAFT",
+    "pct": 0.9106595092024605,
+    "z": 6.518205668575846,
+    "volume": 136.0,
+    "time": "2026-12-28T09:00:00Z",
+    "volume_pct": 0.09569411657091391
+   },
+   {
+    "ticker": "TWFG",
+    "pct": 9.643328929986783,
+    "z": 3.322590341291052,
+    "volume": 100.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.06473065896458133
+   },
+   {
+    "ticker": "NVGS",
+    "pct": 7.178464606181456,
+    "z": 3.128358574003119,
+    "volume": 304.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.07636066094673405
+   },
+   {
+    "ticker": "VRSN",
+    "pct": 3.604287758857372,
+    "z": 2.711531118244772,
+    "volume": 428.0,
+    "time": "2026-12-28T10:00:00Z",
+    "volume_pct": 0.04170939321359911
+   },
+   {
+    "ticker": "SD",
+    "pct": 5.699020480854844,
+    "z": 2.6409130489439683,
+    "volume": 2662.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.6080488120206362
+   },
+   {
+    "ticker": "ETV",
+    "pct": 3.7938439513242717,
+    "z": 2.631944436469651,
+    "volume": 100.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.041330546001311
+   },
+   {
+    "ticker": "EXEL",
+    "pct": 3.8081989048394327,
+    "z": 2.1928917385906432,
+    "volume": 147.0,
+    "time": "2026-12-28T09:00:00Z",
+    "volume_pct": 0.0061989129974126915
+   },
+   {
+    "ticker": "GHRS",
+    "pct": 6.496272630457933,
+    "z": 1.8311777818411583,
+    "volume": 150.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.05680031338626239
+   },
+   {
+    "ticker": "MSIF",
+    "pct": 2.5000000000000133,
+    "z": 1.7827885973185198,
+    "volume": 256.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 0.11005134153015213
+   },
+   {
+    "ticker": "PANL",
+    "pct": 5.442430703624712,
+    "z": 1.774170882445819,
+    "volume": 205.0,
+    "time": "2026-12-28T09:00:00Z",
+    "volume_pct": 0.046308035404187264
+   },
+   {
+    "ticker": "PDX",
+    "pct": -18.028727092620112,
+    "z": -16.54890144740794,
+    "volume": 2027.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 0.8029589453072854
+   },
+   {
+    "ticker": "SHIP",
+    "pct": -13.909090909090915,
+    "z": -5.042827046641734,
+    "volume": 210.0,
+    "time": "2026-12-28T09:00:00Z",
+    "volume_pct": 0.07085929890797385
+   },
+   {
+    "ticker": "TEO",
+    "pct": -6.7644661776691155,
+    "z": -2.516965516165905,
+    "volume": 15430.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 4.338737587639406
+   },
+   {
+    "ticker": "NOV",
+    "pct": -5.342237061769605,
+    "z": -2.353354643627568,
+    "volume": 1600.0,
+    "time": "2026-12-28T11:00:00Z",
+    "volume_pct": 0.034880227837648235
+   },
+   {
+    "ticker": "SGU",
+    "pct": -1.4843750000000044,
+    "z": -2.239916180969857,
+    "volume": 355.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 1.6015699897364177
+   },
+   {
+    "ticker": "BILI",
+    "pct": -6.049290515309935,
+    "z": -2.181407237917941,
+    "volume": 19984.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 0.5419431128410769
+   },
+   {
+    "ticker": "WTRG",
+    "pct": -2.6315789473684292,
+    "z": -1.837656102862704,
+    "volume": 404.0,
+    "time": "2026-12-28T12:00:00Z",
+    "volume_pct": 0.014911148379139717
+   },
+   {
+    "ticker": "KC",
+    "pct": -7.22543352601156,
+    "z": -1.7631272668963622,
+    "volume": 48414.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 3.3737044566187104
+   },
+   {
+    "ticker": "RCL",
+    "pct": -4.501680455015511,
+    "z": -1.669449065027245,
+    "volume": 24004.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 1.2391643456426034
+   },
+   {
+    "ticker": "CCL",
+    "pct": -4.228121927236983,
+    "z": -1.5377780484459918,
+    "volume": 349665.0,
+    "time": "2026-12-28T13:00:00Z",
+    "volume_pct": 1.7661405587508272
+   }
+  ]
+ },
+ "economy": [
+  {
+   "date": "2026-12-24",
+   "time": "10:00",
+   "event": "4-Week Bill Auction",
+   "actual": "4.165%",
+   "consensus": "",
+   "previous": "4.135%"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "10:00",
+   "event": "8-Week Bill Auction",
+   "actual": "4.295%",
+   "consensus": "",
+   "previous": "4.245%"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "All Day",
+   "event": "United States - Christmas - Early close at 13:00",
+   "actual": "",
+   "consensus": "",
+   "previous": ""
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:30",
+   "event": "Goods Trade Balance",
+   "actual": "",
+   "consensus": "-145.70B",
+   "previous": "-149.68B"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:30",
+   "event": "Retail Inventories Ex Auto",
+   "actual": "",
+   "consensus": "",
+   "previous": "0.6%"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:30",
+   "event": "Wholesale Inventories",
+   "actual": "",
+   "consensus": "0.5%",
+   "previous": "1.0%"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:30",
+   "event": "Dallas Fed Mfg Business Index",
+   "actual": "",
+   "consensus": "",
+   "previous": "6.8"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:30",
+   "event": "3-Month Bill Auction",
+   "actual": "",
+   "consensus": "4.311%",
+   "previous": "4.345%"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "11:30",
+   "event": "6-Month Bill Auction",
+   "actual": "",
+   "consensus": "",
+   "previous": "4.500%"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Aluminium speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-2.7K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Copper speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "13.7K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Corn speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-79.6K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Crude Oil speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "28.8K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Gold speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "168.6K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Nasdaq 100 speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "22.3K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Natural Gas speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-245.7K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC S&P 500 speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-46.2K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Silver speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "13.5K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Soybeans speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "140.3K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "15:30",
+   "event": "CFTC Wheat speculative net positions",
+   "actual": "",
+   "consensus": "",
+   "previous": "-61.2K"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "16:30",
+   "event": "Fed's Balance Sheet",
+   "actual": "",
+   "consensus": "",
+   "previous": "6,750B"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "16:30",
+   "event": "Reserve Balances with Federal Reserve Banks",
+   "actual": "",
+   "consensus": "",
+   "previous": "2.919T"
+  }
+ ],
+ "summary": "**Market summary, 2026-12-28**\n\nIn the previous session (2026-12-24, an early-close day), major U.S. indexes rose. SPY gained 0.79%, DIA 0.87%, QQQ 0.53% and IWM 0.49%. Communication Services (XLC, +1.21%) and Real Estate (XLRE, +1.19%) led sector gains, and Technology (XLK) rose 0.45%. Gold (GLD) edged up 0.34%, oil (USO) fell 1.05%, the dollar (UUP) slipped 0.24%, and VIXY dropped 2.56%.\n\nAs of about 13:17 UTC, pre-market ETF indications were mixed to lower for SPY (-0.60%), QQQ (-0.93%) and XLK (-1.23%), while XLP, XLV and XLE were slightly higher. Individual pre-market prints are thin. PDX (-18.0%) and SHIP (-13.9%) moved sharply on very low share counts.\n\nScheduled releases today include the goods trade balance, wholesale inventories and the Dallas Fed manufacturing index, plus Treasury bill auctions from 08:30 to 11:30 New York time.\n\nAmong headlines, BlackRock voting-rights filings were the most widely carried, followed by coverage of SpaceX and of Amazon and Delta Air Lines.",
+ "usage": {
+  "model": "claude-haiku-5-5",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 5770,
+   "output_tokens": 1068,
+   "output_tokens_details": {
+    "thinking_tokens": 611
+   },
+   "server_tool_use": null,
+   "service_tier": "standard",
+   "speed": "standard"
+  },
+  "cost": 0.001111
+ }
+}
