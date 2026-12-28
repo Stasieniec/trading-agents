@@ -1,0 +1,39 @@
+{
+ "ticker": "CCL",
+ "trades": [
+  {
+   "ticker": "CCL",
+   "side": "long",
+   "opened": "2026-12-28",
+   "bought_value": 2435.5853070950047,
+   "sold_value": 0.0,
+   "entry_qty": 82.47973406576492,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Same geopolitical-shock fade as RCL: CCL -4% pre-market on thin volume after a limited US strike on Cuba with no further strikes planned. No company-specific news. Mean-reversion bet with a wide vol-scaled stop (20d vol 2.4%).",
+   "extensions": [],
+   "order_id": "open-quality-2026-12-28-02",
+   "at": "open",
+   "horizon_end": "2027-01-04",
+   "probability": 0.55,
+   "horizon_days": 4,
+   "sources": [
+    {
+     "answer": "PAGE DATE: 28 Dec 2026 (published 28 Dec 2026, 07:14 GMT per page metadata; updated \"3 minutes ago\" at capture)\n\n**When:** The page says the operation began at 02:00 EST (07:00 GMT) on 28 December, citing CBS News and US officials. Trump announced it on Truth Social on Monday, calling it \"completely successful.\" Defence Secretary Pete Hegseth said F-35 jets carried it out.\n\n**Target:** US forces struck four warehouse units in Havana housing the Cuban military's underwater and aerial drones, which Trump said were meant to \"eliminate\" Cuba's drone and missile programme. The page's summary says i",
+     "read": true,
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.marketscreener.com/news/cruise-airline-stocks-fall-after-u-s-strike-against-cuba-ce7959dbde89f727"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 6,
+   "target_pct": 6,
+   "closed": null,
+   "open_qty": 82.47973406576492
+  }
+ ]
+}

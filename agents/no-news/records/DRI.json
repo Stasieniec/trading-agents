@@ -11,10 +11,16 @@
    "dividends": 0.0,
    "fees": 0.0,
    "thesis": "Earnings-morning gap up of about 6.6-7.2% (4.2 sd) to the 52-week high zone in a $26B low-volatility restaurant stock while MCD, EAT and CMG are flat or down, so it is stock-specific. The stock had slid from 246.8 to 227 into the print. Gap-up drift in real-cap names has mostly worked (rule 2). Stop is 5%, about 3 daily sd and below the gap-fill area. Price/volume only, cause not verified.",
-   "extensions": [],
+   "extensions": [
+    {
+     "date": "2026-12-28",
+     "thesis": "Earnings gap of 12/18 (+6.6%, 3.7M shares, 3x) is holding for 6 sessions at 241-246, above the gap-day low 240.30 and far above the pre-gap close 231.5. Volume faded (0.45M on the half-day). Drift thesis kept for about 7 more trading days; close if the stock loses 240 on volume. Price/volume only, cause unverified.",
+     "horizon_end": "2027-01-07"
+    }
+   ],
    "order_id": "no-news-2026-12-18-01",
    "at": "open",
-   "horizon_end": "2026-12-31",
+   "horizon_end": "2027-01-07",
    "probability": 0.54,
    "horizon_days": 8,
    "sources": [],

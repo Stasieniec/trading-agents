@@ -1,0 +1,46 @@
+{
+ "ticker": "RCL",
+ "trades": [
+  {
+   "ticker": "RCL",
+   "side": "long",
+   "opened": "2026-12-28",
+   "bought_value": 5076.421285500508,
+   "sold_value": 0.0,
+   "entry_qty": 17.12426113646782,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "US precision strike on Havana (Mon morning) gapped cruise stocks -4% pre (RCL 296 vs 309.44) on fears of Caribbean escalation. Trump said no further strikes unless Cuba retaliates, the FAA ban on Cuban airspace is temporary, and oil is only +0.2% (Cuba has no supply relevance), unlike the Iran precedent where oil drove cruise -3% to -8%. Expect most of the gap to retrace in a few days as the headline fades.",
+   "extensions": [],
+   "order_id": "pattern-hunter-2026-12-28-01",
+   "at": "open",
+   "horizon_end": "2027-01-04",
+   "probability": 0.57,
+   "horizon_days": 4,
+   "sources": [
+    {
+     "answer": "PAGE DATE: Monday, December 28, 2026 (page shows \"Updated Mon, December 28, 2026 at 5:21 AM PST\")\n\n**US strike on Cuba**\n- The US launched a \"precision strike\" on Cuba early Monday. Trump said it aimed to eliminate Cuba's \"offensive drone and missile program.\"\n- Per the White House statement, it destroyed a military facility and shipyard in Havana's port, where the administration said drones were being built that \"could directly threaten the United States.\"\n- Trump told The New York Times no ground troops were involved and the warehouses held \"large numbers of weapons.\"\n- The statement said mo",
+     "read": true,
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+    },
+    {
+     "answer": "PAGE DATE: 2026-12-26 (metadata \"published_time\"; the page header shows Sunday, December 27, 2026)\n\nThe page compares Friday-close to Monday-close moves after two Saturday US operations this year: the Venezuela operation (Jan 3) and the first Iran strikes (Feb 28). Its comparison covers oil, S&P 500, Bitcoin, gold and Royal Caribbean. It does not report moves for airlines or defense stocks, so I can't answer for those.\n\n**Immediately after (Friday close to Monday close):**\n- **Oil:** up 1.7% after Venezuela and up 6.3% after Iran.\n- **S&P 500:** up 0.6% after Venezuela and flat after Iran. On ",
+     "read": true,
+     "url": "https://financefeeds.com/us-warship-cuba-oil-stocks-bitcoin/"
+    },
+    {
+     "answer": "PAGE DATE: unknown\n\n**What happened with US military activity near Cuba:** According to the story, U.S. military airstrikes hit drone and missile facilities in Cuba. The Federal Aviation Administration then issued an international notice barring U.S. air carriers and commercial operators from flying in Cuban airspace. The FAA cited safety-of-flight risks from ongoing military activity. The story says the restriction affects major U.S. airlines, including United Airlines Holdings, Inc., and limits their ability to keep normal flight schedules in the region.\n\n**Stock declines:** The story says a",
+     "read": true,
+     "url": "https://www.moomoo.com/news/post/1008654282/update-cruise-line-airline-stocks-fall-pre-bell-after-us"
+    }
+   ],
+   "causal_chain": [],
+   "stop_pct": 5.0,
+   "target_pct": 5.0,
+   "pattern": "headline overreaction (non-earnings incident)",
+   "wrong_if": "Oil jumps or Cuba retaliates so the strike escalates into a wider Caribbean conflict, and cruise stocks keep falling after the open.",
+   "closed": null,
+   "open_qty": 17.12426113646782
+  }
+ ]
+}

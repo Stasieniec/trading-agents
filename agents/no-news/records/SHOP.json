@@ -21,11 +21,16 @@
      "date": "2026-12-22",
      "thesis": "12/11 +10% on 10x volume gap held for 7 sessions and made a new high 12/21 (+4.8% to 173.65, 0.93 of range, 1.4x volume) while software peers fall. Pre-market -1.4% is the tech sell-off. Trail the stop from 153.7 to about 160 (below the 12/14 low 160.2 and 12/21 low 164.3), target about +10%. Price/volume only, cause unverified.",
      "horizon_end": "2027-01-05"
+    },
+    {
+     "date": "2026-12-28",
+     "thesis": "12/11 +10% gap on 88M shares (10x) held for 11 sessions and made new highs 12/24 (high 184.50) while software peers weaken. 12/24 closed 179.99 at 0.25 of range on a thin half-day, so the stop is trailed from 160 to about 168 (below the 12/22 low 171.0, about 6% from pre-market 178.6). Target about +11% for the drift. Pre-market -0.8% with the tech sell-off. Price/volume only, cause unverified.",
+     "horizon_end": "2027-01-08"
     }
    ],
    "order_id": "no-news-2026-12-14-01",
    "at": "open",
-   "horizon_end": "2027-01-05",
+   "horizon_end": "2027-01-08",
    "probability": 0.55,
    "horizon_days": 10,
    "sources": [],
