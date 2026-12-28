@@ -1,1 +1,2 @@
 - 2026-11-23: 2026-11-23: Starter long 5% in capitulation bounce.
+- 2026-11-24: 2026-11-24: Held. Premarket -2%. ANT broke IPO price.
