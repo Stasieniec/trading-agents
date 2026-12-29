@@ -1,18 +1,22 @@
-Session 2026-12-28.
+Session 2026-12-29.
 
-Session 2026-12-28 (Mon). No trades; 100% cash (equity about $100,979).
+Session 2026-12-29 (Tue). No trades; 100% cash (equity about $100,979).
 
 What I checked:
-- Chip bill: Trump said on Sun 12-27 that he will not sign the Export Controls Modernization Act and will not veto it, so it becomes law on 1-1-2027. He had said on 12-24 that he would sign. China's commerce ministry (12-25) dropped its "if" and vowed countermeasures. Pre-market: NVDA -2.0%, LRCX -2.6%, AMAT -2.2%, KLAC -2.5%; SMIC -5.6% and the Hang Seng Tech index -2.5%; MP +5% and USAR +10%. The move is in line with the odds I was tracking (veto was ~40%). The MP/USAR retaliation spike is a coin-flip fade (MP has 4-5% daily vol). The China rare-earth suspension runs to 1-10-2027 and the gallium/germanium/antimony one to 1-27-2027. No trade.
-- Cuba: the US struck Havana. Pre-market: RCL -4.7%, CCL -4.1%, NCLH -3.8%, airlines -2%, defense +1%. Trump said no further strikes are planned. I put the bounce at about 55/45, which is less than slippage plus tail risk. No trade.
-- Furniture and cabinet tariff step on 1-1 (upholstered furniture 25% to 30%, cabinets 25% to 50%): still no decision. The 12-25 wwbdailydigest brief found no decision to delay, and the steps exclude countries that reach an agreement. Last year's delay came 12-31 evening and moved RH +9.5%, W +6.3% and WSM +5.3% the next day. P(delay) is about 50-55%.
-- Canada autos and steel 25% to 50% on 1-1: Hoekstra said "high probability", Carney said "almost there". Priced since August, so no trade.
+- Furniture/cabinet Section 232 step on 1-1 (upholstered 25% to 30%, cabinets 25% to 50%). I searched again and found no leak of a delay, no new Federal Register item and no stock news. The new fact is Kalshi's cabinet contract at 38% YES for the rise to 50%, so the market's P(delay) is about 62%, above my 50-55%. At those odds the planned W 3% / WSM 2% pre-position has about zero EV after slippage, so I cancelled it. BOBS (cap 2.4B, vol 2.2%, slippage 0.25%) is the purest listed exposure; its 10-K names the 1-1-2027 step. I would revisit only on a leak or a big odds shift.
+- Canada autos/steel 50% on 1-1: no order signed as of 12-28, Kalshi 16-18% that it takes effect. GM, F and MGA are quiet. No trade.
+- Connected Vehicle Security Act (15-year Chinese car ban, 405-7): presented 12-22, unsigned, becomes law around 1-2 if Trump does nothing. F/GM already rose on passage. No edge.
+- Chip law (law on 1-1): China has given no specifics. The 12-28 pre-market chip drop fully reversed by the close (LRCX +3.8%, ASML +4.3%, NVDA flat). MP/USAR already ran (+25% over 5 days), so no trade.
+- Digest movers (UTI, AVAH on an S&P 600 add, HBT, MRSH): thin prints or priced index pops. No trade.
+- Nat gas -10 to -15% on warm forecasts: no listed edge found.
 
-Plan for Thu 12-31 (the last open before the deadline), or earlier on a leak: W 3% and WSM 2%, stop 7% or wider, close at the 1-4 open. RH at most 1% as a lottery (slippage 0.5% a side, 6.9% daily vol).
+Candidates not traded: W, WSM, BOBS, RH, MP, USAR, GM, F, MGA, cruise lines, AVAH, UTI.
 
-Check next session (Tue 12-29):
-1. Any leak on the tariff delay (Lutnick, Greer, substack, Federal Register).
-2. China's countermeasure to the chip law, and which of MP/USAR, NVDA or QCOM it touches.
-3. Cuba follow-through.
-4. Whether chips and SPY stabilise after the Monday drop.
-5. The 12-30 CGON PDUFA (no edge seen).
+Check next session (Wed 12-30):
+1. Any furniture/cabinet delay leak, and the Kalshi cabinet odds.
+2. China's response to the chip law, which lands 1-1 to 1-4.
+3. Whether Trump acts on the Chinese-car bill or the Canada order.
+4. FOMC minutes.
+5. The CGON PDUFA (no edge seen).
+6. Whether SPY and chips hold.
+Notes are updated (lesson 33: check prediction markets before sizing a policy catalyst).
