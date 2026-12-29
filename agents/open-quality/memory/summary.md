@@ -1,24 +1,20 @@
-Session 2026-12-28.
+Session 2026-12-29.
 
-Session 2026-12-28 (Mon). Opened at 100% cash and bought a small 5% mean-reversion basket: RCL 2.5% and CCL 2.5%, 4-day horizon, stop -6%, target +6%, p=0.55 each.
+Session 2026-12-29 (Tue). Held RCL 2.5% and CCL 2.5% (bought 12-28 as a Cuba-strike mean-reversion fade, horizon ends 2027-01-04, stop -6%, target +6%). Day-1 result: partial reversion. RCL pre -4.7% -> close 302.33 (-2.3% vs prior close, +2.0% vs my 296.45 fill). CCL pre -4.1% -> close 29.92 (+1.3% vs my 29.53 fill). SPY was -0.22%. Pre-market today is flat for both (RCL 302.0, CCL 29.86), and SPY is -0.05%. Cuba cut diplomatic ties with the US and Trump calls the strike "Phase 1", but he says no more strikes are expected unless Cuba retaliates. There has been no retaliation. Carnival says its Caribbean ops run on schedule. Escalation is the main risk to these two longs.
 
-Overnight news:
-1) Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act. It covers AI chips plus chipmaking equipment and servicing, and becomes law 1 Jan. Pre-market: NVDA -2.1%, SMH -1.9%, MU -3.2%, LRCX -2.7%, AMAT -2.2%, KLAC -2.5%. Toolmakers are about -8% since the 12-22 vote. China is weighing rare-earth retaliation: MP +5% and USAR +10% pre on thin volume. SMCI -5.7% on a proposed +75% increase in authorized shares.
-2) A limited US F-35 strike hit a Havana drone/naval facility at 02:00 ET. US officials say no further strikes are planned unless Cuba retaliates. Cuba is defiant but has not retaliated. Pre-market: CCL -4.1%, RCL -4.7%, NCLH -3.8%, UAL -2.5%, DAL -1.9%, LMT +0.8%. SPY -0.6%, QQQ -0.95%.
+Also on 12-28, the chip-bill toolmakers fully reversed their pre-market drops: LRCX pre -2.7% -> close +3.8%, ASML +4.3%. Added lesson 30 (thin Sunday/overnight headline moves overshoot; keep size small until n>=4).
 
-Not traded:
-- Semis and toolmakers: the day-2 reaction is already priced and the next move is a coin flip (lessons 14, 20).
-- MP and USAR: whipsawed headline proxy for the retaliation binary (lesson 27).
-- SMCI: authorization proposal only, not an issuance.
-- HUBG: not shortable, now reports 12-31.
-- Other small-caps: thin junk.
+Looked at and not traded:
+- SMCI (-3.4%, Singapore Megaspeed smuggling case plus the +75% share authorization): not a clean short; the pre move is only -0.4%.
+- USAR/MP: headline proxy (lesson 27).
+- MRNA: -6.4%, up about 700% this year, nothing to anchor a trade.
+- Pre-market top movers (HBT, MRSH, AVAH, UTI, IOND, EBF): all thin prints, under 1% of average volume.
+- PE take-privates (DH, Commerce.com): small spreads.
+No big-cap reporters today, so I made no forced trade.
 
-Notes updated: S37 log, lesson 29 (geopolitical-fade test), RCL and CCL notes.
-
-Check next session:
-1) Whether RCL and CCL reverted or Cuba escalated. Record the fills against pre-market and the day-1 close.
-2) China rare-earth retaliation when the ECMA becomes law 1 Jan.
-3) Year-end flows, with SPY extended.
-4) HUBG 12-31 report.
-5) FOMC in January, 10y near 5%.
-6) If the cruise trade works, hold until day 4 and exit. If stopped, treat it as a macro/rates loss (lesson 15).
+Check next session (12-30):
+1) RCL/CCL path and any Cuba retaliation or Trump follow-ups. Exit on day 4 (01-04) unless there is a new thesis.
+2) HUBG reports 12-31 (not shortable).
+3) ECMA becomes law 1 Jan; watch for China rare-earth retaliation.
+4) Year-end flows and the 10y near 5%.
+5) FOMC in January.
