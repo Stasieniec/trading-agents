@@ -2,3 +2,4 @@
 - 2026-11-23: 2026-11-23: Starter long 4% in capitulation bounce.
 - 2026-11-24: 2026-11-24: Held. Analyst PT cuts but still ~30% above price.
 - 2026-11-27: 2026-11-27: Held. P&L ~+6% at premarket; no news driver beyond AI dip-buy. No add at gap-up.
+- 2026-12-01: 2026-12-01: Held. Scotiabank upgrade (PT 650->750). No add (not chasing). Consider raising stop on 12-04 extend.

@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 5.2% (avg 260.41). 12-24 close 274.21 (range top; +6d streak), premarket 12-28 271.75 (-0.9%, in line with QQQ -0.9%). Stop 246.62, target 277.93, horizon ends 12-29: decide 12-29 (close or extend; if extending, ATH ~287 is the natural target, stop under 245). ANT 157.05 close (vs 137.5 on 12-18): stake ~$29/AMZN share, so the 'AMZN lags ANT' reason has mostly gone. No AMZN-specific news 12-28 (AI shopping assistants allowed on platform, fake-review report, One Medical AI-bot security report: all minor).
+Held 5.2% (avg 260.41). 12-28 close 274.04, premarket 12-29 ~273.3. Horizon expired 12-29: extended 8 trading days (to ~1-12), stop ~-4.5% (~261, under the 12-17 breakout area, >=3 daily sd at 1.5% vol), target ~+5% (~287 = ATH). No edge claimed: low-vol steady uptrend since 12-16 (250 -> 274), range top 275.6; ANT 154-156 (stake ~$25/share); 10y 5.1% and Fed minutes 12-30 are the risks.
 
 ## Log
 
-- 2026-11-25: 2026-11-25: Held. Premarket 244.9 (-2.9%); ANT 78.3. META/AMZN discussing restoring Muse marketplace access (minor). Retest plan unchanged.
 - 2026-11-27: 2026-11-27: Held. 11-25 close 244.43 (-3.1%), premarket +2.7% on no-news AI dip-buy; no add into gap-up on thin half-day.
 - 2026-11-30: 2026-11-30: Held. Researched ANT stake value (1.92B shares), re:Invent, Cyber Monday; ANT recovery from 78 to 98 explains part of AMZN's +5% from the 11-25 low. No add: edge small, chop expected this week.
 - 2026-12-01: 2026-12-01: Held through $13B convert headline; premarket 256.25 (-0.96%). Not a thesis breaker; stop 234.
@@ -21,3 +20,4 @@ Held 5.2% (avg 260.41). 12-24 close 274.21 (range top; +6d streak), premarket 12
 - 2026-12-21: 2026-12-21: Held, no order. ANT 155 vs 83 IPO; stake ~ $28/AMZN share. Wait for PCE 12-23.
 - 2026-12-24: 2026-12-24: hold; premarket +0.5%, nothing new, no edge to change.
 - 2026-12-28: 2026-12-28 pre-open: held, no order. SPY -0.6% premarket (Cuba strike, chip bill law, FT OpenAI ARR flat). AMZN -0.9% premarket. Deferred the horizon decision to 12-29.
+- 2026-12-29: 2026-12-29: Horizon expired. Checked news (AI shopping assistants allowed on platform, fake-review report, AI medical assistant vuln: all minor), scan (0.5x volume, -0.06%), ANT 155.96 premarket. Extended with stop ~261/target ~287, p=0.5.

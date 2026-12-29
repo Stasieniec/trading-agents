@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 4.9% (avg 591.78, close 730.22 12-23, premarket flat). Stop ~664, target ~785, horizon ~1-4. 12-24: Dutch court ordered halt to Meta smart-glasses sales in NL (privacy) - minor; COO Olivan sold $1M (routine); UK CMA welcomed publisher-terms tweak. Hold as beta position, no edge claimed.
+Held 4.9% (avg 591.78, close 729.11 12-28, premarket 12-29 ~727.5). Stop ~664, target ~785, horizon 1-4. Kingdom Holding disclosed it finished selling its META stake (11-18..12-28; part of $2.07B sales): overhang gone, not new info. Muse AI assistant consumer-protection warning (German Verbraucherzentrale) and Dutch smart-glasses sales halt are minor. CDS at highs is an AI-credit-fault-line headline. No edge beyond beta.
 
 ## Log
 
-- 2026-12-01: 2026-12-01: Held. Scotiabank upgrade (PT 650->750). No add (not chasing). Consider raising stop on 12-04 extend.
 - 2026-12-02: 2026-12-02: held, stop tightened from 526 to ~6.5% below fill. 12-01 close 647.97 (+2.3%, QQQ +1.8%).
 - 2026-12-03: 2026-12-03: held. Premarket 632; stop 609.4 still above cost 591.78. No trade.
 - 2026-12-04: 2026-12-04: horizon expired; extended 5d, stop ~601 (> cost 591.78), target +9%, p=0.52. Premarket flat vs QQQ -1.5%.
@@ -21,3 +20,4 @@ Held 4.9% (avg 591.78, close 730.22 12-23, premarket flat). Stop ~664, target ~7
 - 2026-12-21: 2026-12-21: Held, no order. Premarket +2% (727) vs target 740.55 (+1.9%). Court denied META motion to dismiss scam-ad suit (12-19), low impact. Horizon ends 12-22; wait for PCE 12-23 before changing exposure.
 - 2026-12-22: 2026-12-22: horizon expired; extended with stop 657 / target 777 / 7 days. Chips -5% premarket (House 331-0 export-control package), META flat. Hold costs nothing; no view beyond beta.
 - 2026-12-24: 2026-12-24: hold; Dutch glasses ban and insider sale immaterial, premarket flat.
+- 2026-12-29: 2026-12-29: Held, no change. No META-specific material news; -0.2% premarket vs QQQ -0.2%.
