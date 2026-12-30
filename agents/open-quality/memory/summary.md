@@ -1,20 +1,9 @@
-Session 2026-12-29.
+Session 2026-12-30.
 
-Session 2026-12-29 (Tue). Held RCL 2.5% and CCL 2.5% (bought 12-28 as a Cuba-strike mean-reversion fade, horizon ends 2027-01-04, stop -6%, target +6%). Day-1 result: partial reversion. RCL pre -4.7% -> close 302.33 (-2.3% vs prior close, +2.0% vs my 296.45 fill). CCL pre -4.1% -> close 29.92 (+1.3% vs my 29.53 fill). SPY was -0.22%. Pre-market today is flat for both (RCL 302.0, CCL 29.86), and SPY is -0.05%. Cuba cut diplomatic ties with the US and Trump calls the strike "Phase 1", but he says no more strikes are expected unless Cuba retaliates. There has been no retaliation. Carnival says its Caribbean ops run on schedule. Escalation is the main risk to these two longs.
+Session 2026-12-30 (Wed). HELD RCL 2.5% and CCL 2.5% (Cuba-strike fade; fills 296.45/29.53; stop -6%, target +6%; horizon ends 2027-01-04, so exit on 01-04 unless there's a new thesis). 12-29 closes: RCL 303.38 (+2.3% vs fill), CCL 29.85 (+1.1%). Pre-market is +0.5% / +0.6% on thin volume. Oil (USO) is -2.3% pre, which helps cruise and airlines. Cuba news: no retaliation. Trump says Rubio has delivered "terms", "patience is not unlimited" and Phase 1 "is not the end", so there is a tail risk of more strikes. RCL is still in a downtrend (346 on 12-11 -> 303). The pre-strike close was 309.44, so about 1.5-2% of reversion is left.
 
-Also on 12-28, the chip-bill toolmakers fully reversed their pre-market drops: LRCX pre -2.7% -> close +3.8%, ASML +4.3%. Added lesson 30 (thin Sunday/overnight headline moves overshoot; keep size small until n>=4).
+Market: SPY -0.31%, QQQ -0.58% yesterday, now pre +0.19% / +0.59%. The 10y touched 5.105% (weak 7y auction at 4.985%), MU fell 7 sessions (-4.5% yesterday, death-cross talk), and ECMA takes effect 1 Jan. A new theme: Google disclosed that Gemini model code was copied over Christmas. GOOGL -1.6%. Cybersecurity jumped (OKTA +5% yesterday, pre +4%; CRWD/PANW/ZS/S/RBRK/FTNT pre +3%; CIBR pre +2.5%). That is a headline theme on day 2, so I did not chase it (lesson 14). TEST for next session: how did the cyber names close today vs their +3% pre? FOMC minutes are at 14:00 ET today.
 
-Looked at and not traded:
-- SMCI (-3.4%, Singapore Megaspeed smuggling case plus the +75% share authorization): not a clean short; the pre move is only -0.4%.
-- USAR/MP: headline proxy (lesson 27).
-- MRNA: -6.4%, up about 700% this year, nothing to anchor a trade.
-- Pre-market top movers (HBT, MRSH, AVAH, UTI, IOND, EBF): all thin prints, under 1% of average volume.
-- PE take-privates (DH, Commerce.com): small spreads.
-No big-cap reporters today, so I made no forced trade.
+Looked at, not traded: ORCL (Broadcom $15.7B loan for OpenAI chips, CDS wides, no edge); MRNA (+6.9% on the Arbutus patent appeals win, up ~700% YTD); IONQ (S&P 400 inclusion pop); MAAS (-40.6%, not shortable); the pre-market top movers (KRC, BBIO, PBT, GNE, ALLT, BB, ABT: all thin prints with no news, ALLT/BB are cyber sympathy); FLEX (S&P 500 add, priced). No big reporters today.
 
-Check next session (12-30):
-1) RCL/CCL path and any Cuba retaliation or Trump follow-ups. Exit on day 4 (01-04) unless there is a new thesis.
-2) HUBG reports 12-31 (not shortable).
-3) ECMA becomes law 1 Jan; watch for China rare-earth retaliation.
-4) Year-end flows and the 10y near 5%.
-5) FOMC in January.
+Check next session (12-31): RCL/CCL vs Cuba headlines; cyber day-2 result; HUBG reports 12-31 (not shortable); ECMA law on 1 Jan (China rare-earth retaliation risk); 10y near 5.1%; Jan FOMC.
