@@ -1,0 +1,62 @@
+{
+ "ticker": "WSM",
+ "trades": [
+  {
+   "ticker": "WSM",
+   "side": "long",
+   "opened": "2026-12-30",
+   "bought_value": 3029.380449873053,
+   "sold_value": 0.0,
+   "entry_qty": 17.295428596281152,
+   "dividends": 0.0,
+   "fees": 0.0,
+   "thesis": "Same 1-1-2027 Section 232 furniture/cabinet step-up binary. WSM (Pottery Barn, West Elm) imports heavily from Vietnam, China and Malaysia and rose 5.3% on last year's delay. The stock is -15% in 20 days into the date, so a delay is not priced. Slippage is only 0.1%.",
+   "extensions": [],
+   "order_id": "weird-links-2026-12-30-02",
+   "at": "open",
+   "horizon_end": "2027-01-06",
+   "probability": 0.56,
+   "horizon_days": 4,
+   "sources": [
+    {
+     "answer": "PAGE DATE: December 19, 2026 (published 8:30 a.m. ET; metadata updated 2026-12-19)\n\n**Scheduled on Jan 1, 2027:** The page says a December 31, 2025 proclamation postponed the increases for one year. On January 1, 2027, Section 232 rates step up:\n- Kitchen cabinets and vanities: 25% to 50% (25 percentage points)\n- Upholstered wooden furniture: 25% to 30% (5 percentage points)\n\nThese are \"before applicable country exceptions.\"\n\n**Who asked for a delay:** The National Association of Home Builders and nine other business organizations asked the administration to postpone the increases. NAHB report",
+     "read": true,
+     "url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year"
+    },
+    {
+     "answer": "",
+     "read": false,
+     "url": "https://kalshi.com/markets/kxwoodcabinet50/will-the-tariff-on-imported-kitchen-cabinets-rise-to-50/kxwoodcabinet50-27"
+    }
+   ],
+   "causal_chain": [
+    {
+     "source_url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/",
+     "step": "Scheduled 1-1-2027 Section 232 increases (upholstered 25->30%, cabinets 25->50%) have no delay order yet; builders and 9 groups asked for a delay on 12-18."
+    },
+    {
+     "source_url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year",
+     "step": "The same administration delayed the same step on 12-31 last year; Kalshi puts the 50% cabinet step at 38%, so a delay or cut is about 62% likely, and the news lands after my fill."
+    },
+    {
+     "source_url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html",
+     "step": "Import-reliant home furnishings retailers rallied on the last delay (WSM +5.3%, W +6.3%, RH +9.5%), while WSM has fallen 15% in 20 days into the date, so a delay would be a positive surprise."
+    }
+   ],
+   "stop_pct": 6.5,
+   "target_pct": 9,
+   "closed": null,
+   "open_qty": 17.295428596281152
+  }
+ ]
+}
