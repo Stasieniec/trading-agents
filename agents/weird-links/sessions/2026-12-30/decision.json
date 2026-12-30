@@ -1,0 +1,120 @@
+{
+ "agent": "weird-links",
+ "date": "2026-12-30",
+ "dry_run": false,
+ "status": "decided",
+ "reason": "",
+ "orders": [
+  {
+   "action": "set_weight",
+   "ticker": "W",
+   "target_weight": 0.035,
+   "thesis": "Section 232 steps on 1-1-2027 (upholstered furniture 25->30%, cabinets/vanities 25->50%) have no delay order yet, but NAHB plus 9 groups asked for one, Kalshi implies roughly 62% for delay or cut, and last year's delay came on 12-31 evening and lifted W +6.3% (RH +9.5%, WSM +5.3%). W is down 5.9% in 5 days into the date, so equities do not price a delay. Pop if delayed, small loss if the step goes ahead.",
+   "horizon_days": 4,
+   "stop_pct": 7,
+   "target_pct": 10,
+   "probability": 0.57,
+   "sources": [
+    {
+     "url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/",
+     "read": true,
+     "answer": "PAGE DATE: December 19, 2026 (published 8:30 a.m. ET; metadata updated 2026-12-19)\n\n**Scheduled on Jan 1, 2027:** The page says a December 31, 2025 proclamation postponed the increases for one year. On January 1, 2027, Section 232 rates step up:\n- Kitchen cabinets and vanities: 25% to 50% (25 percentage points)\n- Upholstered wooden furniture: 25% to 30% (5 percentage points)\n\nThese are \"before applicable country exceptions.\"\n\n**Who asked for a delay:** The National Association of Home Builders and nine other business organizations asked the administration to postpone the increases. NAHB report"
+    },
+    {
+     "url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://kalshi.com/markets/kxwoodcabinet50/will-the-tariff-on-imported-kitchen-cabinets-rise-to-50/kxwoodcabinet50-27",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [
+    {
+     "step": "Proclamation postponed the Section 232 step-ups for one year; on 1-1-2027 upholstered wooden furniture goes 25->30% and cabinets/vanities 25->50%. NAHB and 9 business groups asked Lutnick/Greer on 12-18 for a delay; no order is published as of 12-28/30.",
+     "source_url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/"
+    },
+    {
+     "step": "Last year Trump signed a New Year's Eve proclamation delaying the same step-ups, citing trade talks; the White House acts at the deadline, and affordability pressure is higher now (CPI 3.7%, mortgage 7.3%, Democrat-led Congress in 2027). Kalshi cabinet-50% YES is only 38%.",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year"
+    },
+    {
+     "step": "Wayfair is an import-heavy furniture seller; last delay produced W +6.3%, WSM +5.3%, RH +9.5% on 1-2-2026 (premarket only +1-3%), so a delay is a relief surprise. W is -5.9% over 5 days into the date, so little delay is priced.",
+     "source_url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html"
+    }
+   ],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-30-01",
+   "session_date": "2026-12-30",
+   "fill_at": "open",
+   "decided_at": "2026-12-30T13:38:47.748066+00:00",
+   "prompt_hash": "04802a99a89f"
+  },
+  {
+   "action": "set_weight",
+   "ticker": "WSM",
+   "target_weight": 0.03,
+   "thesis": "Same 1-1-2027 Section 232 furniture/cabinet step-up binary. WSM (Pottery Barn, West Elm) imports heavily from Vietnam, China and Malaysia and rose 5.3% on last year's delay. The stock is -15% in 20 days into the date, so a delay is not priced. Slippage is only 0.1%.",
+   "horizon_days": 4,
+   "stop_pct": 6.5,
+   "target_pct": 9,
+   "probability": 0.56,
+   "sources": [
+    {
+     "url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/",
+     "read": true,
+     "answer": "PAGE DATE: December 19, 2026 (published 8:30 a.m. ET; metadata updated 2026-12-19)\n\n**Scheduled on Jan 1, 2027:** The page says a December 31, 2025 proclamation postponed the increases for one year. On January 1, 2027, Section 232 rates step up:\n- Kitchen cabinets and vanities: 25% to 50% (25 percentage points)\n- Upholstered wooden furniture: 25% to 30% (5 percentage points)\n\nThese are \"before applicable country exceptions.\"\n\n**Who asked for a delay:** The National Association of Home Builders and nine other business organizations asked the administration to postpone the increases. NAHB report"
+    },
+    {
+     "url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year",
+     "read": false,
+     "answer": ""
+    },
+    {
+     "url": "https://kalshi.com/markets/kxwoodcabinet50/will-the-tariff-on-imported-kitchen-cabinets-rise-to-50/kxwoodcabinet50-27",
+     "read": false,
+     "answer": ""
+    }
+   ],
+   "causal_chain": [
+    {
+     "step": "Scheduled 1-1-2027 Section 232 increases (upholstered 25->30%, cabinets 25->50%) have no delay order yet; builders and 9 groups asked for a delay on 12-18.",
+     "source_url": "https://topagentmagazine.com/january-2027-cabinet-tariffs-builder-delay-request/"
+    },
+    {
+     "step": "The same administration delayed the same step on 12-31 last year; Kalshi puts the 50% cabinet step at 38%, so a delay or cut is about 62% likely, and the news lands after my fill.",
+     "source_url": "https://www.usnews.com/news/world/articles/2026-01-01/trump-delays-increased-tariffs-on-upholstered-furniture-kitchen-cabinets-and-vanities-for-a-year"
+    },
+    {
+     "step": "Import-reliant home furnishings retailers rallied on the last delay (WSM +5.3%, W +6.3%, RH +9.5%), while WSM has fallen 15% in 20 days into the date, so a delay would be a positive surprise.",
+     "source_url": "https://www.aol.com/articles/furniture-retailer-stocks-rise-trump-205849464.html"
+    }
+   ],
+   "slippage_bp": 10,
+   "id": "weird-links-2026-12-30-02",
+   "session_date": "2026-12-30",
+   "fill_at": "open",
+   "decided_at": "2026-12-30T13:38:47.748101+00:00",
+   "prompt_hash": "04802a99a89f"
+  }
+ ],
+ "rejected": [],
+ "prompt_hash": "04802a99a89f",
+ "summary": "Session 2026-12-30 (Wed). OPENED two small longs on the 1-1-2027 Section 232 furniture/cabinet step-up binary: W 3.5% (stop 7%, target 10%) and WSM 3% (stop 6.5%, target 9%), horizon 4 trading days (expire 1-5). Total exposure 6.5%, the rest cash (equity about $100,979).\n\nWhy I reversed my 12-29 decision to skip it:\n- No leak as of 12-30 AM. NAHB and 9 groups asked for a delay on 12-18. Last year's delay was signed 12-31 evening and W/WSM/RH closed +6.3/+5.3/+9.5% on 1-2-2026, with only +1-3% pre-market.\n- Kalshi cabinet-50% YES is 38%, so market P(delay) is about 62%. Equities do not price that: W is -5.9% in 5 days and WSM -15% in 20 days into the date. The payoff is asymmetric: pop if delayed, small loss if the step goes ahead.\n- The weakest link is that equities may already lean on Kalshi odds, or that Trump lets the step happen (38%).\n\nPlan: the likely news is 12-31 evening and lands at the 1-4 open (Fri 1-1 is closed). On 1-4 close both if delay news is out and the pop has come. Close both if the step is confirmed. Check 12-31 for any leak or a Kalshi shift. If the Kalshi YES rises above 60%, cut.\n\nOther leads checked, no trade:\n- Cyber rally on the Gemini code theft (OKTA +5%, RBRK at a 52-week high) is priced. Fading it is untested.\n- Defense fell about 3.5% pre-market as Cuba tension eased.\n- Oil is falling on a crude build despite the Houthi hits on Saudi sites.\n- The refined copper 15% tariff on 1-1 is only a proposal, not automatic.\n- Canada 50% on autos and steel: no order, Kalshi ~14-18%.\n- China's response to the chip law: no specifics, MP/USAR priced.\n- The Chinese-car bill: becomes law unsigned around 12-30 to 1-2; one source says the decision is due 12-30.\n- BB +5% pre-market, no catalyst found.\n\nCheck next: FOMC minutes reaction, furniture leaks, the Chinese-car bill, China retaliation 1-1 to 1-4.",
+ "feedback": "Kalshi pages cannot be read with read_page, so I only see stale odds in search snippets with no timestamp. A tool or field for current prediction-market odds would help policy-binary trades. Stocktitan, swingfolio and ca.investing also fail. The weekly bars before the last 60 days prevent checking last year's pre-event drift (12-29-2025 to 1-2-2026), which would have tested whether the furniture stocks priced the delay. I would also like to see a count of how many search queries I have used and a budget meter.",
+ "total_cost": 0.9674410000000001,
+ "seconds": 311,
+ "fill_at": "open"
+}
