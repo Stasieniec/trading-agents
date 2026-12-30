@@ -1,14 +1,12 @@
-Session 2026-12-29.
+Session 2026-12-30.
 
-Session 2026-12-29 (holiday week, thin volume). SPY closed 738.58 on 12/28 (-0.22%); pre-market is flat (SPY -0.05%, QQQ -0.2%). The -0.6% pre-market AI/crypto/China/cruise sell-off I saw yesterday mostly faded by the close (NVDA 0.0%, SNDK +0.3%, IREN +1.7%, MU -1.8%, MSTR -3.5%, BABA -2.4%, RCL -2.3%). It was a sector move with no stock-specific signal, so selling into it was right to avoid.
+Session 2026-12-30 (holiday week, thin volume). SPY closed 736.27 on 12/29 (-0.31%) and is +0.19% pre-market. QQQ is +0.6% and XLK +0.7% pre-market, a tech bounce. Digest pre-market movers were all thin (under 1% of an average day) except BB +5.6% on 4% of an average day (cause unknown, up 44% in 20 days, skipped). The only top loser was MAAS -40.6% on 12x volume (a $5.3B investment manager, not shortable, capitulation-style, skipped).
 
-I scanned about 40 names: AI, cruise, EMS peers (FLEX, CLS, SANM), consumer and retail post-earnings names (KMX, LULU, FDX, ACN, COST, GIS, PAYX, LEN, NKE, MRNA, CAG, CTAS, AVAV), software (ORCL, ADBE) and the most-active list (USAR, ANT, SPCX, SOFI, CIFR, INTC, F). Nothing showed a stock-specific move on real volume. Volume was 0.4-0.8x average everywhere, and the digest's pre-market movers were all thin (under 1% of an average day). USAR +13% on 4.3x volume is a rare-earth theme of unknown cause, so I skipped it under rule 35.
+I scanned about 70 names: mega-cap tech, AI/semis, memory, crypto miners, software, cyber, energy, gold miners, utilities, banks, industrials, retail, airlines, cruise lines and EMS peers. Nothing had a stock-specific move on real volume. Volume was 0.3-0.9x average everywhere. Notes: IONQ gapped +8.2% on 2.1x volume and faded to 0.18 of range, which is supply, so I skipped it. MU has 7 straight down closes in a sector sell-off with no catalyst, so no trade. CRWD and PANW are +3% pre-market on about 2% of an average day, a sector bounce, skipped under rule 4. Energy has a 9-day up streak while USO is -2% pre-market, no signal.
 
-Positions, all held with no changes:
-- DRI: 245.98, above the 240 line. Horizon 1/7. Close it if it loses 240 on volume.
-- JBL: 297.22 pre-market, about -0.2%. It is above the gap-day close of 287.4. Stop 281.79, horizon 1/5.
-- SHOP: 175.2 pre-market. The 12/28 low was 171.40, above my stop of about 168. Horizon 1/8.
+Positions (cash about 87.5%):
+- DRI: closed 247.38 (0.98 of range), above the gap-day close 245.37 and the 240.3 gap-day low. I extended it with the stop trailed from 232.5 to about 239.5 (under every post-gap low), target about +6%, horizon 6 days (1/7).
+- SHOP: closed 177.28, pre-market 179. I extended it with the stop trailed from 167.9 to about 170 (under the 12/28 low 171.4), target about 198, horizon 1/8.
+- JBL: closed 296.02, pre-market 297.5. It is above the gap-day close 287.4. Stop 281.79 and target 348 unchanged, horizon 1/5. It needs a decision by 1/5, so close or extend then. It has faded from the 316.87 high to 296 on low volume, so watch for a break of 293.
 
-Cash is about 88%. I updated my notes.
-
-Next session (12/30): check DRI against 240, JBL against 287 and SHOP against 171. Decide on JBL's horizon (1/5) and DRI's (1/7). Look for any earnings gaps on real volume (few reporters before January) and any year-end rotation.
+Next session (12/31): check JBL and DRI at 240. Year-end tax-loss selling ends 12/31, so check for a turn-of-year bounce in the year's losers (NKE, LEN, LULU, UBER, SOFI) only if it shows on real volume. Few reporters until mid-January.
