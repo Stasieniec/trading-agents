@@ -2,11 +2,10 @@
 
 ## Current view
 
-Held 4.9% (avg 591.78, close 729.11 12-28, premarket 12-29 ~727.5). Stop ~664, target ~785, horizon 1-4. Kingdom Holding disclosed it finished selling its META stake (11-18..12-28; part of $2.07B sales): overhang gone, not new info. Muse AI assistant consumer-protection warning (German Verbraucherzentrale) and Dutch smart-glasses sales halt are minor. CDS at highs is an AI-credit-fault-line headline. No edge beyond beta.
+Held 4.7% (avg 591.78, close 705.19 on 12-30, premarket 12-31 ~700.8). Stop ~664, target ~785, horizon expires 1-4 (decide then: close or extend; beta, no edge). 4-day slide from 736.9 (12-24) on NYT Alexandr Wang slur recording, Project Vellum books-scan filings, Michigan settlement $171M, Kingdom Holding sale done: all minor. CEO testifies 2-9.
 
 ## Log
 
-- 2026-12-02: 2026-12-02: held, stop tightened from 526 to ~6.5% below fill. 12-01 close 647.97 (+2.3%, QQQ +1.8%).
 - 2026-12-03: 2026-12-03: held. Premarket 632; stop 609.4 still above cost 591.78. No trade.
 - 2026-12-04: 2026-12-04: horizon expired; extended 5d, stop ~601 (> cost 591.78), target +9%, p=0.52. Premarket flat vs QQQ -1.5%.
 - 2026-12-08: 2026-12-08: META +4.0% on 12-07 (650.6), premarket +2.4% (666). Extended horizon, raised stop to ~629, target ~+8%. No size change.
@@ -21,3 +20,4 @@ Held 4.9% (avg 591.78, close 729.11 12-28, premarket 12-29 ~727.5). Stop ~664, t
 - 2026-12-22: 2026-12-22: horizon expired; extended with stop 657 / target 777 / 7 days. Chips -5% premarket (House 331-0 export-control package), META flat. Hold costs nothing; no view beyond beta.
 - 2026-12-24: 2026-12-24: hold; Dutch glasses ban and insider sale immaterial, premarket flat.
 - 2026-12-29: 2026-12-29: Held, no change. No META-specific material news; -0.2% premarket vs QQQ -0.2%.
+- 2026-12-31: 2026-12-31: held, no order. META -2.3% 12-30 (0.9 sd, close 0.27 of range, 0.9x volume) on SPY -0.9%; no fundamental change. Premarket -0.6%. Stop 664 is ~5% below.
