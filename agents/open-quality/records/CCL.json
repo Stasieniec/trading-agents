@@ -35,9 +35,9 @@
    "closed": "2026-12-31",
    "exit_reason": "close",
    "return": 0.0030765844325166825,
-   "spy_return": null,
-   "excess": null,
-   "beat_spy": null
+   "spy_return": -0.017839929400583765,
+   "excess": 0.020916513833100447,
+   "beat_spy": true
   }
  ]
 }

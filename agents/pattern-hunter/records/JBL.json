@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-12-16",
    "bought_value": 10179.854706547398,
-   "sold_value": 4606.435299833161,
+   "sold_value": 10339.447005290174,
    "entry_qty": 35.36666674152625,
    "dividends": 0.0,
    "fees": 0.0,
@@ -45,8 +45,12 @@
    "target_pct": 15,
    "pattern": "earnings estimate-revision gap drift",
    "wrong_if": "The open spike fully fades and JBL closes back near the 237-250 pre-earnings area, which would show the market does not believe the guide raise, or the AI complex sells off hard enough to overwhelm the earnings revision.",
-   "closed": null,
-   "open_qty": 20.148692001660443
+   "closed": "2026-12-31",
+   "exit_reason": "stop",
+   "return": 0.015677266851375826,
+   "spy_return": 0.04554126318832208,
+   "excess": -0.029863996336946252,
+   "beat_spy": false
   }
  ]
 }

@@ -79,3 +79,4 @@
 {"cash": 92552.24166961016, "date": "2026-12-30", "equity": 97566.9954362246, "gross": 5014.7537666144435, "invested": 5014.7537666144435, "prices": {"CCL": 30.23, "RCL": 306.89}, "qty": {"CCL": 82.47973406576492, "RCL": 8.215945145838479}, "type": "mark"}
 {"at": "open", "date": "2026-12-31", "order_id": "open-quality-2026-12-31-01", "price": 301.25844, "qty": 8.215945145838479, "reason": "close", "ref_price": 301.56, "side": "sell", "slippage_bp": 10, "ticker": "RCL", "type": "fill"}
 {"at": "open", "date": "2026-12-31", "order_id": "open-quality-2026-12-31-02", "price": 29.62035, "qty": 82.47973406576492, "reason": "close", "ref_price": 29.65, "side": "sell", "slippage_bp": 10, "ticker": "CCL", "type": "fill"}
+{"cash": 97470.4430783059, "date": "2026-12-31", "equity": 97470.4430783059, "gross": 0, "invested": 0, "prices": {}, "qty": {}, "type": "mark"}
