@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-12-28",
    "bought_value": 5076.421285500508,
-   "sold_value": 0.0,
+   "sold_value": 5158.828196124922,
    "entry_qty": 17.12426113646782,
    "dividends": 0.0,
    "fees": 0.0,
@@ -39,8 +39,12 @@
    "target_pct": 5.0,
    "pattern": "headline overreaction (non-earnings incident)",
    "wrong_if": "Oil jumps or Cuba retaliates so the strike escalates into a wider Caribbean conflict, and cruise stocks keep falling after the open.",
-   "closed": null,
-   "open_qty": 17.12426113646782
+   "closed": "2026-12-31",
+   "exit_reason": "close",
+   "return": 0.016233268672910972,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }

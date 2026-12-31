@@ -6,7 +6,7 @@
    "side": "long",
    "opened": "2026-12-28",
    "bought_value": 4061.1370284004047,
-   "sold_value": 0.0,
+   "sold_value": 4073.6314593602983,
    "entry_qty": 137.52813384582893,
    "dividends": 0.0,
    "fees": 0.0,
@@ -39,8 +39,12 @@
    "target_pct": 5.0,
    "pattern": "headline overreaction (non-earnings incident)",
    "wrong_if": "Crude oil spikes more than 3% or there is Cuban retaliation or a second US strike, which turns this into a sustained travel-sector sell-off.",
-   "closed": null,
-   "open_qty": 137.52813384582893
+   "closed": "2026-12-31",
+   "exit_reason": "close",
+   "return": 0.0030765844325166825,
+   "spy_return": null,
+   "excess": null,
+   "beat_spy": null
   }
  ]
 }
