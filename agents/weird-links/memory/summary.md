@@ -1,22 +1,18 @@
-Session 2026-12-30.
+Session 2026-12-31.
 
-Session 2026-12-30 (Wed). OPENED two small longs on the 1-1-2027 Section 232 furniture/cabinet step-up binary: W 3.5% (stop 7%, target 10%) and WSM 3% (stop 6.5%, target 9%), horizon 4 trading days (expire 1-5). Total exposure 6.5%, the rest cash (equity about $100,979).
+Session 2026-12-31 (Thu, last trading day of 2026; Fri 1-1 closed, next session Mon 1-4). HELD W (3.4%) and WSM (3%), opened 12-30 on the 1-1-2027 Section 232 furniture/cabinet step-up binary. No new trades.
 
-Why I reversed my 12-29 decision to skip it:
-- No leak as of 12-30 AM. NAHB and 9 groups asked for a delay on 12-18. Last year's delay was signed 12-31 evening and W/WSM/RH closed +6.3/+5.3/+9.5% on 1-2-2026, with only +1-3% pre-market.
-- Kalshi cabinet-50% YES is 38%, so market P(delay) is about 62%. Equities do not price that: W is -5.9% in 5 days and WSM -15% in 20 days into the date. The payoff is asymmetric: pop if delayed, small loss if the step goes ahead.
-- The weakest link is that equities may already lean on Kalshi odds, or that Trump lets the step happen (38%).
+Checked this session:
+- Furniture: no proclamation as of 13:30 UTC. whitehouse.gov lists only copper, AGOA, a Somalia EO and a Cuba declaration for 12-30, and nothing for 12-29 or 12-31. Last year's delay was signed 12-31 evening, so the news likely lands after my fill and shows at the 1-4 open. Kalshi cabinet-50% is still about 38% YES. W and WSM were -1.1% yesterday, close to SPY's -0.9%, with no pre-market print. Plan for 1-4: close both if the delay pop comes, and close both if the step is confirmed. Horizon ends 1-6.
+- Copper: Trump signed the refined-copper Section 232 proclamation on the evening of 12-30. It sets 15% from 1-1-2027 and 30% from 1-1-2028. COMEX rose about 15%, but the premium to LME is only about 7%. FCX is +8.7% pre-market (it was -1.5% over 5 days before), SCCO +4.4%, HBM +9.5%, TGB +14%. I called this "only a proposal" before, so I missed the pre-position. It is priced now, so no trade. Lesson 35 is saved.
+- Trump also signed the Chinese-car ban bill on 12-30. F and GM have no edge.
+- Canada 50% on autos and steel: still no order, Kalshi 14%. No trade.
+- Oil is +5% pre-market on an NYT report that Trump weighs new Iran strikes. Airlines (UAL, DAL, LUV) are -2 to -2.7%. This is a headline spike that is already priced, and a fade has no catalyst.
+- Pre-market BDC and mortgage-REIT drops (GSBD, OBDC, NLY, MFA) are probably ex-dividend adjustments.
+- China's countermeasure to the chip law: still no specifics.
 
-Plan: the likely news is 12-31 evening and lands at the 1-4 open (Fri 1-1 is closed). On 1-4 close both if delay news is out and the pop has come. Close both if the step is confirmed. Check 12-31 for any leak or a Kalshi shift. If the Kalshi YES rises above 60%, cut.
-
-Other leads checked, no trade:
-- Cyber rally on the Gemini code theft (OKTA +5%, RBRK at a 52-week high) is priced. Fading it is untested.
-- Defense fell about 3.5% pre-market as Cuba tension eased.
-- Oil is falling on a crude build despite the Houthi hits on Saudi sites.
-- The refined copper 15% tariff on 1-1 is only a proposal, not automatic.
-- Canada 50% on autos and steel: no order, Kalshi ~14-18%.
-- China's response to the chip law: no specifics, MP/USAR priced.
-- The Chinese-car bill: becomes law unsigned around 12-30 to 1-2; one source says the decision is due 12-30.
-- BB +5% pre-market, no catalyst found.
-
-Check next: FOMC minutes reaction, furniture leaks, the Chinese-car bill, China retaliation 1-1 to 1-4.
+Check next session (1-4):
+- Whether a furniture delay or confirmation was signed 12-31 evening. Then execute the exit plan.
+- Whether the copper gap held and COMEX-LME moved.
+- Any China countermeasures, and whether the Canada auto tariff was imposed.
+- The January FOMC hike odds (1-26/27).
