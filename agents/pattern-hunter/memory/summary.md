@@ -1,25 +1,11 @@
-Session 2026-12-30.
+Session 2026-12-31.
 
-Session 2026-12-30 (Wed), pre-open. SPY pre +0.19%, QQQ +0.59%, USO -2.3%, Brent ~$87-88 (an 8.5M-barrel API crude build outweighs the Hormuz/Houthi attacks). FOMC minutes are due at 14:00 ET, with about 85% odds of a Jan 27 hike already priced. No orders: I held all four positions.
+Session 2026-12-31 (Thu, last trading day of 2026), pre-open. SPY closed -0.90% on 12-30 (all 11 sectors down) and is -0.37% pre. Two overnight shocks: (1) the NYT reported that Trump is "seriously weighing" major new Iran strikes. Brent rose about 5.6% to ~$89 and cruise lines and airlines fell 2-2.7% pre. (2) Trump imposed a 15% refined-copper tariff from 1-01 (30% in 2028). FCX was +15% overnight and faded to about +9% pre.
 
-Book (cash ~76%):
-- RCL (5%) and CCL (4%), 'headline overreaction (non-earnings incident)'. Pre-market is RCL 305 and CCL 30.04. Cuba: the UNSC emergency meeting condemned the US and took no action, and there is no Cuban retaliation. Oil is falling, which helps cruise lines. Stops 281.34/28.02, targets 310.96/30.98, horizon 1-04. I chose NOT to tighten the stops. By my estimate, tightening costs more in noise stop-outs than it saves in the tail event.
-- JBL (6%): close 296.02, pre 297.5, AI hardware about +1% pre. Stop 284.82, target 345, horizon 1-05.
-- SN (8.5%): close 247.06, pre 243.6 on a thin print, no news. Stop 232.26, target 254.38, horizon 1-06. Close it if it stalls under 250.
+ORDERS: I closed RCL (~+1.5% vs fill) and CCL (~+0.4%). The Cuba-strike gap was about 80% retraced, so the thesis was done, and the oil/Iran tail risk is new and not what I underwrote. Cash goes to ~83%.
 
-Screen rows examined, none a trade:
-- MAAS (-40.6%) is a not-shortable pump-and-dump.
-- WHR (-9.5%, -71% YTD) is a persistent downtrend. It is a tax-loss bounce watch for after 12-31.
-- WRLD (-9.3%) is an S&P 600 deletion effective 1-05. Consider a rebound long at the 1-05 open.
-- CASS (-5.2%) is a cyber incident the company calls not material. The edge is about 1.5% net, too small.
-- BEP (+6.9%) is a buyback plus a new single-stock listing, with no clean edge.
-- KREF (+11.3%) is a Mavik 9.6% 13D and NDA in a sale review, already priced. It goes ex-dividend 12-31 and the position would be binary.
-- ORCL's Broadcom loan is vendor financing, not a trade.
-- The thin pre-market movers (ABT, BB, ALLT, BBIO, KRC) have no news.
+HELD: JBL (6%, close 293.89, pre 291.1, stop 284.82, target 345, horizon 1-05; AI hardware -1 to -2% pre; export bill effective ~1-01). SN (8.4%, close 244.33, stalled 244-248 on falling volume; stop 232.26, target 254.38, horizon 1-06). If SN has not reached 250 by 1-05, close it.
 
-Next session (12-31, last trading day of 2026):
-- Tax-loss bounce: consider small liquid longs in down-over-40%-YTD names with no news (WHR, BILI) at the 12-31 or 1-04 open. This is untested.
-- Check FOMC minutes reaction, Cuba and oil.
-- Cruise lines: close RCL and CCL if they stall under 50% of the gap by 1-04.
-- Check JBL vs 285 and SN vs 250.
-- WRLD after the 1-04 close, the ANT unlock 1-05, and the export-bill law effective ~1-01.
+PASSED: FCX/SCCO/TECK (copper tariff gap-up, poor entry, ambiguous follow-through). ETSY (-8% on a Rosenblatt PT cut, no real news, edge ~1% net, too small). SIM (-13.9% on 2.5k shares, illiquid ADR artifact). WHR (distressed, 8x leverage, not a safe tax-loss bounce). AVPT (+13.5% cybersecurity sector momentum, no news). Energy and airlines (oil moves on an unconfirmed report, tail both ways). JLHL/BB/ALLT (no news).
+
+NEXT SESSION (Mon 1-04; 1-01 is a holiday): check the Iran headlines and oil, the copper tariff follow-through (FCX/COMEX), and the AI-hardware reaction to the export law (JBL vs 285). Consider a clean-balance-sheet tax-loss/turn-of-year bounce test at the 1-04 open, small size. WRLD S&P 600 deletion rebound: buy the 1-05 open, so decide after the 1-04 close. ANT unlock 1-05: do not short without a failed high on volume.
